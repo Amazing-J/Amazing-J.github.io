@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#f8fafc" id="theme-color-meta" />
+  <meta name="theme-color" content="#ffffff" id="theme-color-meta" />
   <script>
     (function () {
       try {
@@ -11,147 +11,104 @@
         if (savedTheme === 'dark') {
           document.documentElement.setAttribute('data-theme', 'dark');
           var meta = document.getElementById('theme-color-meta');
-          if (meta) meta.setAttribute('content', '#090b10');
+          if (meta) meta.setAttribute('content', '#0b0d10');
         }
       } catch (_) {}
     })();
   </script>
-  <title>Jie Zhu — LLM Post-Training &amp; Agent Self-Evolution</title>
-  <meta name="description" content="Personal academic homepage of Jie Zhu, LLM Algorithm Expert and AutoLab Product Lead at Qwen DianJin Team, Alibaba Cloud. Research on LLM post-training, Agent Recursive Self-Improvement (RSI), financial reasoning, and empathetic dialogue." />
+  <title>Jie Zhu — LLM Post-Training &amp; Autonomous Agents</title>
+  <meta name="description" content="Personal academic homepage of Jie Zhu, LLM Algorithm Expert in the Qwen DianJin Team at Alibaba Cloud. Research on language model post-training, evaluation methodology, domain reasoning and safety, and self-evolving autonomous agents." />
   <link rel="canonical" href="https://amazing-j.github.io/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Jie Zhu — LLM Post-Training &amp; Agent Self-Evolution" />
-  <meta property="og:description" content="Personal academic homepage of Jie Zhu, LLM Algorithm Expert and AutoLab Product Lead at Qwen DianJin Team, Alibaba Cloud. Research on LLM post-training, Agent Recursive Self-Improvement (RSI), financial reasoning, and empathetic dialogue." />
+  <meta property="og:title" content="Jie Zhu — LLM Post-Training &amp; Autonomous Agents" />
+  <meta property="og:description" content="Personal academic homepage of Jie Zhu, LLM Algorithm Expert in the Qwen DianJin Team at Alibaba Cloud. Research on language model post-training, evaluation methodology, domain reasoning and safety, and self-evolving autonomous agents." />
   <meta property="og:url" content="https://amazing-j.github.io/" />
   <meta property="og:image" content="https://amazing-j.github.io/avatar.png" />
-  <meta property="og:image:alt" content="Portrait of Jie Zhu, LLM Algorithm Expert and AutoLab Product Lead" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230F172A'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='ui-monospace,SFMono-Regular,Menlo,monospace' font-size='26' font-weight='700' fill='%23F8FAFC'%3EJZ%3C/text%3E%3C/svg%3E" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jie Zhu","jobTitle":"LLM Algorithm Expert & AutoLab Product Lead","worksFor":{"@type":"Organization","name":"Alibaba Cloud"},"url":"https://amazing-j.github.io/","image":"https://amazing-j.github.io/avatar.png","email":"mailto:zhujie951121@gmail.com","sameAs":["https://scholar.google.com.hk/citations?user=i8l6R6AAAAAJ","https://github.com/Amazing-J","https://x.com/Amazing_Jie95","https://huggingface.co/DianJin","https://dianjin.fis.aliyuncs.com/autolab/","https://github.com/aliyun/qwen-dianjin"],"knowsAbout":["LLM Post-Training (SFT / RL / PRM)","Agent Recursive Self-Improvement (RSI)","Controllable Trajectory Synthesis","Financial Reasoning & Compliance","Multi-Turn Empathetic & Task Dialogue","Agentic Benchmarks & Red Teaming"]}</script>
+  <meta property="og:image:alt" content="Portrait of Jie Zhu, LLM Algorithm Expert at Alibaba Cloud" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23111827'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='ui-monospace,SFMono-Regular,Menlo,monospace' font-size='26' font-weight='700' fill='%23FFFFFF'%3EJZ%3C/text%3E%3C/svg%3E" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jie Zhu","jobTitle":"LLM Algorithm Expert","worksFor":{"@type":"Organization","name":"Alibaba Cloud"},"url":"https://amazing-j.github.io/","image":"https://amazing-j.github.io/avatar.png","email":"mailto:zhujie951121@gmail.com","sameAs":["https://scholar.google.com.hk/citations?user=i8l6R6AAAAAJ","https://x.com/Amazing_Jie95","https://github.com/aliyun/qwen-dianjin"],"knowsAbout":["LLM Post-Training","Evaluation Methodology","Reasoning and Safety Post-Training","Autonomous Agents","Recursive Self-Improvement"]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" media="print" onload="this.media='all'" />
   <style>
-    /* Crisp Swiss Light Default (Zero FOUC) */
+    /* Minimal Academic Light Default (Zero FOUC) */
     :root,
     [data-theme="light"] {
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
       --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      --radius-sm: 8px;
-      --radius-md: 12px;
-      --radius-lg: 16px;
-      --radius-pill: 9999px;
       --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-      --transition-fast: 180ms cubic-bezier(0.16, 1, 0.3, 1);
-      --transition-med: 280ms cubic-bezier(0.16, 1, 0.3, 1);
+      --transition-fast: 160ms cubic-bezier(0.16, 1, 0.3, 1);
 
-      --bg: #F8FAFC;
-      --bg-elevated: #FFFFFF;
-      --bg-card: #FFFFFF;
-      --bg-card-solid: #FFFFFF;
-      --bg-subtle: #F3F6FA;
-      --bg-subtle-hover: #EBF0F6;
-      --bg-header: rgba(248, 250, 252, 0.9);
+      --bg: #FFFFFF;
+      --bg-subtle: #F7F8FA;
+      --bg-hover: #F5F6F8;
+      --bg-header: rgba(255, 255, 255, 0.9);
       --bg-modal: #FFFFFF;
-      --bg-backdrop: rgba(15, 23, 42, 0.44);
+      --bg-backdrop: rgba(15, 23, 42, 0.38);
 
-      --border: rgba(15, 23, 42, 0.11);
-      --border-strong: rgba(15, 23, 42, 0.22);
-      --border-subtle: rgba(15, 23, 42, 0.08);
-      --svg-edge-idle: #64748B;
+      --border: #E5E7EB;
+      --border-subtle: #F0F1F4;
+      --border-strong: #CBD5E1;
 
-      --text: #0F172A;
-      --text-secondary: #334155;
-      --text-muted: #4E5D72;
+      --text: #111827;
+      --text-secondary: #4B5563;
+      --text-muted: #6B7280;
 
-      --accent-blue: #2563EB;
-      --accent-blue-soft: rgba(37, 99, 235, 0.08);
-      --accent-blue-border: rgba(37, 99, 235, 0.28);
-      --accent-sky: #0369A1;
-      --accent-sky-soft: rgba(3, 105, 161, 0.085);
-      --accent-sky-border: rgba(3, 105, 161, 0.28);
-      --accent-indigo: #4338CA;
-      --accent-indigo-soft: rgba(67, 56, 202, 0.085);
-      --accent-indigo-border: rgba(67, 56, 202, 0.26);
-      --accent-emerald: #047857;
-      --accent-emerald-soft: rgba(4, 120, 87, 0.09);
-      --accent-emerald-border: rgba(4, 120, 87, 0.28);
-      --accent-amber: #B45309;
-      --accent-amber-soft: rgba(180, 83, 9, 0.09);
+      --accent: #1D4ED8;
+      --accent-soft: rgba(29, 78, 216, 0.07);
+      --accent-border: rgba(29, 78, 216, 0.25);
 
-      --banner-bg: #0F172A;
-      --banner-fg: #F8FAFC;
-      --banner-accent: #38BDF8;
+      --success: #047857;
+      --success-soft: rgba(4, 120, 87, 0.08);
+      --success-border: rgba(4, 120, 87, 0.25);
 
-      --glow-top-1: rgba(3, 105, 161, 0.075);
-      --glow-top-2: rgba(67, 56, 202, 0.06);
-      --grid-dot: rgba(15, 23, 42, 0.06);
-      --card-spotlight: rgba(3, 105, 161, 0.055);
-      --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.05), 0 10px 26px -18px rgba(15, 23, 42, 0.16);
-      --shadow-modal: 0 28px 72px -14px rgba(15, 23, 42, 0.28), 0 0 0 1px rgba(15, 23, 42, 0.12);
-      --pub-row-hover-bg: #FFFFFF;
-      --pub-row-hover-shadow: 0 4px 16px -8px rgba(15, 23, 42, 0.16), 0 0 0 1px rgba(15, 23, 42, 0.1);
+      --amber: #B45309;
+      --amber-soft: rgba(180, 83, 9, 0.08);
+
       --btn-primary-hover-fg: #FFFFFF;
+      --shadow-modal: 0 24px 64px -16px rgba(15, 23, 42, 0.24), 0 0 0 1px rgba(15, 23, 42, 0.08);
 
-      --bib-key: #0369A1;
+      --bib-key: #1D4ED8;
       --bib-type: #4338CA;
-      --bib-val: #0F172A;
-      --bib-punct: #64748B;
+      --bib-val: #111827;
+      --bib-punct: #6B7280;
     }
 
-    /* Dark Obsidian Override */
+    /* Calm Obsidian Dark Override */
     [data-theme="dark"] {
-      --bg: #090B10;
-      --bg-elevated: #0E1118;
-      --bg-card: rgba(15, 19, 28, 0.84);
-      --bg-card-solid: #0F131C;
-      --bg-subtle: rgba(255, 255, 255, 0.04);
-      --bg-subtle-hover: rgba(255, 255, 255, 0.075);
-      --bg-header: rgba(9, 11, 16, 0.84);
-      --bg-modal: #0E121B;
-      --bg-backdrop: rgba(4, 6, 10, 0.72);
+      --bg: #0B0D10;
+      --bg-subtle: #12151B;
+      --bg-hover: rgba(255, 255, 255, 0.035);
+      --bg-header: rgba(11, 13, 16, 0.88);
+      --bg-modal: #11141B;
+      --bg-backdrop: rgba(0, 0, 0, 0.7);
 
       --border: rgba(255, 255, 255, 0.1);
-      --border-strong: rgba(255, 255, 255, 0.2);
       --border-subtle: rgba(255, 255, 255, 0.06);
-      --svg-edge-idle: rgba(148, 163, 184, 0.62);
+      --border-strong: rgba(255, 255, 255, 0.18);
 
-      --text: #F3F5F8;
-      --text-secondary: #A9B2C2;
-      --text-muted: #828DA1;
+      --text: #F1F3F5;
+      --text-secondary: #A1A9B7;
+      --text-muted: #767F8E;
 
-      --accent-blue: #60A5FA;
-      --accent-blue-soft: rgba(96, 165, 250, 0.13);
-      --accent-blue-border: rgba(96, 165, 250, 0.34);
-      --accent-sky: #38BDF8;
-      --accent-sky-soft: rgba(56, 189, 248, 0.12);
-      --accent-sky-border: rgba(56, 189, 248, 0.34);
-      --accent-indigo: #818CF8;
-      --accent-indigo-soft: rgba(129, 140, 248, 0.12);
-      --accent-indigo-border: rgba(129, 140, 248, 0.34);
-      --accent-emerald: #34D399;
-      --accent-emerald-soft: rgba(52, 211, 153, 0.12);
-      --accent-emerald-border: rgba(52, 211, 153, 0.34);
-      --accent-amber: #FBBF24;
-      --accent-amber-soft: rgba(251, 191, 36, 0.12);
+      --accent: #60A5FA;
+      --accent-soft: rgba(96, 165, 250, 0.12);
+      --accent-border: rgba(96, 165, 250, 0.32);
 
-      --banner-bg: rgba(56, 189, 248, 0.09);
-      --banner-fg: #E2E8F0;
-      --banner-accent: #38BDF8;
+      --success: #34D399;
+      --success-soft: rgba(52, 211, 153, 0.12);
+      --success-border: rgba(52, 211, 153, 0.32);
 
-      --glow-top-1: rgba(56, 189, 248, 0.085);
-      --glow-top-2: rgba(129, 140, 248, 0.07);
-      --grid-dot: rgba(255, 255, 255, 0.045);
-      --card-spotlight: rgba(56, 189, 248, 0.08);
-      --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 12px 32px -16px rgba(0, 0, 0, 0.65);
-      --shadow-modal: 0 24px 80px -12px rgba(0, 0, 0, 0.82), 0 0 0 1px rgba(255, 255, 255, 0.12);
-      --pub-row-hover-bg: rgba(255, 255, 255, 0.045);
-      --pub-row-hover-shadow: 0 0 0 1px rgba(255, 255, 255, 0.09);
-      --btn-primary-hover-fg: #071019;
+      --amber: #FBBF24;
+      --amber-soft: rgba(251, 191, 36, 0.12);
 
-      --bib-key: #38BDF8;
-      --bib-type: #818CF8;
-      --bib-val: #E2E8F0;
-      --bib-punct: #828DA1;
+      --btn-primary-hover-fg: #090D16;
+      --shadow-modal: 0 24px 72px -12px rgba(0, 0, 0, 0.78), 0 0 0 1px rgba(255, 255, 255, 0.1);
+
+      --bib-key: #60A5FA;
+      --bib-type: #A5B4FC;
+      --bib-val: #E5E7EB;
+      --bib-punct: #767F8E;
     }
 
     *, *::before, *::after {
@@ -171,10 +128,10 @@
       font-family: var(--font-sans);
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
       font-size: 14.5px;
       overflow-x: clip;
-      transition: background-color 220ms ease, color 220ms ease;
+      transition: background-color 200ms ease, color 200ms ease;
     }
 
     .top-anchor {
@@ -183,26 +140,6 @@
       left: 0;
       width: 1px;
       height: 1px;
-    }
-
-    .ambient-bg {
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      background:
-        radial-gradient(640px 420px at 18% -4%, var(--glow-top-1), transparent 70%),
-        radial-gradient(680px 440px at 82% -6%, var(--glow-top-2), transparent 72%);
-    }
-
-    .ambient-bg::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background-image: radial-gradient(var(--grid-dot) 1px, transparent 1px);
-      background-size: 24px 24px;
-      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.65) 0%, rgba(0, 0, 0, 0.15) 45%, transparent 80%);
-      -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.65) 0%, rgba(0, 0, 0, 0.15) 45%, transparent 80%);
     }
 
     a {
@@ -222,8 +159,9 @@
     a:focus-visible,
     button:focus-visible,
     input:focus-visible {
-      outline: 2px solid var(--accent-sky);
+      outline: 2px solid var(--accent);
       outline-offset: 2px;
+      border-radius: 4px;
     }
 
     code, .mono {
@@ -233,337 +171,107 @@
 
     .container {
       width: 100%;
-      max-width: 1120px;
+      max-width: 840px;
       margin-inline: auto;
       padding-inline: 24px;
     }
 
-    /* Sticky Top Utility Bar */
+    /* Sticky Minimal Topbar */
     .topbar {
       position: sticky;
       top: 0;
       z-index: 40;
       background: var(--bg-header);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
     }
 
     .topbar-inner {
-      min-height: 56px;
+      min-height: 54px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 16px;
     }
 
     .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
+      font-size: 15px;
       font-weight: 600;
-      font-size: 14px;
       letter-spacing: -0.015em;
+      color: var(--text);
       white-space: nowrap;
       flex-shrink: 0;
     }
 
-    .brand-mark {
-      width: 24px;
-      height: 24px;
-      border-radius: 7px;
-      border: 1px solid var(--border-strong);
-      background: linear-gradient(135deg, var(--accent-sky-soft), var(--accent-indigo-soft));
-      display: inline-flex;
+    .topbar-right {
+      display: flex;
       align-items: center;
-      justify-content: center;
-      font-family: var(--font-mono);
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--text);
-      letter-spacing: -0.03em;
-    }
-
-    .brand-sub {
-      color: var(--text-muted);
-      font-weight: 400;
-      font-size: 13px;
+      gap: 20px;
+      min-width: 0;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 4px;
+      gap: 18px;
     }
 
     .nav-links a {
-      display: inline-flex;
-      align-items: center;
-      min-height: 32px;
-      padding: 4px 10px;
-      border-radius: var(--radius-sm);
-      font-size: 13px;
-      font-weight: 500;
+      font-size: 13.5px;
+      font-weight: 450;
       color: var(--text-secondary);
       white-space: nowrap;
-      transition: color var(--transition-fast), background-color var(--transition-fast);
+      transition: color var(--transition-fast);
     }
 
     .nav-links a:hover {
       color: var(--text);
-      background: var(--bg-subtle);
-    }
-
-    .utility-controls {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-shrink: 0;
     }
 
     .theme-btn {
-      min-height: 32px;
-      padding: 0 12px;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--border);
-      background: var(--bg-subtle);
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      font-size: 12px;
-      font-weight: 500;
-      color: var(--text-secondary);
-      transition: all var(--transition-fast);
-    }
-
-    .theme-btn:hover {
-      border-color: var(--border-strong);
-      color: var(--text);
-      background: var(--bg-subtle-hover);
-    }
-
-    .theme-btn svg {
-      width: 13.5px;
-      height: 13.5px;
-    }
-
-    /* Main vertical rhythm */
-    main.page-main {
-      padding-block: 40px 80px;
-      display: flex;
-      flex-direction: column;
-      gap: 56px;
-    }
-
-    /* Hero Section */
-    .hero {
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .hero-top-row {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .status-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      min-height: 32px;
-      padding: 5px 13px 5px 10px;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--accent-emerald-border);
-      background: var(--accent-emerald-soft);
-      font-family: var(--font-mono);
-      font-size: 12px;
-      font-weight: 500;
-      color: var(--accent-emerald);
-      letter-spacing: -0.01em;
-      transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
-    }
-
-    .status-pill:hover {
-      transform: translateY(-1px);
-      box-shadow: 0 0 24px -6px var(--accent-emerald);
-    }
-
-    .pulse-dot {
-      position: relative;
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--accent-emerald);
-      flex-shrink: 0;
-    }
-
-    .pulse-dot::before {
-      content: '';
-      position: absolute;
-      inset: -4px;
-      border-radius: 50%;
-      background: var(--accent-emerald);
-      opacity: 0.45;
-      animation: pulse-ring 2.2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
-    }
-
-    @keyframes pulse-ring {
-      0% { transform: scale(0.75); opacity: 0.65; }
-      70% { transform: scale(1.85); opacity: 0; }
-      100% { transform: scale(1.85); opacity: 0; }
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) auto;
-      gap: 32px;
-      align-items: start;
-    }
-
-    .hero-copy {
-      min-width: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .hero-name {
-      margin: 0;
-      font-size: clamp(34px, 4.5vw, 46px);
-      font-weight: 700;
-      letter-spacing: -0.035em;
-      line-height: 1.06;
-      color: var(--text);
-    }
-
-    .hero-role {
-      font-size: 15.5px;
-      font-weight: 500;
-      color: var(--text);
-      letter-spacing: -0.01em;
-    }
-
-    .hero-bio {
-      margin: 4px 0 0;
-      max-width: 78ch;
-      font-size: 14.5px;
-      line-height: 1.7;
-      color: var(--text-secondary);
-    }
-
-    .interest-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 2px;
-    }
-
-    .interest-chip {
+      gap: 5px;
+      min-height: 28px;
       padding: 3px 9px;
       border-radius: 6px;
       border: 1px solid var(--border);
-      background: var(--bg-subtle);
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      color: var(--text-secondary);
-    }
-
-    .avatar-wrap {
-      position: relative;
-      width: 124px;
-      height: 124px;
-      border-radius: 22px;
-      padding: 3px;
-      background: linear-gradient(145deg, var(--border-strong), var(--border-subtle) 55%, var(--accent-sky-border));
-      box-shadow: var(--shadow-card);
-      flex-shrink: 0;
-    }
-
-    .avatar-img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      border-radius: 19px;
-      object-fit: cover;
-      object-position: 58% center;
-      background: var(--bg-elevated);
-    }
-
-    .hero-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      padding-top: 2px;
-    }
-
-    .link-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      min-height: 34px;
-      padding: 6px 12px;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--border);
-      background: var(--bg-card);
-      font-size: 13px;
+      background: transparent;
+      font-size: 12px;
       font-weight: 500;
       color: var(--text-secondary);
-      transition: all var(--transition-fast);
-    }
-
-    .link-pill svg {
-      width: 14px;
-      height: 14px;
-      color: var(--text-muted);
-      transition: color var(--transition-fast);
+      white-space: nowrap;
       flex-shrink: 0;
+      transition: color var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
     }
 
-    .link-pill:hover {
-      border-color: var(--accent-sky-border);
-      background: var(--accent-sky-soft);
+    .theme-btn:hover {
       color: var(--text);
-      transform: translateY(-1px);
-    }
-
-    .link-pill:hover svg {
-      color: var(--accent-sky);
-    }
-
-    .link-pill.secondary {
+      border-color: var(--border-strong);
       background: var(--bg-subtle);
-      font-size: 12.5px;
-      padding: 6px 11px;
     }
 
-    /* Anchor Scroll Offsets */
+    .theme-btn svg {
+      width: 13px;
+      height: 13px;
+    }
+
+    /* Main Content Rhythm */
+    main.page-main {
+      padding-block: 36px 64px;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
     section[id], article[id], #top {
-      scroll-margin-top: 84px;
+      scroll-margin-top: 72px;
     }
 
-    .section-head {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 18px;
-    }
-
-    .section-title-group {
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-    }
-
-    .section-index {
-      font-family: var(--font-mono);
-      font-size: 12px;
-      color: var(--accent-sky);
-      font-weight: 600;
+    .section-divider {
+      padding-top: 30px;
+      border-top: 1px solid var(--border);
     }
 
     .section-title {
@@ -574,897 +282,241 @@
       color: var(--text);
     }
 
-    .section-sub {
-      font-size: 13px;
-      color: var(--text-muted);
-    }
-
-    /* 12-Column Swiss Bento Grid (2-col starts at >= 1040px, natural height) */
-    .bento-grid {
+    /* Hero Section */
+    .hero-grid {
       display: grid;
-      grid-template-columns: repeat(12, minmax(0, 1fr));
-      gap: 16px;
+      grid-template-columns: minmax(0, 1fr) 116px;
+      gap: 36px;
       align-items: start;
     }
 
-    .bento-card {
-      position: relative;
-      border-radius: var(--radius-lg);
-      border: 1px solid var(--border);
-      background: var(--bg-card);
-      box-shadow: var(--shadow-card);
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
+    .hero-copy {
       min-width: 0;
-      overflow: hidden;
-      transition: border-color var(--transition-med), background-color var(--transition-med);
     }
 
-    @media (hover: hover) and (pointer: fine) {
-      .bento-card::before {
-        content: '';
-        position: absolute;
-        inset: 0;
-        border-radius: inherit;
-        background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 0%), var(--card-spotlight), transparent 65%);
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity 260ms ease;
-      }
-
-      .bento-card:hover::before {
-        opacity: 1;
-      }
+    .hero-name {
+      margin: 0;
+      font-size: clamp(28px, 3.8vw, 34px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      color: var(--text);
     }
 
-    .bento-card:hover {
-      border-color: var(--border-strong);
+    .hero-role {
+      margin: 6px 0 0;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      letter-spacing: -0.01em;
     }
 
-    .bento-card > * {
-      position: relative;
-      z-index: 1;
-    }
-
-    .span-12 { grid-column: span 12; }
-    .span-7 { grid-column: span 7; }
-    .span-6 { grid-column: span 6; }
-    .span-5 { grid-column: span 5; }
-
-    /* Unified 3-Stage Research Architecture Board */
-    .arch-board {
-      gap: 16px;
-    }
-
-    .arch-board-head {
+    .hero-bio {
+      margin-top: 13px;
       display: flex;
       flex-direction: column;
-      gap: 4px;
+      gap: 9px;
     }
 
-    .arch-board-title {
+    .hero-bio p {
       margin: 0;
-      font-size: clamp(17.5px, 2vw, 20px);
-      font-weight: 700;
-      letter-spacing: -0.025em;
-      color: var(--text);
-      line-height: 1.25;
+      font-size: 14.5px;
+      line-height: 1.68;
+      color: var(--text-secondary);
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
     }
 
-    .arch-board-sub {
-      margin: 0;
-      font-size: 13px;
+    .hero-links {
+      margin-top: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 20px;
+    }
+
+    .hero-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: color var(--transition-fast);
+    }
+
+    .hero-link svg {
+      width: 14px;
+      height: 14px;
       color: var(--text-muted);
+      flex-shrink: 0;
+      transition: color var(--transition-fast);
     }
 
-    .arch-stages-grid {
+    .hero-link:hover {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+    }
+
+    .hero-link:hover svg {
+      color: var(--accent);
+    }
+
+    .avatar-wrap {
+      width: 116px;
+      height: 116px;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      flex-shrink: 0;
+      margin-top: 4px;
+    }
+
+    .avatar-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 58% center;
+    }
+
+    /* Research Section */
+    .research-overview {
+      margin: 10px 0 20px;
+      width: 100%;
+      font-size: 14.5px;
+      line-height: 1.68;
+      color: var(--text-secondary);
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+    }
+
+    .research-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) 22px minmax(0, 1fr) 22px minmax(0, 1fr);
-      gap: 10px 6px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 26px;
       align-items: stretch;
     }
 
-    .stage-connector {
+    .research-col {
+      border-top: 1px solid var(--border);
+      padding-top: 13px;
       display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: var(--font-mono);
-      font-size: 16px;
-      font-weight: 700;
-      color: var(--accent-blue);
+      flex-direction: column;
+      gap: 9px;
+      min-width: 0;
+    }
+
+    .research-col-title {
+      margin: 0;
+      font-size: 14.5px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    .research-col-desc {
+      margin: 0;
+      font-size: 13.4px;
+      line-height: 1.66;
+      color: var(--text-secondary);
+      flex-grow: 1;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+    }
+
+    .research-refs {
+      margin-top: 4px;
+      font-size: 12.2px;
+      line-height: 1.75;
+      color: var(--text-muted);
+    }
+
+    .ref-item {
+      display: inline-block;
+      white-space: nowrap;
+    }
+
+    .ref-link {
+      display: inline;
+      font-size: inherit;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: color var(--transition-fast);
+    }
+
+    .ref-link:hover {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+    }
+
+    .ref-sep {
+      margin-inline: 5px;
+      color: var(--border-strong);
       user-select: none;
     }
 
-    .stage-connector .conn-v {
-      display: none;
-    }
-
-    .arch-stage-col {
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border);
-      border-top-width: 3px;
-      background: var(--bg-subtle);
-      padding: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      min-width: 0;
-    }
-
-    .arch-stage-col.tone-blue { border-top-color: var(--accent-blue); }
-    .arch-stage-col.tone-indigo { border-top-color: var(--accent-indigo); }
-    .arch-stage-col.tone-emerald { border-top-color: var(--accent-emerald); }
-
-    .stage-col-head {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .stage-code {
-      font-family: var(--font-mono);
-      font-size: 10.5px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-
-    .tone-blue .stage-code { color: var(--accent-blue); }
-    .tone-indigo .stage-code { color: var(--accent-indigo); }
-    .tone-emerald .stage-code { color: var(--accent-emerald); }
-
-    .stage-col-title {
-      margin: 0;
-      font-size: 14.5px;
-      font-weight: 700;
-      letter-spacing: -0.015em;
-      color: var(--text);
-      line-height: 1.3;
-    }
-
-    .stage-col-sub {
-      margin: 0;
-      font-size: 11.8px;
-      color: var(--text-muted);
-      line-height: 1.4;
-    }
-
-    .stage-items {
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      flex-grow: 1;
-    }
-
-    .stage-item {
-      width: 100%;
-      text-align: left;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      padding: 9px 10px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border);
-      background: var(--bg-card-solid);
-      transition: border-color var(--transition-fast), background-color var(--transition-fast), transform var(--transition-fast);
-    }
-
-    .stage-item.is-interactive:hover {
-      border-color: var(--accent-sky-border);
-      background: var(--bg-elevated);
-      transform: translateY(-1px);
-    }
-
-    .stage-item-top {
+    /* Publications Section */
+    .pub-header-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 6px;
       flex-wrap: wrap;
-    }
-
-    .stage-item-title {
-      font-size: 12.4px;
-      font-weight: 600;
-      color: var(--text);
-      line-height: 1.3;
-    }
-
-    .stage-item-badge {
-      font-family: var(--font-mono);
-      font-size: 10px;
-      font-weight: 500;
-      padding: 1px 6px;
-      border-radius: 5px;
-      border: 1px solid var(--border);
-      background: var(--bg-subtle);
-      color: var(--text-secondary);
-      white-space: nowrap;
-    }
-
-    .stage-item-badge.is-accent {
-      border-color: var(--accent-emerald-border);
-      background: var(--accent-emerald-soft);
-      color: var(--accent-emerald);
-      font-weight: 600;
-    }
-
-    .stage-item-desc {
-      margin: 0;
-      font-size: 11.4px;
-      line-height: 1.44;
-      color: var(--text-secondary);
-    }
-
-    .stage-jump-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-      margin-top: 2px;
-    }
-
-    .stage-jump-chip {
-      display: inline-flex;
-      align-items: center;
-      min-height: 28px;
-      padding: 2px 8px;
-      border-radius: 5px;
-      border: 1px solid var(--accent-blue-border);
-      background: var(--accent-blue-soft);
-      color: var(--accent-blue);
-      font-family: var(--font-mono);
-      font-size: 10.5px;
-      font-weight: 500;
-      transition: all var(--transition-fast);
-    }
-
-    .stage-jump-chip:hover {
-      border-color: var(--accent-blue);
-      background: var(--accent-sky-soft);
-      color: var(--accent-sky);
-    }
-
-    .flywheel-banner {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 10px 14px;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border-strong);
-      background: var(--banner-bg);
-      color: var(--banner-fg);
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      line-height: 1.5;
-    }
-
-    .flywheel-banner-icon {
-      color: var(--banner-accent);
-      font-size: 14px;
-      font-weight: 700;
-      flex-shrink: 0;
-    }
-
-    .card-header {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .card-eyebrow {
-      font-family: var(--font-mono);
-      font-size: 11px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--accent-sky);
-      margin-bottom: 4px;
-    }
-
-    .card-title {
-      margin: 0;
-      font-size: 16px;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      line-height: 1.32;
-      color: var(--text);
-    }
-
-    .card-lead {
-      margin: 0;
-      font-size: 13px;
-      line-height: 1.58;
-      color: var(--text-secondary);
-    }
-
-    .card-ext-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      min-height: 30px;
-      padding: 4px 11px;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--border);
-      background: var(--bg-subtle);
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      color: var(--text-secondary);
-      white-space: nowrap;
-      flex-shrink: 0;
-      transition: all var(--transition-fast);
-    }
-
-    .card-ext-link:hover {
-      border-color: var(--accent-sky-border);
-      color: var(--accent-sky);
-      background: var(--accent-sky-soft);
-    }
-
-    /* Pillar 1: AutoLab Dual-Engine Interactive Architecture */
-    .autolab-controls {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-    }
-
-    .engine-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      min-height: 32px;
-      padding: 5px 12px;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--border);
-      background: var(--bg-subtle);
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      font-weight: 500;
-      color: var(--text-secondary);
-      transition: all var(--transition-fast);
-    }
-
-    .engine-btn .dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--text-muted);
-      transition: background-color var(--transition-fast);
-    }
-
-    .engine-btn[data-engine="env"][aria-pressed="true"] {
-      border-color: var(--accent-sky-border);
-      background: var(--accent-sky-soft);
-      color: var(--accent-sky);
-    }
-    .engine-btn[data-engine="env"][aria-pressed="true"] .dot { background: var(--accent-sky); }
-
-    .engine-btn[data-engine="model"][aria-pressed="true"] {
-      border-color: var(--accent-indigo-border);
-      background: var(--accent-indigo-soft);
-      color: var(--accent-indigo);
-    }
-    .engine-btn[data-engine="model"][aria-pressed="true"] .dot { background: var(--accent-indigo); }
-
-    .engine-btn[data-engine="agent"][aria-pressed="true"] {
-      border-color: var(--accent-emerald-border);
-      background: var(--accent-emerald-soft);
-      color: var(--accent-emerald);
-    }
-    .engine-btn[data-engine="agent"][aria-pressed="true"] .dot { background: var(--accent-emerald); }
-
-    .arch-stage {
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border);
-      background: var(--bg-subtle);
-      padding: 12px 10px 10px;
-    }
-
-    .arch-svg {
-      display: block;
-      width: 100%;
-      height: auto;
-      overflow: visible;
-    }
-
-    .svg-node {
-      cursor: pointer;
-    }
-
-    .svg-node .node-box {
-      fill: var(--bg-card-solid);
-      stroke: var(--border-strong);
-      stroke-width: 1.4;
-      transition: stroke var(--transition-fast), fill var(--transition-fast);
-    }
-
-    .svg-node:hover .node-box {
-      stroke: var(--text-muted);
-    }
-
-    .svg-node .node-title {
-      fill: var(--text);
-      font-family: var(--font-mono);
-      font-size: 14.5px;
-      font-weight: 600;
-    }
-
-    .svg-node .node-role {
-      fill: var(--text-muted);
-      font-family: var(--font-sans);
-      font-size: 12px;
-      font-weight: 500;
-    }
-
-    .svg-node.active[data-engine="env"] .node-box {
-      stroke: var(--accent-sky);
-      stroke-width: 2;
-      fill: var(--accent-sky-soft);
-    }
-
-    .svg-node.active[data-engine="model"] .node-box {
-      stroke: var(--accent-indigo);
-      stroke-width: 2;
-      fill: var(--accent-indigo-soft);
-    }
-
-    .svg-node.active[data-engine="agent"] .node-box {
-      stroke: var(--accent-emerald);
-      stroke-width: 2;
-      fill: var(--accent-emerald-soft);
-    }
-
-    .svg-edge {
-      fill: none;
-      stroke: var(--svg-edge-idle);
-      stroke-width: 1.6;
-      stroke-dasharray: 5 4;
-      transition: stroke var(--transition-fast), stroke-width var(--transition-fast);
-      animation: flow-dash 18s linear infinite;
-    }
-
-    .svg-edge.lit-sky { stroke: var(--accent-sky); stroke-width: 2.1; }
-    .svg-edge.lit-indigo { stroke: var(--accent-indigo); stroke-width: 2.1; }
-    .svg-edge.lit-emerald { stroke: var(--accent-emerald); stroke-width: 2.1; }
-
-    @keyframes flow-dash {
-      to { stroke-dashoffset: -126; }
-    }
-
-    .svg-hub-box {
-      fill: var(--bg-elevated);
-      stroke: var(--border-strong);
-      stroke-width: 1.1;
-    }
-
-    .svg-hub-text {
-      fill: var(--text-secondary);
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      font-weight: 600;
-    }
-
-    .svg-feedback-label {
-      fill: var(--text-muted);
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      font-weight: 500;
-    }
-
-    .loop-legend {
-      margin: 8px 2px 0;
-      font-size: 11.8px;
-      line-height: 1.5;
-      color: var(--text-muted);
-    }
-
-    .engine-inspector {
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border);
-      background: var(--bg-subtle);
-      padding: 12px 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .inspector-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .inspector-name {
-      font-family: var(--font-mono);
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--text);
-    }
-
-    .inspector-badge {
-      font-family: var(--font-mono);
-      font-size: 11px;
-      color: var(--text-muted);
-    }
-
-    .inspector-desc {
-      margin: 0;
-      font-size: 12.8px;
-      line-height: 1.56;
-      color: var(--text-secondary);
-    }
-
-    .micro-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 2px;
-    }
-
-    .micro-tag {
-      padding: 3px 8px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      background: var(--bg-subtle);
-      font-family: var(--font-mono);
-      font-size: 11px;
-      color: var(--text-muted);
-    }
-
-    /* Pillar 2: DianJin Data Flywheel — Focused Methodology Card */
-    .flywheel-strip {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 6px;
-      padding: 9px 12px;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--accent-sky-border);
-      background: var(--accent-sky-soft);
-      font-family: var(--font-mono);
-      font-size: 11.2px;
-      color: var(--text);
-    }
-
-    .flywheel-arrow {
-      color: var(--accent-sky);
-      font-weight: 600;
-    }
-
-    .sub-block-label {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      font-family: var(--font-mono);
-      font-size: 10.5px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--text-muted);
-      margin-bottom: 7px;
-    }
-
-    .model-matrix {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
-    }
-
-    .model-tile {
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border);
-      background: var(--bg-subtle);
-      padding: 10px 11px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      min-width: 0;
-      transition: border-color var(--transition-fast), background-color var(--transition-fast);
-    }
-
-    .model-tile:hover {
-      border-color: var(--accent-sky-border);
-      background: var(--bg-subtle-hover);
-    }
-
-    .model-tile-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-
-    .model-name {
-      font-family: var(--font-mono);
-      font-size: 11.4px;
-      font-weight: 600;
-      color: var(--text);
-      line-height: 1.25;
-    }
-
-    .model-tag {
-      font-family: var(--font-mono);
-      font-size: 10px;
-      font-weight: 500;
-      padding: 1px 6px;
-      border-radius: 5px;
-      background: var(--accent-indigo-soft);
-      color: var(--accent-indigo);
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    .model-tag.sky {
-      background: var(--accent-sky-soft);
-      color: var(--accent-sky);
-    }
-
-    .model-tag.emerald {
-      background: var(--accent-emerald-soft);
-      color: var(--accent-emerald);
-    }
-
-    .model-desc {
-      font-size: 11.5px;
-      line-height: 1.44;
-      color: var(--text-secondary);
-    }
-
-    .metrics-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
-    }
-
-    .metric-tile {
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border);
-      background: var(--bg-subtle);
-      padding: 10px 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .metric-val {
-      font-family: var(--font-mono);
-      font-size: 16px;
-      font-weight: 700;
-      color: var(--accent-sky);
-      letter-spacing: -0.02em;
-    }
-
-    .metric-label {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--text);
-    }
-
-    .metric-sub {
-      font-size: 11.2px;
-      color: var(--text-muted);
-      line-height: 1.38;
-    }
-
-    .eco-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
-    }
-
-    .eco-tile {
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border);
-      background: var(--bg-subtle);
-      padding: 10px 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-    }
-
-    .eco-name {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--text);
-    }
-
-    .eco-desc {
-      font-size: 11.4px;
-      line-height: 1.44;
-      color: var(--text-secondary);
-    }
-
-    /* Section 02: Recent News Swiss Panel */
-    .swiss-panel {
-      border-radius: var(--radius-lg);
-      border: 1px solid var(--border);
-      background: var(--bg-card);
-      box-shadow: var(--shadow-card);
-      padding: 20px 22px;
-      min-width: 0;
-    }
-
-    .news-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .news-item {
-      display: grid;
-      grid-template-columns: 72px minmax(0, 1fr);
-      gap: 14px;
-      align-items: baseline;
-      border-bottom: 1px solid var(--border-subtle);
-    }
-
-    .news-item:last-child {
-      border-bottom: none;
-    }
-
-    .news-date {
-      font-family: var(--font-mono);
-      font-size: 12px;
-      color: var(--text-muted);
-      flex-shrink: 0;
-      padding-block: 8px;
-    }
-
-    .news-link {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) auto;
-      gap: 12px;
-      align-items: baseline;
-      padding: 8px 10px;
-      margin-inline: -10px;
-      border-radius: var(--radius-sm);
-      transition: background-color var(--transition-fast);
-    }
-
-    a.news-link:hover {
-      background: var(--bg-subtle);
-    }
-
-    .news-text {
-      font-size: 13.5px;
-      line-height: 1.56;
-      color: var(--text-secondary);
-      min-width: 0;
-    }
-
-    .news-text strong {
-      color: var(--text);
-      font-weight: 600;
-    }
-
-    .news-text code {
-      font-size: 11.5px;
-      padding: 1px 5px;
-      border-radius: 4px;
-      background: var(--bg-subtle);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-    }
-
-    .news-arrow {
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      color: var(--text-muted);
-      padding: 2px 6px;
-      border-radius: 5px;
-      transition: color var(--transition-fast), background-color var(--transition-fast);
-    }
-
-    a.news-link:hover .news-arrow {
-      color: var(--accent-sky);
-      background: var(--accent-sky-soft);
-    }
-
-    /* Section 03: Publications */
-    .pub-toolbar {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
+      gap: 12px 16px;
       margin-bottom: 16px;
     }
 
-    .pub-controls-row {
+    .pub-title-group {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
+      align-items: baseline;
+      gap: 10px;
     }
 
-    .filter-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-
-    .filter-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      min-height: 32px;
-      padding: 5px 12px;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--border);
-      background: var(--bg-subtle);
-      font-size: 12.5px;
-      font-weight: 500;
-      color: var(--text-secondary);
-      transition: all var(--transition-fast);
-    }
-
-    .filter-pill .count {
-      font-family: var(--font-mono);
-      font-size: 11px;
+    .pub-count {
+      font-size: 12px;
       color: var(--text-muted);
-    }
-
-    .filter-pill:hover {
-      border-color: var(--border-strong);
-      color: var(--text);
-    }
-
-    .filter-pill.active,
-    .filter-pill[aria-pressed="true"] {
-      border-color: var(--accent-sky-border);
-      background: var(--accent-sky-soft);
-      color: var(--accent-sky);
-    }
-
-    .filter-pill.active .count,
-    .filter-pill[aria-pressed="true"] .count {
-      color: var(--accent-sky);
-    }
-
-    .pub-search-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
     }
 
     .pub-search-box {
       position: relative;
       display: flex;
       align-items: center;
-      width: 300px;
+      width: 240px;
       max-width: 100%;
     }
 
     .pub-search-icon {
       position: absolute;
-      left: 11px;
-      width: 14px;
-      height: 14px;
+      left: 10px;
+      width: 13px;
+      height: 13px;
       color: var(--text-muted);
       pointer-events: none;
     }
 
     .pub-search-box input {
       width: 100%;
-      height: 36px;
-      padding: 0 32px 0 32px;
-      border-radius: var(--radius-pill);
+      height: 32px;
+      padding: 0 30px 0 30px;
+      border-radius: 7px;
       border: 1px solid var(--border);
-      background: var(--bg-card);
+      background: var(--bg);
       color: var(--text);
-      font-family: var(--font-sans);
-      font-size: 12.8px;
-      transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+      font-family: inherit;
+      font-size: 12.5px;
+      transition: border-color var(--transition-fast);
     }
 
     .pub-search-box input::placeholder {
@@ -1473,96 +525,157 @@
 
     .pub-search-box input:focus {
       outline: none;
-      border-color: var(--accent-sky);
-      box-shadow: 0 0 0 3px var(--accent-sky-soft);
+      border-color: var(--accent);
+    }
+
+    .pub-search-box input::-webkit-search-cancel-button {
+      -webkit-appearance: none;
     }
 
     .pub-search-kbd {
       position: absolute;
-      right: 10px;
+      right: 8px;
       font-family: var(--font-mono);
       font-size: 10.5px;
       color: var(--text-muted);
       border: 1px solid var(--border);
       border-radius: 4px;
-      padding: 0 4px;
-      line-height: 1.45;
+      padding: 0 5px;
+      line-height: 18px;
       pointer-events: none;
-      background: var(--bg-subtle);
-    }
-
-    .pub-search-box.has-value .pub-search-kbd,
-    .pub-search-box:focus-within .pub-search-kbd {
-      display: none;
     }
 
     .pub-search-clear {
       position: absolute;
-      right: 7px;
+      right: 6px;
+      width: 20px;
+      height: 20px;
+      border-radius: 4px;
       display: none;
       align-items: center;
       justify-content: center;
-      width: 22px;
-      height: 22px;
-      border-radius: 50%;
-      color: var(--text-muted);
-      font-size: 15px;
+      font-size: 14px;
       line-height: 1;
+      color: var(--text-muted);
+    }
+
+    .pub-search-clear:hover {
+      color: var(--text);
+      background: var(--bg-subtle);
+    }
+
+    .pub-search-box.has-value .pub-search-kbd {
+      display: none;
     }
 
     .pub-search-box.has-value .pub-search-clear {
       display: inline-flex;
     }
 
-    .pub-search-clear:hover {
-      background: var(--bg-subtle-hover);
+    .pub-toolbar {
+      margin-bottom: 22px;
+    }
+
+    .filter-tabs {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 4px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .filter-tab {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 6px 0 9px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-muted);
+      white-space: nowrap;
+      transition: color var(--transition-fast);
+    }
+
+    .filter-tab::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      height: 1.5px;
+      background: transparent;
+      transition: background-color var(--transition-fast);
+    }
+
+    .filter-tab:hover {
       color: var(--text);
     }
 
-    .scholar-note {
-      font-size: 12.5px;
+    .filter-tab.active {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .filter-tab.active::after {
+      background: var(--text);
+    }
+
+    .filter-tab .count {
+      font-family: var(--font-mono);
+      font-size: 11px;
       color: var(--text-muted);
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
+      font-weight: 400;
+    }
+
+    .scholar-note {
+      margin-top: 10px;
+      font-size: 12.2px;
+      color: var(--text-muted);
     }
 
     .scholar-note a {
-      color: var(--accent-sky);
+      color: var(--text-secondary);
       text-decoration: underline;
-      text-underline-offset: 3px;
-      text-decoration-color: var(--accent-sky-border);
+      text-underline-offset: 2px;
+      text-decoration-color: var(--border-strong);
+      transition: color var(--transition-fast), text-decoration-color var(--transition-fast);
     }
 
     .scholar-note a:hover {
-      text-decoration-color: var(--accent-sky);
+      color: var(--accent);
+      text-decoration-color: var(--accent);
+    }
+
+    .pub-container {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
     }
 
     .pub-year-group {
-      margin-top: 20px;
-    }
-
-    .pub-year-group:first-child {
-      margin-top: 4px;
+      display: flex;
+      flex-direction: column;
     }
 
     .pub-year-header {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-bottom: 8px;
+      align-items: baseline;
+      gap: 10px;
+      padding-bottom: 6px;
       border-bottom: 1px solid var(--border);
-      font-family: var(--font-mono);
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--text-muted);
-      letter-spacing: 0.04em;
     }
 
     .pub-year-num {
-      color: var(--text);
+      font-family: var(--font-mono);
       font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .pub-year-count {
+      font-size: 12px;
+      color: var(--text-muted);
     }
 
     .pub-list {
@@ -1570,352 +683,345 @@
       flex-direction: column;
     }
 
-    /* Clean Row Highlight Only (Zero Sibling Dimming) */
     .pub-row {
       position: relative;
       display: grid;
       grid-template-columns: minmax(0, 1fr) auto;
-      gap: 20px;
-      align-items: center;
-      padding: 14px 14px;
-      margin: 0 -14px;
+      gap: 18px;
+      align-items: baseline;
+      padding: 13px 0;
       border-bottom: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
       cursor: pointer;
-      transition: background-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
     }
 
-    .pub-row:hover,
-    .pub-row:focus-within {
-      background: var(--pub-row-hover-bg);
-      box-shadow: inset 3px 0 0 var(--accent-sky), var(--pub-row-hover-shadow);
+    .pub-row::before {
+      content: '';
+      position: absolute;
+      inset: 2px -10px;
+      border-radius: 8px;
+      background: transparent;
+      pointer-events: none;
+      z-index: -1;
+      transition: background-color var(--transition-fast);
     }
 
-    .pub-row:focus {
-      outline: none;
+    .pub-row:last-child {
+      border-bottom: none;
     }
 
-    .pub-row.flash-highlight {
-      background: var(--accent-sky-soft);
-      box-shadow: inset 3px 0 0 var(--accent-sky), 0 0 0 1px var(--accent-sky-border);
-      animation: row-pulse 2.8s ease-out;
+    .pub-row:hover::before {
+      background: var(--bg-hover);
     }
 
-    @keyframes row-pulse {
-      0%, 25% { background: var(--accent-sky-soft); }
+    .pub-row.flash-highlight::before {
+      animation: row-flash 2.2s var(--ease-out);
+    }
+
+    @keyframes row-flash {
+      0% { background: var(--accent-soft); }
+      75% { background: var(--accent-soft); }
       100% { background: transparent; }
     }
 
     .pub-main {
       min-width: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
     }
 
     .pub-title {
-      font-size: 14.5px;
-      font-weight: 500;
-      letter-spacing: -0.012em;
-      line-height: 1.42;
+      font-size: 14.2px;
+      font-weight: 600;
+      line-height: 1.44;
+      letter-spacing: -0.01em;
       color: var(--text);
     }
 
     .pub-authors {
-      font-size: 12.5px;
-      line-height: 1.48;
-      color: var(--text-muted);
-    }
-
-    .pub-authors .author-self {
-      color: var(--text);
-      font-weight: 600;
-    }
-
-    .pub-authors sup {
-      color: var(--accent-sky);
-      font-weight: 600;
-    }
-
-    .pub-venue-line {
-      font-size: 12px;
-      color: var(--text-secondary);
-      font-style: italic;
-    }
-
-    .pub-actions {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 4px;
-    }
-
-    .pub-micro-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      min-height: 28px;
-      padding: 3px 9px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      background: var(--bg-card-solid);
-      font-family: var(--font-mono);
-      font-size: 11px;
-      color: var(--text-secondary);
-      transition: all var(--transition-fast);
-    }
-
-    .pub-micro-btn:hover {
-      border-color: var(--accent-sky-border);
-      background: var(--accent-sky-soft);
-      color: var(--accent-sky);
-    }
-
-    .pub-micro-btn.code:hover {
-      border-color: var(--accent-emerald-border);
-      background: var(--accent-emerald-soft);
-      color: var(--accent-emerald);
-    }
-
-    .pub-micro-btn.bib:hover {
-      border-color: var(--accent-indigo-border);
-      background: var(--accent-indigo-soft);
-      color: var(--accent-indigo);
-    }
-
-    .pub-meta-right {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 4px;
-      flex-shrink: 0;
-    }
-
-    .venue-badge {
-      display: inline-flex;
-      align-items: center;
-      padding: 4px 10px;
-      border-radius: var(--radius-pill);
-      font-family: var(--font-mono);
-      font-size: 11.2px;
-      font-weight: 500;
-      letter-spacing: -0.01em;
-      white-space: nowrap;
-      border: 1px solid var(--border);
-      background: var(--bg-subtle);
-      color: var(--text-secondary);
-    }
-
-    .venue-badge.tier-top {
-      border-color: var(--accent-sky-border);
-      background: var(--accent-sky-soft);
-      color: var(--accent-sky);
-    }
-
-    .venue-badge.tier-conf {
-      border-color: var(--accent-indigo-border);
-      background: var(--accent-indigo-soft);
-      color: var(--accent-indigo);
-    }
-
-    .pub-year-sub {
-      font-family: var(--font-mono);
-      font-size: 11px;
-      color: var(--text-muted);
-    }
-
-    .empty-state {
-      padding: 36px 20px;
-      text-align: center;
-      border: 1px dashed var(--border-strong);
-      border-radius: var(--radius-md);
-      background: var(--bg-subtle);
-      color: var(--text-muted);
-    }
-
-    .empty-state p {
-      margin: 0 0 12px;
-      font-size: 14px;
-    }
-
-    /* Section 04: Experience & Honors */
-    .bg-grid {
-      display: grid;
-      grid-template-columns: repeat(12, minmax(0, 1fr));
-      gap: 18px;
-      align-items: start;
-    }
-
-    .panel-label {
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--text-muted);
-      margin: 0 0 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .exp-list {
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .exp-item {
-      position: relative;
-      padding-left: 16px;
-      border-left: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .exp-item::before {
-      content: '';
-      position: absolute;
-      left: -4px;
-      top: 6px;
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--bg-card-solid);
-      border: 1.5px solid var(--accent-sky);
-    }
-
-    .exp-head {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .exp-org {
-      font-size: 14.5px;
-      font-weight: 600;
-      color: var(--text);
-      letter-spacing: -0.015em;
-    }
-
-    .exp-period {
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      color: var(--text-muted);
-    }
-
-    .exp-role {
+      margin-top: 3px;
       font-size: 13px;
-      font-weight: 500;
-      color: var(--accent-sky);
-    }
-
-    .exp-bullets {
-      margin: 2px 0 0;
-      padding-left: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      color: var(--text-secondary);
-      font-size: 13px;
-      line-height: 1.55;
-    }
-
-    .honor-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .honor-item {
-      display: grid;
-      grid-template-columns: auto minmax(0, 1fr);
-      gap: 10px;
-      align-items: start;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border-subtle);
-    }
-
-    .honor-item:last-child {
-      padding-bottom: 0;
-      border-bottom: none;
-    }
-
-    .honor-badge {
-      font-family: var(--font-mono);
-      font-size: 10.5px;
-      font-weight: 500;
-      padding: 2px 7px;
-      border-radius: 5px;
-      border: 1px solid var(--accent-emerald-border);
-      background: var(--accent-emerald-soft);
-      color: var(--accent-emerald);
-      white-space: nowrap;
-      margin-top: 2px;
-    }
-
-    .honor-text {
-      font-size: 12.8px;
       line-height: 1.5;
       color: var(--text-secondary);
     }
 
-    .honor-year {
-      font-family: var(--font-mono);
-      font-size: 11px;
-      color: var(--text-muted);
-      margin-right: 6px;
+    .pub-authors .author-self {
+      font-weight: 600;
+      color: var(--text);
     }
 
-    /* Footer */
+    .pub-footer-line {
+      margin-top: 5px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 4px 12px;
+      font-size: 12.5px;
+      line-height: 1.5;
+    }
+
+    .pub-venue-line {
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    .pub-actions {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .pub-micro-link {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: color var(--transition-fast);
+    }
+
+    .pub-micro-link:hover {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .pub-meta-right {
+      flex-shrink: 0;
+      text-align: right;
+    }
+
+    .venue-badge {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      line-height: 1.4;
+      padding: 2px 8px;
+      border-radius: 6px;
+      border: 1px solid transparent;
+      white-space: nowrap;
+      letter-spacing: -0.01em;
+    }
+
+    /* Per-Venue Category Palette (Light Default) */
+    .venue-badge.venue-iclr {
+      background: #F3E8FF;
+      color: #6B21A8;
+      border-color: #D8B4FE;
+    }
+    .venue-badge.venue-ijcai {
+      background: #FFEDD5;
+      color: #C2410C;
+      border-color: #FED7AA;
+    }
+    .venue-badge.venue-aaai {
+      background: #DBEAFE;
+      color: #1D4ED8;
+      border-color: #BFDBFE;
+    }
+    .venue-badge.venue-emnlp {
+      background: #D1FAE5;
+      color: #047857;
+      border-color: #A7F3D0;
+    }
+    .venue-badge.venue-acl {
+      background: #FFE4E6;
+      color: #BE123C;
+      border-color: #FECDD3;
+    }
+    .venue-badge.venue-icassp {
+      background: #CFFAFE;
+      color: #0E7490;
+      border-color: #A5F3FC;
+    }
+    .venue-badge.venue-smc {
+      background: #E0E7FF;
+      color: #3730A3;
+      border-color: #C7D2FE;
+    }
+    .venue-badge.venue-ccl {
+      background: #FEF3C7;
+      color: #B45309;
+      border-color: #FDE68A;
+    }
+    .venue-badge.venue-journal {
+      background: #FAE8FF;
+      color: #86198F;
+      border-color: #F5D0FE;
+    }
+    .venue-badge.venue-arxiv {
+      background: #F1F5F9;
+      color: #334155;
+      border-color: #CBD5E1;
+    }
+    .venue-badge.venue-preprint {
+      background: #F5F5F4;
+      color: #57534E;
+      border-color: #D6D3D1;
+    }
+
+    /* Per-Venue Category Palette (Dark Mode) */
+    [data-theme="dark"] .venue-badge.venue-iclr {
+      background: rgba(168, 85, 247, 0.16);
+      color: #D8B4FE;
+      border-color: rgba(168, 85, 247, 0.35);
+    }
+    [data-theme="dark"] .venue-badge.venue-ijcai {
+      background: rgba(249, 115, 22, 0.16);
+      color: #FDBA74;
+      border-color: rgba(249, 115, 22, 0.35);
+    }
+    [data-theme="dark"] .venue-badge.venue-aaai {
+      background: rgba(59, 130, 246, 0.16);
+      color: #93C5FD;
+      border-color: rgba(59, 130, 246, 0.35);
+    }
+    [data-theme="dark"] .venue-badge.venue-emnlp {
+      background: rgba(16, 185, 129, 0.16);
+      color: #6EE7B7;
+      border-color: rgba(16, 185, 129, 0.35);
+    }
+    [data-theme="dark"] .venue-badge.venue-acl {
+      background: rgba(244, 63, 94, 0.16);
+      color: #FDA4AF;
+      border-color: rgba(244, 63, 94, 0.35);
+    }
+    [data-theme="dark"] .venue-badge.venue-icassp {
+      background: rgba(6, 182, 212, 0.16);
+      color: #67E8F9;
+      border-color: rgba(6, 182, 212, 0.35);
+    }
+    [data-theme="dark"] .venue-badge.venue-smc {
+      background: rgba(99, 102, 241, 0.16);
+      color: #A5B4FC;
+      border-color: rgba(99, 102, 241, 0.35);
+    }
+    [data-theme="dark"] .venue-badge.venue-ccl {
+      background: rgba(245, 158, 11, 0.16);
+      color: #FCD34D;
+      border-color: rgba(245, 158, 11, 0.35);
+    }
+    [data-theme="dark"] .venue-badge.venue-journal {
+      background: rgba(217, 70, 239, 0.15);
+      color: #F0ABFC;
+      border-color: rgba(217, 70, 239, 0.34);
+    }
+    [data-theme="dark"] .venue-badge.venue-arxiv {
+      background: rgba(148, 163, 184, 0.14);
+      color: #CBD5E1;
+      border-color: rgba(148, 163, 184, 0.3);
+    }
+    [data-theme="dark"] .venue-badge.venue-preprint {
+      background: rgba(168, 162, 158, 0.14);
+      color: #D6D3D1;
+      border-color: rgba(168, 162, 158, 0.3);
+    }
+
+    .empty-state {
+      padding: 28px 16px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13.5px;
+    }
+
+    .empty-state p {
+      margin: 0 0 12px;
+    }
+
+    .empty-reset-btn {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--accent);
+      padding: 5px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--accent-border);
+      background: var(--accent-soft);
+    }
+
+    /* Experience Section */
+    .exp-list {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .exp-item {
+      display: grid;
+      grid-template-columns: 126px minmax(0, 1fr);
+      gap: 20px;
+      align-items: baseline;
+      padding-block: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .exp-item:first-child {
+      padding-top: 4px;
+    }
+
+    .exp-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .exp-period {
+      font-family: var(--font-mono);
+      font-size: 12.2px;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .exp-body {
+      min-width: 0;
+    }
+
+    .exp-heading {
+      font-size: 14.2px;
+      line-height: 1.45;
+      color: var(--text);
+    }
+
+    .exp-org {
+      font-weight: 600;
+    }
+
+    .exp-dash {
+      margin-inline: 6px;
+      color: var(--text-muted);
+    }
+
+    .exp-role {
+      font-style: italic;
+      color: var(--text-secondary);
+    }
+
+    .exp-summary {
+      margin: 4px 0 0;
+      font-size: 13.4px;
+      line-height: 1.62;
+      color: var(--text-secondary);
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+    }
+
+    /* Minimal Footer */
     .footer {
       border-top: 1px solid var(--border);
-      padding-block: 28px 44px;
+      padding-block: 24px 36px;
+    }
+
+    .footer-inner {
       font-size: 12.5px;
       color: var(--text-muted);
     }
 
-    .footer-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .footer-links {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .footer-links a:hover, .footer-top-btn:hover {
-      color: var(--text);
-    }
-
-    .footer-top-btn {
-      font-family: var(--font-mono);
-      font-size: 12px;
-      color: var(--text-muted);
-      min-height: 28px;
-      padding: 2px 6px;
-      border-radius: 6px;
-      transition: color var(--transition-fast);
-    }
-
-    /* Native <dialog> Glassmorphic BibTeX Modal */
+    /* Native <dialog> BibTeX Modal */
     dialog.bib-dialog {
-      width: min(680px, calc(100vw - 24px));
-      max-width: 680px;
-      max-height: min(88dvh, 640px);
+      width: min(640px, calc(100vw - 24px));
+      max-width: 640px;
+      max-height: min(88dvh, 620px);
       padding: 0;
       border: none;
-      border-radius: 18px;
+      border-radius: 14px;
       background: transparent;
       color: var(--text);
       overflow: visible;
@@ -1924,29 +1030,29 @@
 
     dialog.bib-dialog::backdrop {
       background: var(--bg-backdrop);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
     }
 
     dialog.bib-dialog[open] .modal-panel {
-      animation: dialog-in 200ms var(--ease-out);
+      animation: dialog-in 180ms var(--ease-out);
     }
 
     @keyframes dialog-in {
-      from { opacity: 0; transform: translateY(8px); }
+      from { opacity: 0; transform: translateY(6px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
     .modal-panel {
       width: 100%;
-      max-height: min(88dvh, 640px);
+      max-height: min(88dvh, 620px);
       overflow-y: auto;
       overscroll-behavior: contain;
-      border-radius: 18px;
-      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      border: 1px solid var(--border);
       background: var(--bg-modal);
       box-shadow: var(--shadow-modal);
-      padding: 22px 24px;
+      padding: 20px 22px;
       display: flex;
       flex-direction: column;
       gap: 14px;
@@ -1957,7 +1063,6 @@
       align-items: flex-start;
       justify-content: space-between;
       gap: 14px;
-      flex: none;
     }
 
     .modal-meta-row {
@@ -1965,22 +1070,22 @@
       align-items: center;
       flex-wrap: wrap;
       gap: 8px;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
 
     .modal-title {
       margin: 0;
-      font-size: 16.5px;
+      font-size: 16px;
       font-weight: 600;
-      line-height: 1.38;
+      line-height: 1.4;
       letter-spacing: -0.015em;
       color: var(--text);
     }
 
     .modal-close {
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
+      width: 30px;
+      height: 30px;
+      border-radius: 7px;
       border: 1px solid var(--border);
       background: var(--bg-subtle);
       display: inline-flex;
@@ -1994,14 +1099,12 @@
     .modal-close:hover {
       border-color: var(--border-strong);
       color: var(--text);
-      background: var(--bg-subtle-hover);
     }
 
     .modal-authors {
       font-size: 13px;
       color: var(--text-secondary);
       line-height: 1.5;
-      flex: none;
     }
 
     .modal-authors .author-self {
@@ -2010,10 +1113,9 @@
     }
 
     .bib-box {
-      flex: none;
-      border-radius: var(--radius-md);
+      border-radius: 10px;
       border: 1px solid var(--border);
-      background: var(--bg);
+      background: var(--bg-subtle);
       overflow: hidden;
     }
 
@@ -2021,8 +1123,8 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 8px 12px;
-      border-bottom: 1px solid var(--border-subtle);
+      padding: 7px 12px;
+      border-bottom: 1px solid var(--border);
       font-family: var(--font-mono);
       font-size: 11px;
       color: var(--text-muted);
@@ -2030,10 +1132,10 @@
 
     .bib-pre {
       margin: 0;
-      padding: 14px;
+      padding: 13px;
       font-family: var(--font-mono);
       font-size: 12px;
-      line-height: 1.58;
+      line-height: 1.56;
       color: var(--bib-val);
       white-space: pre-wrap;
       overflow-wrap: anywhere;
@@ -2050,7 +1152,6 @@
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 10px;
-      flex: none;
     }
 
     .modal-action-group {
@@ -2063,13 +1164,13 @@
     .btn-primary {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      min-height: 34px;
-      padding: 7px 14px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--accent-sky-border);
-      background: var(--accent-sky-soft);
-      color: var(--accent-sky);
+      gap: 6px;
+      min-height: 32px;
+      padding: 6px 13px;
+      border-radius: 7px;
+      border: 1px solid var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--accent);
       font-family: var(--font-mono);
       font-size: 12px;
       font-weight: 600;
@@ -2077,29 +1178,29 @@
     }
 
     .btn-primary:hover {
-      background: var(--accent-sky);
+      background: var(--accent);
       color: var(--btn-primary-hover-fg);
     }
 
     .btn-primary.copied {
-      border-color: var(--accent-emerald-border);
-      background: var(--accent-emerald-soft);
-      color: var(--accent-emerald);
+      border-color: var(--success-border);
+      background: var(--success-soft);
+      color: var(--success);
     }
 
     .btn-primary.copy-manual {
-      border-color: var(--accent-amber);
-      background: var(--accent-amber-soft);
-      color: var(--accent-amber);
+      border-color: var(--amber);
+      background: var(--amber-soft);
+      color: var(--amber);
     }
 
     .btn-ghost {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      min-height: 34px;
-      padding: 7px 13px;
-      border-radius: var(--radius-sm);
+      gap: 5px;
+      min-height: 32px;
+      padding: 6px 11px;
+      border-radius: 7px;
       border: 1px solid var(--border);
       background: var(--bg-subtle);
       font-family: var(--font-mono);
@@ -2111,7 +1212,6 @@
     .btn-ghost:hover {
       border-color: var(--border-strong);
       color: var(--text);
-      background: var(--bg-subtle-hover);
     }
 
     .modal-status {
@@ -2121,58 +1221,52 @@
     }
 
     /* Responsive Breakpoints */
-    @media (max-width: 1039px) {
-      .span-7, .span-6, .span-5 {
-        grid-column: span 12;
+    @media (max-width: 720px) {
+      .research-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
       }
-      .arch-stages-grid {
-        grid-template-columns: minmax(0, 1fr);
+      .pub-row {
+        grid-template-columns: 1fr;
         gap: 6px;
       }
-      .stage-connector {
-        padding-block: 2px;
-      }
-      .stage-connector .conn-h {
-        display: none;
-      }
-      .stage-connector .conn-v {
-        display: inline;
+      .pub-meta-right {
+        text-align: left;
+        order: -1;
       }
     }
 
-    @media (max-width: 720px) {
+    @media (max-width: 600px) {
       .container {
         padding-inline: 16px;
       }
       .topbar-inner {
-        flex-wrap: wrap;
-        padding-block: 8px 6px;
-        gap: 6px 10px;
+        min-height: 50px;
+        gap: 10px;
       }
-      .brand-sub {
-        display: none;
+      .brand {
+        font-size: 14px;
+      }
+      .topbar-right {
+        gap: 10px;
       }
       .nav-links {
-        order: 3;
-        width: 100%;
-        justify-content: space-between;
-        border-top: 1px solid var(--border-subtle);
-        padding-top: 4px;
-        gap: 2px;
+        gap: 11px;
       }
       .nav-links a {
-        flex: 1 1 auto;
-        justify-content: center;
-        padding: 4px 6px;
         font-size: 12.5px;
-        min-height: 32px;
       }
-      section[id], article[id], #top {
-        scroll-margin-top: 108px;
+      .theme-btn {
+        padding: 3px 7px;
+        font-size: 11.5px;
+        gap: 4px;
       }
       main.page-main {
-        padding-block: 26px 60px;
-        gap: 44px;
+        padding-block: 30px 56px;
+        gap: 40px;
+      }
+      .section-divider {
+        padding-top: 32px;
       }
       .hero-grid {
         grid-template-columns: 1fr;
@@ -2180,50 +1274,23 @@
       }
       .avatar-wrap {
         order: -1;
-        width: 96px;
-        height: 96px;
-        border-radius: 18px;
+        width: 84px;
+        height: 84px;
+        border-radius: 12px;
+        margin-top: 0;
       }
-      .avatar-img {
-        border-radius: 15px;
-      }
-      .bento-card, .swiss-panel {
-        padding: 18px 16px;
+      .hero-links {
+        gap: 8px 16px;
       }
       .pub-search-box {
         width: 100%;
       }
-      .pub-row {
+      .filter-tabs {
+        gap: 2px 14px;
+      }
+      .exp-item {
         grid-template-columns: 1fr;
-        gap: 10px;
-        padding: 14px 10px;
-        margin: 0 -10px;
-      }
-      .pub-meta-right {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-        width: 100%;
-      }
-      .news-item {
-        grid-template-columns: 58px minmax(0, 1fr);
-        gap: 6px;
-      }
-      .news-link {
-        grid-template-columns: minmax(0, 1fr);
-        padding: 8px 6px;
-        margin-inline: -6px;
-      }
-      .news-arrow {
-        display: none;
-      }
-    }
-
-    @media (max-width: 520px) {
-      .model-matrix,
-      .metrics-grid,
-      .eco-grid {
-        grid-template-columns: 1fr;
+        gap: 4px;
       }
       .modal-panel {
         padding: 16px;
@@ -2240,16 +1307,12 @@
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
       }
-      .pulse-dot::before,
-      .bento-card::before {
-        display: none;
-      }
       .pub-row.flash-highlight {
         animation: none;
       }
     }
 
-    /* Dedicated Print Stylesheet (A4 Clean Output Regardless of Active Theme) */
+    /* Dedicated Print Stylesheet (Clean A4 Regardless of Active Theme) */
     @media print {
       @page {
         size: A4;
@@ -2259,40 +1322,27 @@
       [data-theme="dark"],
       [data-theme="light"] {
         --bg: #FFFFFF !important;
-        --bg-elevated: #FFFFFF !important;
-        --bg-card: #FFFFFF !important;
-        --bg-card-solid: #FFFFFF !important;
         --bg-subtle: #F8FAFC !important;
+        --bg-hover: #FFFFFF !important;
         --border: #CBD5E1 !important;
-        --border-strong: #94A3B8 !important;
         --border-subtle: #E2E8F0 !important;
-        --svg-edge-idle: #475569 !important;
-        --text: #0F172A !important;
-        --text-secondary: #1E293B !important;
-        --text-muted: #475569 !important;
-        --accent-blue: #1D4ED8 !important;
-        --accent-sky: #0369A1 !important;
-        --accent-indigo: #4338CA !important;
-        --accent-emerald: #047857 !important;
-        --accent-amber: #B45309 !important;
-        --banner-bg: #F1F5F9 !important;
-        --banner-fg: #0F172A !important;
-        --banner-accent: #0369A1 !important;
+        --border-strong: #94A3B8 !important;
+        --text: #111827 !important;
+        --text-secondary: #374151 !important;
+        --text-muted: #4B5563 !important;
+        --accent: #1D4ED8 !important;
+        --accent-soft: #EFF6FF !important;
       }
       body {
         background: #FFFFFF !important;
-        color: #0F172A !important;
-        font-size: 10.5pt;
+        color: #111827 !important;
+        font-size: 10pt;
       }
-      .ambient-bg,
       .topbar,
       .theme-btn,
+      .pub-search-box,
       .pub-toolbar,
       .pub-actions,
-      .footer-top-btn,
-      .news-arrow,
-      .autolab-controls,
-      .stage-jump-row,
       .no-print,
       dialog.bib-dialog {
         display: none !important;
@@ -2303,27 +1353,15 @@
       }
       main.page-main {
         padding-block: 0 !important;
-        gap: 20px !important;
+        gap: 22px !important;
       }
-      .bento-grid,
-      .bg-grid {
-        display: block !important;
+      .section-divider {
+        padding-top: 16px !important;
       }
-      .arch-stages-grid {
+      .research-grid {
         grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-        gap: 8px !important;
+        gap: 14px !important;
       }
-      .stage-connector {
-        display: none !important;
-      }
-      .bento-card,
-      .swiss-panel {
-        box-shadow: none !important;
-        margin-bottom: 14px;
-        break-inside: avoid;
-        page-break-inside: avoid;
-      }
-      .section-head,
       .pub-year-header,
       h1, h2, h3 {
         break-after: avoid;
@@ -2331,44 +1369,46 @@
       }
       .pub-row,
       .exp-item,
-      .honor-item,
-      .news-item {
+      .research-col {
         break-inside: avoid;
         page-break-inside: avoid;
-        margin: 0 !important;
+        margin-inline: 0 !important;
         padding-inline: 0 !important;
-        box-shadow: none !important;
       }
-      .svg-edge {
-        animation: none !important;
-        stroke-dasharray: none !important;
+      .pub-row::before {
+        display: none !important;
       }
+      [data-theme="dark"] .venue-badge.venue-iclr { background: #F3E8FF !important; color: #6B21A8 !important; border-color: #D8B4FE !important; }
+      [data-theme="dark"] .venue-badge.venue-ijcai { background: #FFEDD5 !important; color: #C2410C !important; border-color: #FED7AA !important; }
+      [data-theme="dark"] .venue-badge.venue-aaai { background: #DBEAFE !important; color: #1D4ED8 !important; border-color: #BFDBFE !important; }
+      [data-theme="dark"] .venue-badge.venue-emnlp { background: #D1FAE5 !important; color: #047857 !important; border-color: #A7F3D0 !important; }
+      [data-theme="dark"] .venue-badge.venue-acl { background: #FFE4E6 !important; color: #BE123C !important; border-color: #FECDD3 !important; }
+      [data-theme="dark"] .venue-badge.venue-icassp { background: #CFFAFE !important; color: #0E7490 !important; border-color: #A5F3FC !important; }
+      [data-theme="dark"] .venue-badge.venue-smc { background: #E0E7FF !important; color: #3730A3 !important; border-color: #C7D2FE !important; }
+      [data-theme="dark"] .venue-badge.venue-ccl { background: #FEF3C7 !important; color: #B45309 !important; border-color: #FDE68A !important; }
+      [data-theme="dark"] .venue-badge.venue-journal { background: #FAE8FF !important; color: #86198F !important; border-color: #F5D0FE !important; }
+      [data-theme="dark"] .venue-badge.venue-arxiv { background: #F1F5F9 !important; color: #334155 !important; border-color: #CBD5E1 !important; }
+      [data-theme="dark"] .venue-badge.venue-preprint { background: #F5F5F4 !important; color: #57534E !important; border-color: #D6D3D1 !important; }
     }
   </style>
 </head>
 <body>
   <div id="top" class="top-anchor" aria-hidden="true"></div>
-  <div class="ambient-bg" aria-hidden="true"></div>
 
   <header class="topbar">
     <div class="container topbar-inner">
-      <a href="#top" class="brand" aria-label="Jie Zhu Home">
-        <span class="brand-mark">JZ</span>
-        <span id="brand-name">Jie Zhu</span>
-        <span class="brand-sub">· AutoLab</span>
-      </a>
+      <a href="#top" class="brand" id="brand-name">Jie Zhu</a>
 
-      <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#platforms">Platforms</a>
-        <a href="#news">News</a>
-        <a href="#publications">Publications</a>
-        <a href="#experience">Experience</a>
-      </nav>
+      <div class="topbar-right">
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
+          <a href="#experience">Experience</a>
+        </nav>
 
-      <div class="utility-controls">
         <button type="button" id="theme-toggle" class="theme-btn" aria-label="Switch to dark theme" title="Switch to dark theme">
           <span id="theme-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
-          <span class="theme-label" id="theme-label">Dark</span>
+          <span id="theme-label">Dark</span>
         </button>
       </div>
     </div>
@@ -2385,7 +1425,7 @@
         var isDark = currentTheme === 'dark';
         document.documentElement.setAttribute('data-theme', currentTheme);
         var meta = document.getElementById('theme-color-meta');
-        if (meta) meta.setAttribute('content', isDark ? '#090b10' : '#f8fafc');
+        if (meta) meta.setAttribute('content', isDark ? '#0b0d10' : '#ffffff');
         var btn = document.getElementById('theme-toggle');
         if (btn) {
           var nextLabel = isDark ? 'Switch to light theme' : 'Switch to dark theme';
@@ -2412,19 +1452,15 @@
   <main class="container page-main">
     <!-- Hero -->
     <section class="hero" aria-label="Profile overview">
-      <div class="hero-top-row">
-        <a href="#autolab-card" class="status-pill" id="hero-status">
-          <span class="pulse-dot" aria-hidden="true"></span>
-          <span id="status-text">AutoLab V1.0 · Post-Training &amp; Agent RSI</span>
-        </a>
-      </div>
-
       <div class="hero-grid">
         <div class="hero-copy">
           <h1 class="hero-name" id="hero-name">Jie Zhu</h1>
-          <div class="hero-role" id="hero-role">LLM Algorithm Expert &amp; AutoLab Product Lead, Qwen DianJin Team, Alibaba Cloud</div>
-          <p class="hero-bio" id="hero-bio">I am an LLM Algorithm Expert and Product Lead of AutoLab at the Qwen DianJin Team, Alibaba Cloud, where I lead the Post-Training &amp; Self-Evolution team. I received my M.S. degree from Soochow University in 2021 and am currently pursuing a Ph.D. degree. With over five years of experience in NLP, LLM post-training, and Agent Recursive Self-Improvement (RSI), my work spans domain foundation models (TongyiFinance), evaluation-driven post-training flywheels (DianJin Data Flywheel), reasoning and reward models (DianJin-R1, Fin-PRM), and the 0-to-1 AI-native self-evolution platform AutoLab. I have published extensively at top-tier venues including ICLR, ACL, EMNLP, AAAI, IJCAI, and ICASSP.</p>
-          <div class="interest-row" id="hero-interests"><span class="interest-chip">LLM Post-Training (SFT / RL / PRM)</span><span class="interest-chip">Agent Recursive Self-Improvement (RSI)</span><span class="interest-chip">Controllable Trajectory Synthesis</span><span class="interest-chip">Financial Reasoning &amp; Compliance</span><span class="interest-chip">Multi-Turn Empathetic &amp; Task Dialogue</span><span class="interest-chip">Agentic Benchmarks &amp; Red Teaming</span></div>
+          <p class="hero-role" id="hero-role">LLM Algorithm Expert, Qwen DianJin Team, Alibaba Cloud</p>
+          <div class="hero-bio" id="hero-bio">
+            <p>I am an LLM Algorithm Expert in the Qwen DianJin Team at Alibaba Cloud, leading research and engineering on language model post-training and autonomous agents. Previously, I received my M.S. degree from Soochow University in 2021, and I am currently pursuing a Ph.D. degree.</p>
+            <p>My work investigates how language models acquire reliable domain reasoning and continuously self-improve after deployment—bridging evaluation methodology, controllable trajectory synthesis and reinforcement learning, and recursive self-improvement across model parameters and agent harnesses. Our research has been published at ICLR, ACL, EMNLP, AAAI, IJCAI, and ICASSP.</p>
+          </div>
+          <div class="hero-links" id="hero-links"><a class="hero-link" href="mailto:zhujie951121@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>Email</span></a><a class="hero-link" href="https://scholar.google.com.hk/citations?user=i8l6R6AAAAAJ" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg><span>Google Scholar</span></a><a class="hero-link" href="https://x.com/Amazing_Jie95" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X (@Amazing_Jie95)</span></a><a class="hero-link" href="https://github.com/aliyun/qwen-dianjin" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg><span>Qwen-DianJin</span></a></div>
         </div>
 
         <div class="avatar-wrap">
@@ -2433,260 +1469,66 @@
             class="avatar-img"
             src="./assets/avatar-256.jpg"
             srcset="./assets/avatar-256.jpg 1x, ./assets/avatar-512.jpg 2x"
-            sizes="(max-width: 720px) 96px, 124px"
+            sizes="(max-width: 600px) 84px, 116px"
             alt="Jie Zhu"
-            width="124"
-            height="124"
+            width="116"
+            height="116"
             loading="eager"
             decoding="async"
           />
         </div>
       </div>
-
-      <div class="hero-links" id="hero-links"><a class="link-pill" href="mailto:zhujie951121@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>Email</span></a><a class="link-pill" href="https://scholar.google.com.hk/citations?user=i8l6R6AAAAAJ" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg><span>Google Scholar</span></a><a class="link-pill" href="https://github.com/Amazing-J" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg><span>GitHub</span></a><a class="link-pill" href="https://x.com/Amazing_Jie95" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X (@Amazing_Jie95)</span></a><a class="link-pill" href="https://huggingface.co/DianJin" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 10h.01M15.5 10h.01"/><path d="M8.5 14.5c1 1.3 2.1 2 3.5 2s2.5-.7 3.5-2"/></svg><span>Hugging Face</span></a><a class="link-pill" href="https://dianjin.fis.aliyuncs.com/autolab/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/><circle cx="12" cy="12" r="3"/></svg><span>AutoLab</span></a><a class="link-pill" href="https://github.com/aliyun/qwen-dianjin" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg><span>Qwen-DianJin</span></a><a class="link-pill secondary" href="https://tongyi.aliyun.com/dianjin" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg><span>Qwen DianJin Official</span></a><a class="link-pill secondary" href="https://github.com/aliyun/cflue" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg><span>CFLUE</span></a><a class="link-pill secondary" href="https://www.modelscope.cn/models/TongyiFinance/Tongyi-Finance-14B-Chat/summary" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg><span>TongyiFinance</span></a></div>
     </section>
 
-    <!-- 01: Platforms & Methodology (Unified 3-Stage Architecture + 2 Flagship Pillars) -->
-    <section id="platforms" aria-label="Platforms and Methodology">
-      <div class="section-head">
-        <div class="section-title-group">
-          <span class="section-index">01</span>
-          <h2 class="section-title">Platforms &amp; Methodology</h2>
-        </div>
-        <span class="section-sub">Unified 3-stage research architecture, AutoLab RSI product &amp; post-training flywheel</span>
-      </div>
+    <!-- Research -->
+    <section id="research" class="section-divider" aria-label="Research">
+      <h2 class="section-title">Research</h2>
+      <p class="research-overview" id="research-overview">My research centers on a closed-loop view of post-deployment intelligence: establishing faithful evaluation rulers, internalizing reasoning and safety into weights, and enabling agents to self-evolve in interactive environments.</p>
 
-      <div class="bento-grid">
-        <!-- Top Full-Width Card (Span 12): 3-Stage Research Architecture Board -->
-        <article class="bento-card span-12 arch-board" id="architecture-card">
-          <div class="arch-board-head">
-            <div class="card-eyebrow" id="arch-kicker">Unified Research &amp; Engineering Pipeline</div>
-            <h3 class="arch-board-title" id="arch-title">Evaluation-First Post-Training &amp; Self-Evolving Agents</h3>
-            <p class="arch-board-sub" id="arch-sub">Full-Stack Benchmarks → Reasoning &amp; Safety Post-Training → Weights × Harness Co-Evolution (RSI)</p>
-          </div>
-
-          <div class="arch-stages-grid" id="arch-stages-grid"><div class="arch-stage-col tone-blue"><div class="stage-col-head"><span class="stage-code">STAGE 01</span><h4 class="stage-col-title">1. Full-Stack Evaluation</h4><p class="stage-col-sub">Define objective rulers across 4 capability layers</p></div><div class="stage-items"><div class="stage-item"><div class="stage-item-top"><span class="stage-item-title">CFLUE &amp; M³FinMeeting</span><span class="stage-item-badge">ACL '24 · ACL '25 Findings</span></div><p class="stage-item-desc">Foundational Chinese financial NLP &amp; multilingual, multi-sector meeting understanding</p><div class="stage-jump-row"><button type="button" class="stage-jump-chip" data-jump-pub="zhu2024cflue">CFLUE ↓</button><button type="button" class="stage-jump-chip" data-jump-pub="zhu2025m3finmeeting">M³FinMeeting ↓</button></div></div><button type="button" class="stage-item is-interactive" data-jump-pub="zhu2026csc"><span class="stage-item-top"><span class="stage-item-title">CSC Dialogue Benchmark</span><span class="stage-item-badge">AAAI '26</span></span><span class="stage-item-desc">Evaluating, synthesizing &amp; enhancing multi-turn customer support conversations</span></button><button type="button" class="stage-item is-interactive" data-jump-pub="zhu2026finmcp"><span class="stage-item-top"><span class="stage-item-title">FinMCP-Bench</span><span class="stage-item-badge">ICASSP '26</span></span><span class="stage-item-desc">Agentic tool use under Model Context Protocol across 10 categories &amp; 33 scenarios</span></button><button type="button" class="stage-item is-interactive" data-jump-pub="chen2026redagentbench"><span class="stage-item-top"><span class="stage-item-title">REDAgentBench</span><span class="stage-item-badge">arXiv 2026</span></span><span class="stage-item-desc">Executable red-teaming &amp; faithful risk evaluation for tool-using LLM agents</span></button></div></div><div class="stage-connector" aria-hidden="true"><span class="conn-h">→</span><span class="conn-v">↓</span></div><div class="arch-stage-col tone-indigo"><div class="stage-col-head"><span class="stage-code">STAGE 02</span><h4 class="stage-col-title">2. Domain Post-Training</h4><p class="stage-col-sub">Internalize reasoning, rewards &amp; safety into weights</p></div><div class="stage-items"><button type="button" class="stage-item is-interactive" data-jump-pub="zhu2026dianjinr1"><span class="stage-item-top"><span class="stage-item-title">DianJin-R1 (7B &amp; 32B)</span><span class="stage-item-badge">IEEE SMC '26 · Open Weights</span></span><span class="stage-item-desc">Multi-agent reasoning synthesis + dual-reward GRPO RL matching multi-agent systems in 1 call</span></button><button type="button" class="stage-item is-interactive" data-jump-pub="zhu2026finprm"><span class="stage-item-top"><span class="stage-item-title">Fin-PRM</span><span class="stage-item-badge">IJCAI '26</span></span><span class="stage-item-desc">Trajectory-aware Process Reward Model scoring step correctness &amp; reasoning coherence</span></button><button type="button" class="stage-item is-interactive" data-jump-pub="zhu2026care"><span class="stage-item-top"><span class="stage-item-title">CARE Cognitive RL</span><span class="stage-item-badge">ICASSP '26</span></span><span class="stage-item-desc">Explicit emotion → cognition → strategy chain optimized via reinforcement learning</span></button><button type="button" class="stage-item is-interactive" data-jump-pub="dou2026finguard"><span class="stage-item-top"><span class="stage-item-title">FinGuard Safety Model</span><span class="stage-item-badge">EMNLP '26 Findings</span></span><span class="stage-item-desc">Adversarial regulatory synthesis + self-play RL for non-compliance detection</span></button></div></div><div class="stage-connector" aria-hidden="true"><span class="conn-h">→</span><span class="conn-v">↓</span></div><div class="arch-stage-col tone-emerald"><div class="stage-col-head"><span class="stage-code">STAGE 03</span><h4 class="stage-col-title">3. Self-Evolving Agents (RSI)</h4><p class="stage-col-sub">Co-evolve online curriculum, skills &amp; parameters</p></div><div class="stage-items"><button type="button" class="stage-item is-interactive" data-jump-pub="wei2027learning"><span class="stage-item-top"><span class="stage-item-title">Experience-Adaptive RL</span><span class="stage-item-badge is-accent">ICLR '27</span></span><span class="stage-item-desc">Learning what to practice next: lifts Qwen3-8B on SAGE 53.87 → 79.24 (+7.23 over uniform RL)</span></button><button type="button" class="stage-item is-interactive" data-jump-pub="zhu2026escskills"><span class="stage-item-top"><span class="stage-item-title">ESC-Skills Evolution</span><span class="stage-item-badge">arXiv 2026</span></span><span class="stage-item-desc">Automatically discovering &amp; self-evolving reusable structured skills at the agent harness</span></button><a class="stage-item is-interactive" href="#autolab-card"><span class="stage-item-top"><span class="stage-item-title">Weights × Harness Dual-Loop</span><span class="stage-item-badge">AutoLab Architecture</span></span><span class="stage-item-desc">Fine-grained failure attribution routes errors to harness skill patches or SFT/RL weight updates</span></a><a class="stage-item is-interactive" href="#flywheel-card"><span class="stage-item-top"><span class="stage-item-title">Controllable Trajectory Flywheel</span><span class="stage-item-badge">1M+ Personas</span></span><span class="stage-item-desc">Agent distillation, MCP sandbox rollouts &amp; persona-driven multi-turn user simulation</span></a></div></div></div>
-
-          <div class="flywheel-banner" id="arch-banner">
-            <span class="flywheel-banner-icon" aria-hidden="true">↺</span>
-            <span id="arch-banner-text">CLOSED-LOOP FLYWHEEL: Trajectory Rollouts → Failure Attribution → Harness Skill Patch &amp; Adaptive RL Curriculum → Benchmark Regression</span>
-          </div>
-        </article>
-
-        <!-- Flagship Card 1 (Span 6): AutoLab Interactive Architecture -->
-        <article class="bento-card span-6" id="autolab-card">
-          <div class="card-header">
-            <div>
-              <div class="card-eyebrow" id="c1-eyebrow">Flagship Product · 0-to-1 Product Lead</div>
-              <h3 class="card-title" id="c1-title">AutoLab — AI-Native Model &amp; Agent Self-Evolution (RSI) Platform</h3>
-            </div>
-            <a id="c1-link" class="card-ext-link" href="https://dianjin.fis.aliyuncs.com/autolab/" target="_blank" rel="noopener noreferrer">Visit AutoLab ↗</a>
-          </div>
-
-          <p class="card-lead" id="c1-lead">Initiated 0-to-1 around a DeerFlow-based Algorithm Scientist Agent kernel with a conversational experiment workbench, automated daily regression pipelines, and an OpenAPI service foundation.</p>
-
-          <div class="autolab-controls" role="group" aria-label="Inspect AutoLab engines">
-            <button type="button" class="engine-btn" data-engine="env" aria-pressed="true">
-              <span class="dot" aria-hidden="true"></span><span>Environment</span>
-            </button>
-            <button type="button" class="engine-btn" data-engine="model" aria-pressed="false">
-              <span class="dot" aria-hidden="true"></span><span>ModelForge</span>
-            </button>
-            <button type="button" class="engine-btn" data-engine="agent" aria-pressed="false">
-              <span class="dot" aria-hidden="true"></span><span>AgentForge</span>
-            </button>
-          </div>
-
-          <div class="arch-stage">
-            <svg class="arch-svg" viewBox="0 0 480 226" aria-hidden="true">
-              <defs>
-                <marker id="arrow-end" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-                  <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="context-stroke"></path>
-                </marker>
-                <marker id="arrow-start" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-                  <path d="M 9 1.5 L 1.5 5 L 9 8.5 z" fill="context-stroke"></path>
-                </marker>
-              </defs>
-
-              <!-- Outer Loop Left: Environment <-> ModelForge -->
-              <path id="edge-env-model" class="svg-edge lit-sky" d="M 164 64 C 118 78, 98 100, 98 128" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)" />
-              <!-- Outer Loop Right: Environment <-> AgentForge -->
-              <path id="edge-env-agent" class="svg-edge lit-sky" d="M 316 64 C 362 78, 382 100, 382 128" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)" />
-              <!-- Bottom Return Feedback Arrow: AgentForge -> ModelForge -->
-              <path id="edge-model-agent" class="svg-edge" d="M 284 168 L 196 168" marker-end="url(#arrow-end)" />
-              <text class="svg-feedback-label" x="240" y="188" text-anchor="middle">Failures → RL</text>
-
-              <!-- Central DeerFlow Scientist Hub -->
-              <rect class="svg-hub-box" x="164" y="88" width="152" height="28" rx="14" />
-              <text class="svg-hub-text" x="240" y="106" text-anchor="middle">DeerFlow Scientist</text>
-
-              <!-- Node: Environment -->
-              <g class="svg-node active" data-engine="env">
-                <rect class="node-box" x="128" y="8" width="224" height="60" rx="12" />
-                <text class="node-title" x="240" y="33" text-anchor="middle">Environment</text>
-                <text class="node-role" x="240" y="53" text-anchor="middle">Task · Runtime · Eval</text>
-              </g>
-
-              <!-- Node: ModelForge -->
-              <g class="svg-node" data-engine="model">
-                <rect class="node-box" x="10" y="134" width="180" height="70" rx="12" />
-                <text class="node-title" x="100" y="162" text-anchor="middle">ModelForge</text>
-                <text class="node-role" x="100" y="184" text-anchor="middle">Parametric SFT / RL</text>
-              </g>
-
-              <!-- Node: AgentForge -->
-              <g class="svg-node" data-engine="agent">
-                <rect class="node-box" x="290" y="134" width="180" height="70" rx="12" />
-                <text class="node-title" x="380" y="162" text-anchor="middle">AgentForge</text>
-                <text class="node-role" x="380" y="184" text-anchor="middle">Prompt &amp; Skill RSI</text>
-              </g>
-            </svg>
-            <p class="loop-legend" id="c1-legend">Outer loops: Environment evaluates and feeds signals to both ModelForge (parametric SFT/RL) and AgentForge (non-parametric prompts/skills). Bottom return arrow: AgentForge feeds attributed failure trajectories back into ModelForge RL.</p>
-          </div>
-
-          <div class="engine-inspector" role="region" aria-live="polite" aria-label="Selected AutoLab engine details">
-            <div class="inspector-top">
-              <span class="inspector-name" id="inspector-name">Environment Foundation</span>
-              <span class="inspector-badge" id="inspector-badge">Task–Runtime–Eval · MCP Sandbox</span>
-            </div>
-            <p class="inspector-desc" id="inspector-desc">Abstracts domain scenarios into standardized Task–Runtime–Evaluation triples with real &amp; simulated MCP tool sandboxes, multi-turn World State tracking, and dynamic user simulation powered by a million-scale persona library.</p>
-          </div>
-
-          <div class="micro-tags" id="c1-tags"><span class="micro-tag">DeerFlow Scientist Agent</span><span class="micro-tag">Conversational Workbench</span><span class="micro-tag">Daily Regression</span><span class="micro-tag">MCP Sandbox</span><span class="micro-tag">OpenAPI</span><span class="micro-tag">Dual-Engine RSI</span></div>
-        </article>
-
-        <!-- Flagship Card 2 (Span 6): DianJin Data Flywheel Methodology -->
-        <article class="bento-card span-6" id="flywheel-card">
-          <div class="card-header">
-            <div>
-              <div class="card-eyebrow" id="c2-eyebrow">Core Methodology &amp; Synthesis Engine</div>
-              <h3 class="card-title" id="c2-title">DianJin Data Flywheel — Post-Training Methodology &amp; Open Ecosystem</h3>
-            </div>
-            <a id="c2-link" class="card-ext-link" href="https://github.com/aliyun/qwen-dianjin" target="_blank" rel="noopener noreferrer">Qwen-DianJin ↗</a>
-          </div>
-
-          <p class="card-lead" id="c2-lead">Turns evaluation rulers and scarce expert annotations into scalable post-training trajectories, reusable model assets, and sustained production quality.</p>
-
-          <div class="flywheel-strip" id="flywheel-strip"><span>Eval Defines Scale</span><span class="flywheel-arrow" aria-hidden="true">→</span><span>Trajectory Synthesis</span><span class="flywheel-arrow" aria-hidden="true">→</span><span>SFT + RL</span><span class="flywheel-arrow" aria-hidden="true">→</span><span>Asset Flywheel</span></div>
-
-          <div>
-            <div class="sub-block-label">
-              <span>4 Controllable Trajectory Synthesis Paradigms</span>
-              <span>Methodology</span>
-            </div>
-            <div class="model-matrix" id="paradigm-grid"><div class="model-tile"><div class="model-tile-top"><span class="model-name">Agent Distillation</span><span class="model-tag sky">DianJin-R1</span></div><div class="model-desc">Distill multi-agent reasoning &amp; compliance traces into single-pass GRPO models.</div></div><div class="model-tile"><div class="model-tile-top"><span class="model-name">Workflow Decomposition</span><span class="model-tag indigo">Fin-PRM</span></div><div class="model-desc">Decompose complex domain workflows into verifiable step-level reward signals.</div></div><div class="model-tile"><div class="model-tile-top"><span class="model-name">MCP Interaction</span><span class="model-tag emerald">DianJin-TIR</span></div><div class="model-desc">Generate executable multi-tool trajectories inside real &amp; simulated MCP sandboxes.</div></div><div class="model-tile"><div class="model-tile-top"><span class="model-name">Million-Persona Self-Play</span><span class="model-tag sky">UserLLM</span></div><div class="model-desc">Scale multi-turn adversarial &amp; empathetic RL via dynamic persona user simulation.</div></div></div>
-          </div>
-
-          <div>
-            <div class="sub-block-label">
-              <span>Production Scale &amp; Validation</span>
-              <span>Impact</span>
-            </div>
-            <div class="metrics-grid" id="prod-metrics"><div class="metric-tile"><div class="metric-val">20% → 95%</div><div class="metric-label">Production Inspection Accuracy</div><div class="metric-sub">Eval-driven trajectory synthesis + SFT/RL flywheel</div></div><div class="metric-tile"><div class="metric-val">800K+ / day</div><div class="metric-label">Cloud Production Calls</div><div class="metric-sub">Deployed across 20+ leading financial institutions</div></div></div>
-          </div>
-
-          <div>
-            <div class="sub-block-label">
-              <span>Open Ecosystem &amp; Foundation Stack</span>
-              <span>Models &amp; Speech</span>
-            </div>
-            <div class="eco-grid" id="eco-pillars"><div class="eco-tile"><div class="eco-name">Open Weights &amp; Benchmarks</div><div class="eco-desc">DianJin-R1, Fin-PRM, CFLUE &amp; open artifacts on GitHub and Hugging Face.</div></div><div class="eco-tile"><div class="eco-name">TongyiFinance &amp; 20k-hr ASR</div><div class="eco-desc">Domain foundation models plus offline/online/2-pass Paraformer financial speech.</div></div></div>
-          </div>
-
-          <div class="micro-tags" id="c2-tags"><span class="micro-tag">Trajectory Synthesis</span><span class="micro-tag">GRPO &amp; PRM</span><span class="micro-tag">UserLLM</span><span class="micro-tag">TongyiFinance</span><span class="micro-tag">20k-hr Financial ASR</span><span class="micro-tag">Hugging Face</span></div>
-        </article>
-      </div>
+      <div class="research-grid" id="research-grid"><div class="research-col"><h3 class="research-col-title">Evaluation &amp; Capability Rulers</h3><p class="research-col-desc">Reliable post-training begins with faithful measurement. We design multi-layered benchmarks spanning domain knowledge, multilingual meeting comprehension, strategic multi-turn dialogue, MCP tool execution, and executable agent red-teaming.</p><div class="research-refs"><span class="ref-item"><button type="button" class="ref-link" data-jump-pub="zhu2024cflue">CFLUE</button><span class="ref-sep" aria-hidden="true">·</span></span><span class="ref-item"><button type="button" class="ref-link" data-jump-pub="zhu2025m3finmeeting">M³FinMeeting</button><span class="ref-sep" aria-hidden="true">·</span></span><span class="ref-item"><button type="button" class="ref-link" data-jump-pub="zhu2026csc">CSC</button><span class="ref-sep" aria-hidden="true">·</span></span><span class="ref-item"><button type="button" class="ref-link" data-jump-pub="zhu2026finmcp">FinMCP-Bench</button><span class="ref-sep" aria-hidden="true">·</span></span><span class="ref-item"><button type="button" class="ref-link" data-jump-pub="chen2026redagentbench">REDAgentBench</button></span></div></div><div class="research-col"><h3 class="research-col-title">Reasoning &amp; Safety Post-Training</h3><p class="research-col-desc">Turning scarce expert supervision into generalizable reasoning and compliance boundaries via controllable trajectory synthesis, step-level process reward modeling, and reinforcement learning (SFT, PRM, GRPO, and persona-driven self-play).</p><div class="research-refs"><span class="ref-item"><button type="button" class="ref-link" data-jump-pub="zhu2026dianjinr1">DianJin-R1</button><span class="ref-sep" aria-hidden="true">·</span></span><span class="ref-item"><button type="button" class="ref-link" data-jump-pub="zhu2026finprm">Fin-PRM</button><span class="ref-sep" aria-hidden="true">·</span></span><span class="ref-item"><button type="button" class="ref-link" data-jump-pub="zhu2026care">CARE</button><span class="ref-sep" aria-hidden="true">·</span></span><span class="ref-item"><button type="button" class="ref-link" data-jump-pub="dou2026finguard">FinGuard</button><span class="ref-sep" aria-hidden="true">·</span></span><span class="ref-item"><a class="ref-link" href="https://github.com/aliyun/qwen-dianjin" target="_blank" rel="noopener noreferrer">Qwen-DianJin ↗</a></span></div></div><div class="research-col"><h3 class="research-col-title">Self-Evolving Agents</h3><p class="research-col-desc">Moving beyond static post-trained models toward recursive self-improvement—co-evolving online RL curricula, structured harness skills, and model parameters through automated trajectory attribution.</p><div class="research-refs"><span class="ref-item"><button type="button" class="ref-link" data-jump-pub="wei2027learning">Experience-Adaptive RL</button><span class="ref-sep" aria-hidden="true">·</span></span><span class="ref-item"><button type="button" class="ref-link" data-jump-pub="zhu2026escskills">ESC-Skills</button><span class="ref-sep" aria-hidden="true">·</span></span><span class="ref-item"><button type="button" class="ref-link" data-jump-pub="zhu2026cera">CERA</button><span class="ref-sep" aria-hidden="true">·</span></span><span class="ref-item"><a class="ref-link" href="https://dianjin.fis.aliyuncs.com/autolab/" target="_blank" rel="noopener noreferrer">AutoLab ↗</a></span></div></div></div>
     </section>
 
-    <!-- 02: Recent News -->
-    <section id="news" aria-label="Recent News">
-      <div class="section-head">
-        <div class="section-title-group">
-          <span class="section-index">02</span>
-          <h2 class="section-title">Recent News</h2>
-        </div>
-        <span class="section-sub mono" id="news-count-label">7 Milestones</span>
-      </div>
-
-      <div class="swiss-panel">
-        <ul class="news-list" id="news-list"><li class="news-item"><span class="news-date">2026.12</span><a class="news-link" href="https://openreview.net/forum?id=ED8cESDEp6" target="_blank" rel="noopener noreferrer"><span class="news-text"><strong>ICLR 2027</strong>: <em>"Learning What to Practice Next: Experience-Adaptive Self-Evolution for Multi-Turn Empathetic Dialogue"</em> accepted to <strong>ICLR 2027</strong> (Corresponding Author).</span><span class="news-arrow" aria-hidden="true">↗</span></a></li><li class="news-item"><span class="news-date">2026.09</span><a class="news-link" href="https://aclanthology.org/2026.findings-emnlp.629/" target="_blank" rel="noopener noreferrer"><span class="news-text"><strong>EMNLP 2026</strong>: <em>"FinGuard: Detecting Financial Regulatory Non-Compliance in LLM Interactions"</em> accepted to <strong>Findings of EMNLP 2026</strong> (Corresponding Author).</span><span class="news-arrow" aria-hidden="true">↗</span></a></li><li class="news-item"><span class="news-date">2026.08</span><a class="news-link" href="https://dianjin.fis.aliyuncs.com/autolab/" target="_blank" rel="noopener noreferrer"><span class="news-text"><strong>AutoLab V1.0 &amp; Safety</strong>: Launched <strong>AutoLab V1.0</strong> (AI-native post-training &amp; agent self-evolution platform) and released <strong>REDAgentBench</strong> (<code>arXiv:2608.10669</code>).</span><span class="news-arrow" aria-hidden="true">↗</span></a></li><li class="news-item"><span class="news-date">2026.07</span><a class="news-link" href="https://doi.org/10.1109/SMC63593.2026.11788661" target="_blank" rel="noopener noreferrer"><span class="news-text"><strong>IEEE SMC 2026</strong>: Open-source financial reasoning model <strong>DianJin-R1</strong> (7B &amp; 32B) accepted to <strong>IEEE SMC 2026</strong>.</span><span class="news-arrow" aria-hidden="true">↗</span></a></li><li class="news-item"><span class="news-date">2026.05</span><a class="news-link" href="https://ijcai.org/proceedings/2026/683" target="_blank" rel="noopener noreferrer"><span class="news-text"><strong>IJCAI 2026</strong>: Domain-specialized process reward model <strong>Fin-PRM</strong> accepted to <strong>IJCAI 2026</strong> (Main Track).</span><span class="news-arrow" aria-hidden="true">↗</span></a></li><li class="news-item"><span class="news-date">2026.01</span><a class="news-link" href="https://doi.org/10.1609/aaai.v40i41.40825" target="_blank" rel="noopener noreferrer"><span class="news-text"><strong>AAAI &amp; ICASSP 2026</strong>: <strong>CSC</strong> accepted to <strong>AAAI 2026</strong>; <strong>FinMCP-Bench</strong>, <strong>CARE</strong>, and <strong>MSTAR</strong> accepted to <strong>IEEE ICASSP 2026</strong>.</span><span class="news-arrow" aria-hidden="true">↗</span></a></li><li class="news-item"><span class="news-date">2025.05</span><a class="news-link" href="https://aclanthology.org/2025.findings-acl.14/" target="_blank" rel="noopener noreferrer"><span class="news-text"><strong>ACL 2025</strong>: Multilingual financial meeting benchmark <strong>M&sup3;FinMeeting</strong> accepted to <strong>Findings of ACL 2025</strong>.</span><span class="news-arrow" aria-hidden="true">↗</span></a></li></ul>
-      </div>
-    </section>
-
-    <!-- 03: Publications (All 19 Papers) -->
-    <section id="publications" aria-label="Publications">
-      <div class="section-head">
-        <div class="section-title-group">
-          <span class="section-index">03</span>
+    <!-- Publications (All 19 Papers) -->
+    <section id="publications" class="section-divider" aria-label="Publications">
+      <div class="pub-header-row">
+        <div class="pub-title-group">
           <h2 class="section-title">Publications</h2>
+          <span class="pub-count mono" id="pub-count-label" role="status" aria-live="polite">19 / 19</span>
         </div>
-        <span class="section-sub mono" id="pub-count-label" role="status" aria-live="polite">19 / 19 papers<span class="no-print"> · Click row for BibTeX</span></span>
+
+        <div class="pub-search-box" id="pub-search-box">
+          <svg class="pub-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="pub-search-input" placeholder="Filter by title, author, year..." autocomplete="off" spellcheck="false" aria-label="Search publications" />
+          <span class="pub-search-kbd" aria-hidden="true">/</span>
+          <button type="button" class="pub-search-clear" id="pub-search-clear" aria-label="Clear search">&times;</button>
+        </div>
       </div>
 
       <div class="pub-toolbar">
-        <div class="pub-controls-row">
-          <div class="filter-pills" id="pub-filters" role="group" aria-label="Filter publications by topic"><button type="button" class="filter-pill active" data-cat="all" aria-pressed="true"><span>All</span><span class="count">19</span></button><button type="button" class="filter-pill" data-cat="rsi-agent" aria-pressed="false"><span>Self-Evolution &amp; Agents</span><span class="count">6</span></button><button type="button" class="filter-pill" data-cat="fin-llm" aria-pressed="false"><span>Financial LLMs &amp; Reasoning</span><span class="count">6</span></button><button type="button" class="filter-pill" data-cat="dialogue-speech" aria-pressed="false"><span>Dialogue &amp; Speech</span><span class="count">7</span></button><button type="button" class="filter-pill" data-cat="benchmarks-safety" aria-pressed="false"><span>Benchmarks &amp; Safety</span><span class="count">6</span></button><button type="button" class="filter-pill" data-cat="nlp-gen" aria-pressed="false"><span>NLP &amp; Generation</span><span class="count">5</span></button></div>
-        </div>
-        <div class="pub-search-row">
-          <div class="pub-search-box" id="pub-search-box">
-            <svg class="pub-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="11" cy="11" r="7"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-            <input type="search" id="pub-search-input" placeholder="Search title, benchmark, author, year..." autocomplete="off" spellcheck="false" aria-label="Search publications" />
-            <span class="pub-search-kbd" aria-hidden="true">/</span>
-            <button type="button" class="pub-search-clear" id="pub-search-clear" aria-label="Clear search">&times;</button>
-          </div>
-          <div class="scholar-note" id="scholar-note">* indicates Jie Zhu served as a corresponding author. Full citation metrics on <a href="https://scholar.google.com.hk/citations?user=i8l6R6AAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a>.</div>
-        </div>
+        <div class="filter-tabs" id="pub-filters" role="group" aria-label="Filter publications by topic"><button type="button" class="filter-tab active" data-cat="all" aria-pressed="true"><span>All</span><span class="count">(19)</span></button><button type="button" class="filter-tab" data-cat="rsi-agent" aria-pressed="false"><span>Self-Evolution &amp; Agents</span></button><button type="button" class="filter-tab" data-cat="reasoning-pt" aria-pressed="false"><span>Reasoning &amp; Post-Training</span></button><button type="button" class="filter-tab" data-cat="dialogue-speech" aria-pressed="false"><span>Dialogue &amp; Speech</span></button><button type="button" class="filter-tab" data-cat="eval-safety" aria-pressed="false"><span>Evaluation &amp; Safety</span></button><button type="button" class="filter-tab" data-cat="foundational-nlp" aria-pressed="false"><span>Foundational NLP</span></button></div>
+        <div class="scholar-note" id="scholar-note">* indicates corresponding author<span class="no-print"> · Click any entry for BibTeX</span> · Full metrics on <a href="https://scholar.google.com.hk/citations?user=i8l6R6AAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a></div>
       </div>
 
-      <div class="pub-container" id="pub-container"><div class="pub-year-group" data-year="2027"><div class="pub-year-header"><span class="pub-year-num">2027</span><span>1 paper</span></div><div class="pub-list" role="list"><article class="pub-row" id="pub-wei2027learning" role="listitem" data-pub-id="wei2027learning"><div class="pub-main"><div class="pub-title">Learning What to Practice Next: Experience-Adaptive Self-Evolution for Multi-Turn Empathetic Dialogue</div><div class="pub-authors">Yi Wei, Shuo Jiang, Huaixia Dou, <strong class="author-self">Jie Zhu<sup>*</sup></strong>, Junhui Li, Lifan Guo, Feng Chen, and Chi Zhang</div><div class="pub-venue-line">In Proc. of ICLR 2027</div><div class="pub-actions"><a class="pub-micro-btn" href="https://openreview.net/forum?id=ED8cESDEp6" target="_blank" rel="noopener noreferrer" data-stop-modal="1">OpenReview ↗</a><a class="pub-micro-btn" href="https://arxiv.org/abs/2608.10626" target="_blank" rel="noopener noreferrer" data-stop-modal="1">arXiv (v1) ↗</a><button type="button" class="pub-micro-btn bib" data-open-bib="wei2027learning">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge tier-top">ICLR 2027</span><span class="pub-year-sub">2027</span></div></article></div></div><div class="pub-year-group" data-year="2026"><div class="pub-year-header"><span class="pub-year-num">2026</span><span>11 papers</span></div><div class="pub-list" role="list"><article class="pub-row" id="pub-zhu2026finprm" role="listitem" data-pub-id="zhu2026finprm"><div class="pub-main"><div class="pub-title">Fin-PRM: A Domain-Specialized Process Reward Model for Financial Reasoning in Large Language Models</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Yuanchen Zhou, Shuo Jiang, Junhui Li, Lifan Guo, Feng Chen, and Chi Zhang</div><div class="pub-venue-line">In Proc. of IJCAI 2026 (Main Track), pp. 6136–6144</div><div class="pub-actions"><a class="pub-micro-btn" href="https://ijcai.org/proceedings/2026/683" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><a class="pub-micro-btn code" href="https://github.com/aliyun/qwen-dianjin" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Code ↗</a><button type="button" class="pub-micro-btn bib" data-open-bib="zhu2026finprm">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge tier-top">IJCAI 2026</span><span class="pub-year-sub">2026</span></div></article><article class="pub-row" id="pub-zhu2026csc" role="listitem" data-pub-id="zhu2026csc"><div class="pub-main"><div class="pub-title">Evaluating, Synthesizing, and Enhancing for Customer Support Conversation</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Huaixia Dou, Junhui Li, Lifan Guo, Feng Chen, Chi Zhang, and Fang Kong</div><div class="pub-venue-line">In Proc. of AAAI 2026, 40(41), pp. 35185–35194</div><div class="pub-actions"><a class="pub-micro-btn" href="https://doi.org/10.1609/aaai.v40i41.40825" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><a class="pub-micro-btn" href="https://arxiv.org/abs/2508.04423" target="_blank" rel="noopener noreferrer" data-stop-modal="1">arXiv ↗</a><button type="button" class="pub-micro-btn bib" data-open-bib="zhu2026csc">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge tier-top">AAAI 2026</span><span class="pub-year-sub">2026</span></div></article><article class="pub-row" id="pub-dou2026finguard" role="listitem" data-pub-id="dou2026finguard"><div class="pub-main"><div class="pub-title">FinGuard: Detecting Financial Regulatory Non-Compliance in LLM Interactions</div><div class="pub-authors">Huaixia Dou, <strong class="author-self">Jie Zhu<sup>*</sup></strong>, Minghao Wu, Shuo Jiang, Junhui Li, Lifan Guo, Feng Chen, and Chi Zhang</div><div class="pub-venue-line">Findings of EMNLP 2026, pp. 13213–13232</div><div class="pub-actions"><a class="pub-micro-btn" href="https://aclanthology.org/2026.findings-emnlp.629/" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><button type="button" class="pub-micro-btn bib" data-open-bib="dou2026finguard">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge tier-top">EMNLP 2026 Findings</span><span class="pub-year-sub">2026</span></div></article><article class="pub-row" id="pub-zhu2026finmcp" role="listitem" data-pub-id="zhu2026finmcp"><div class="pub-main"><div class="pub-title">FinMCP-Bench: Benchmarking LLM Agents for Real-World Financial Tool Use Under the Model Context Protocol</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Yimin Tian, Boyang Li, Kehao Wu, Zhongzhi Liang, Junhui Li, Xianyin Zhang, Lifan Guo, Feng Chen, Yong Liu, and Chi Zhang</div><div class="pub-venue-line">In Proc. of IEEE ICASSP 2026, pp. 19782–19786</div><div class="pub-actions"><a class="pub-micro-btn" href="https://doi.org/10.1109/ICASSP55912.2026.11460653" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><button type="button" class="pub-micro-btn bib" data-open-bib="zhu2026finmcp">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge tier-conf">ICASSP 2026</span><span class="pub-year-sub">2026</span></div></article><article class="pub-row" id="pub-zhu2026care" role="listitem" data-pub-id="zhu2026care"><div class="pub-main"><div class="pub-title">CARE: Cognitive-Reasoning Augmented Reinforcement for Emotional Support Conversation</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Yuanchen Zhou, Shuo Jiang, Junhui Li, Lifan Guo, Feng Chen, Chi Zhang, and Fang Kong</div><div class="pub-venue-line">In Proc. of IEEE ICASSP 2026, pp. 17547–17551</div><div class="pub-actions"><a class="pub-micro-btn" href="https://doi.org/10.1109/ICASSP55912.2026.11462476" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><button type="button" class="pub-micro-btn bib" data-open-bib="zhu2026care">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge tier-conf">ICASSP 2026</span><span class="pub-year-sub">2026</span></div></article><article class="pub-row" id="pub-bai2026mstar" role="listitem" data-pub-id="bai2026mstar"><div class="pub-main"><div class="pub-title">MSTAR: Cross-Modal Fusion via Multi-Source Reward Mechanism for Spatio-Temporal Aware Reasoning</div><div class="pub-authors">Binyi Bai, Shurong Zhang, <strong class="author-self">Jie Zhu</strong>, Peiyan Zhong, Yongfei Zhang, and Junbo Wang</div><div class="pub-venue-line">In Proc. of IEEE ICASSP 2026, pp. 3851–3855</div><div class="pub-actions"><a class="pub-micro-btn" href="https://doi.org/10.1109/ICASSP55912.2026.11464489" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><button type="button" class="pub-micro-btn bib" data-open-bib="bai2026mstar">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge tier-conf">ICASSP 2026</span><span class="pub-year-sub">2026</span></div></article><article class="pub-row" id="pub-zhu2026dianjinr1" role="listitem" data-pub-id="zhu2026dianjinr1"><div class="pub-main"><div class="pub-title">DianJin-R1: Evaluating and Enhancing Financial Reasoning in Large Language Models</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Qian Chen, Huaixia Dou, Junhui Li, Lifan Guo, Feng Chen, and Chi Zhang</div><div class="pub-venue-line">In Proc. of IEEE SMC 2026, pp. 2418–2423</div><div class="pub-actions"><a class="pub-micro-btn" href="https://doi.org/10.1109/SMC63593.2026.11788661" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><a class="pub-micro-btn" href="https://arxiv.org/abs/2504.15716" target="_blank" rel="noopener noreferrer" data-stop-modal="1">arXiv ↗</a><a class="pub-micro-btn code" href="https://github.com/aliyun/qwen-dianjin" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Code ↗</a><button type="button" class="pub-micro-btn bib" data-open-bib="zhu2026dianjinr1">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge tier-conf">SMC 2026</span><span class="pub-year-sub">2026</span></div></article><article class="pub-row" id="pub-zhu2026cera" role="listitem" data-pub-id="zhu2026cera"><div class="pub-main"><div class="pub-title">CERA: Co-Evolving Role Agents through Multi-Turn RL for Empathetic Dialogue</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Shuo Jiang, Yi Wei, Huaixia Dou, Junhui Li, Lifan Guo, Feng Chen, Chi Zhang, and Fang Kong</div><div class="pub-venue-line">Under Review, 2026</div><div class="pub-actions"><button type="button" class="pub-micro-btn bib" data-open-bib="zhu2026cera">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge ">Preprint</span><span class="pub-year-sub">2026</span></div></article><article class="pub-row" id="pub-chen2026redagentbench" role="listitem" data-pub-id="chen2026redagentbench"><div class="pub-main"><div class="pub-title">REDAgentBench: Executable Red Teaming and Faithful Measurement of LLM Agent Systems</div><div class="pub-authors">Zixing Chen, Xingyuan Liu, <strong class="author-self">Jie Zhu</strong>, Huaixia Dou, Shuo Jiang, Junhui Li, Lifan Guo, Feng Chen, and Chi Zhang</div><div class="pub-venue-line">arXiv:2608.10669, 2026</div><div class="pub-actions"><a class="pub-micro-btn" href="https://arxiv.org/abs/2608.10669" target="_blank" rel="noopener noreferrer" data-stop-modal="1">arXiv ↗</a><button type="button" class="pub-micro-btn bib" data-open-bib="chen2026redagentbench">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge ">arXiv</span><span class="pub-year-sub">2026</span></div></article><article class="pub-row" id="pub-zhu2026escskills" role="listitem" data-pub-id="zhu2026escskills"><div class="pub-main"><div class="pub-title">ESC-Skills: Discovering and Self-Evolving Skills for Emotional Support Conversations</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Huaixia Dou, Shuo Jiang, Junhui Li, Lifan Guo, Feng Chen, Chi Zhang, and Fang Kong</div><div class="pub-venue-line">arXiv:2605.27908, 2026</div><div class="pub-actions"><a class="pub-micro-btn" href="https://arxiv.org/abs/2605.27908" target="_blank" rel="noopener noreferrer" data-stop-modal="1">arXiv ↗</a><button type="button" class="pub-micro-btn bib" data-open-bib="zhu2026escskills">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge ">arXiv</span><span class="pub-year-sub">2026</span></div></article><article class="pub-row" id="pub-zhu2026multistrategy" role="listitem" data-pub-id="zhu2026multistrategy"><div class="pub-main"><div class="pub-title">Modeling Multiple Support Strategies within a Single Turn for Emotional Support Conversations</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Huaixia Dou, Junhui Li, Lifan Guo, Feng Chen, Jinsong Su, Chi Zhang, and Fang Kong</div><div class="pub-venue-line">arXiv:2604.17972, 2026</div><div class="pub-actions"><a class="pub-micro-btn" href="https://arxiv.org/abs/2604.17972" target="_blank" rel="noopener noreferrer" data-stop-modal="1">arXiv ↗</a><button type="button" class="pub-micro-btn bib" data-open-bib="zhu2026multistrategy">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge ">arXiv</span><span class="pub-year-sub">2026</span></div></article></div></div><div class="pub-year-group" data-year="2025"><div class="pub-year-header"><span class="pub-year-num">2025</span><span>2 papers</span></div><div class="pub-list" role="list"><article class="pub-row" id="pub-zhu2025m3finmeeting" role="listitem" data-pub-id="zhu2025m3finmeeting"><div class="pub-main"><div class="pub-title">M³FinMeeting: A Multilingual, Multi-Sector, and Multi-Task Financial Meeting Understanding Evaluation Dataset</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Junhui Li, Yalong Wen, Xiandong Li, Lifan Guo, and Feng Chen</div><div class="pub-venue-line">Findings of ACL 2025, pp. 244–266</div><div class="pub-actions"><a class="pub-micro-btn" href="https://aclanthology.org/2025.findings-acl.14/" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><button type="button" class="pub-micro-btn bib" data-open-bib="zhu2025m3finmeeting">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge tier-top">ACL 2025 Findings</span><span class="pub-year-sub">2025</span></div></article><article class="pub-row" id="pub-dou2025speech" role="listitem" data-pub-id="dou2025speech"><div class="pub-main"><div class="pub-title">Speech Translation Refinement using Large Language Models</div><div class="pub-authors">Huaixia Dou, Xinyu Tian, Xinglin Lyu, <strong class="author-self">Jie Zhu</strong>, Junhui Li, and Lifan Guo</div><div class="pub-venue-line">arXiv:2501.15090, 2025</div><div class="pub-actions"><a class="pub-micro-btn" href="https://arxiv.org/abs/2501.15090" target="_blank" rel="noopener noreferrer" data-stop-modal="1">arXiv ↗</a><button type="button" class="pub-micro-btn bib" data-open-bib="dou2025speech">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge ">arXiv</span><span class="pub-year-sub">2025</span></div></article></div></div><div class="pub-year-group" data-year="2024"><div class="pub-year-header"><span class="pub-year-num">2024</span><span>1 paper</span></div><div class="pub-list" role="list"><article class="pub-row" id="pub-zhu2024cflue" role="listitem" data-pub-id="zhu2024cflue"><div class="pub-main"><div class="pub-title">Benchmarking Large Language Models on CFLUE - A Chinese Financial Language Understanding Evaluation Dataset</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Junhui Li, Yalong Wen, and Lifan Guo</div><div class="pub-venue-line">Findings of ACL 2024, pp. 5673–5693</div><div class="pub-actions"><a class="pub-micro-btn" href="https://aclanthology.org/2024.findings-acl.337/" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><a class="pub-micro-btn code" href="https://github.com/aliyun/cflue" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Code ↗</a><button type="button" class="pub-micro-btn bib" data-open-bib="zhu2024cflue">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge tier-top">ACL 2024 Findings</span><span class="pub-year-sub">2024</span></div></article></div></div><div class="pub-year-group" data-year="2023"><div class="pub-year-header"><span class="pub-year-num">2023</span><span>1 paper</span></div><div class="pub-list" role="list"><article class="pub-row" id="pub-zhu2023uie" role="listitem" data-pub-id="zhu2023uie"><div class="pub-main"><div class="pub-title">Interpretable Sentiment Analysis Based on UIE</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Suwen Liu, Junhui Li, Lifan Guo, Haifeng Zeng, and Feng Chen</div><div class="pub-venue-line">Journal of Chinese Information Processing, 2023, 37(11): 151–157</div><div class="pub-actions"><button type="button" class="pub-micro-btn bib" data-open-bib="zhu2023uie">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge tier-conf">JCIP 2023</span><span class="pub-year-sub">2023</span></div></article></div></div><div class="pub-year-group" data-year="2020"><div class="pub-year-header"><span class="pub-year-num">2020</span><span>2 papers</span></div><div class="pub-list" role="list"><article class="pub-row" id="pub-zhu2020ccl" role="listitem" data-pub-id="zhu2020ccl"><div class="pub-main"><div class="pub-title">AMR-to-Text Generation with Target Syntax</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong> and Junhui Li</div><div class="pub-venue-line">In Proc. of CCL 2020, pp. 162–171</div><div class="pub-actions"><a class="pub-micro-btn" href="https://aclanthology.org/2020.ccl-1.16/" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><button type="button" class="pub-micro-btn bib" data-open-bib="zhu2020ccl">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge tier-conf">CCL 2020</span><span class="pub-year-sub">2020</span></div></article><article class="pub-row" id="pub-zhu2020jcip" role="listitem" data-pub-id="zhu2020jcip"><div class="pub-main"><div class="pub-title">AMR-to-Text Generation Based on Transformer</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong> and Junhui Li</div><div class="pub-venue-line">Journal of Chinese Information Processing, 2020, 34(10): 10–18</div><div class="pub-actions"><button type="button" class="pub-micro-btn bib" data-open-bib="zhu2020jcip">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge tier-conf">JCIP 2020</span><span class="pub-year-sub">2020</span></div></article></div></div><div class="pub-year-group" data-year="2019"><div class="pub-year-header"><span class="pub-year-num">2019</span><span>1 paper</span></div><div class="pub-list" role="list"><article class="pub-row" id="pub-zhu2019amr" role="listitem" data-pub-id="zhu2019amr"><div class="pub-main"><div class="pub-title">Modeling Graph Structure in Transformer for Better AMR-to-Text Generation</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Junhui Li, Muhua Zhu, Longhua Qian, Min Zhang, and Guodong Zhou</div><div class="pub-venue-line">In Proc. of EMNLP-IJCNLP 2019, pp. 5459–5468</div><div class="pub-actions"><a class="pub-micro-btn" href="https://aclanthology.org/D19-1548/" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><a class="pub-micro-btn code" href="https://github.com/Amazing-J/structural-transformer" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Code ↗</a><button type="button" class="pub-micro-btn bib" data-open-bib="zhu2019amr">BibTeX</button></div></div><div class="pub-meta-right"><span class="venue-badge tier-top">EMNLP-IJCNLP 2019</span><span class="pub-year-sub">2019</span></div></article></div></div></div>
+      <div class="pub-container" id="pub-container"><div class="pub-year-group" data-year="2027"><div class="pub-year-header"><span class="pub-year-num">2027</span><span class="pub-year-count">1 paper</span></div><div class="pub-list" role="list"><article class="pub-row" id="pub-wei2027learning" role="listitem" data-pub-id="wei2027learning"><div class="pub-main"><div class="pub-title">Learning What to Practice Next: Experience-Adaptive Self-Evolution for Multi-Turn Empathetic Dialogue</div><div class="pub-authors">Yi Wei, Shuo Jiang, Huaixia Dou, <strong class="author-self">Jie Zhu<sup>*</sup></strong>, Junhui Li, Lifan Guo, Feng Chen, and Chi Zhang</div><div class="pub-footer-line"><span class="pub-venue-line">In Proc. of ICLR 2027</span><span class="pub-actions"><a class="pub-micro-link" href="https://openreview.net/forum?id=ED8cESDEp6" target="_blank" rel="noopener noreferrer" data-stop-modal="1">OpenReview ↗</a><a class="pub-micro-link" href="https://arxiv.org/abs/2608.10626" target="_blank" rel="noopener noreferrer" data-stop-modal="1">arXiv (v1) ↗</a><button type="button" class="pub-micro-link" data-open-bib="wei2027learning">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-iclr">ICLR 2027</span></div></article></div></div><div class="pub-year-group" data-year="2026"><div class="pub-year-header"><span class="pub-year-num">2026</span><span class="pub-year-count">11 papers</span></div><div class="pub-list" role="list"><article class="pub-row" id="pub-zhu2026finprm" role="listitem" data-pub-id="zhu2026finprm"><div class="pub-main"><div class="pub-title">Fin-PRM: A Domain-Specialized Process Reward Model for Financial Reasoning in Large Language Models</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Yuanchen Zhou, Shuo Jiang, Junhui Li, Lifan Guo, Feng Chen, and Chi Zhang</div><div class="pub-footer-line"><span class="pub-venue-line">In Proc. of IJCAI 2026 (Main Track), pp. 6136–6144</span><span class="pub-actions"><a class="pub-micro-link" href="https://ijcai.org/proceedings/2026/683" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><a class="pub-micro-link" href="https://github.com/aliyun/qwen-dianjin" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Code ↗</a><button type="button" class="pub-micro-link" data-open-bib="zhu2026finprm">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-ijcai">IJCAI 2026</span></div></article><article class="pub-row" id="pub-zhu2026csc" role="listitem" data-pub-id="zhu2026csc"><div class="pub-main"><div class="pub-title">Evaluating, Synthesizing, and Enhancing for Customer Support Conversation</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Huaixia Dou, Junhui Li, Lifan Guo, Feng Chen, Chi Zhang, and Fang Kong</div><div class="pub-footer-line"><span class="pub-venue-line">In Proc. of AAAI 2026, 40(41), pp. 35185–35194</span><span class="pub-actions"><a class="pub-micro-link" href="https://doi.org/10.1609/aaai.v40i41.40825" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><a class="pub-micro-link" href="https://arxiv.org/abs/2508.04423" target="_blank" rel="noopener noreferrer" data-stop-modal="1">arXiv ↗</a><button type="button" class="pub-micro-link" data-open-bib="zhu2026csc">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-aaai">AAAI 2026</span></div></article><article class="pub-row" id="pub-dou2026finguard" role="listitem" data-pub-id="dou2026finguard"><div class="pub-main"><div class="pub-title">FinGuard: Detecting Financial Regulatory Non-Compliance in LLM Interactions</div><div class="pub-authors">Huaixia Dou, <strong class="author-self">Jie Zhu<sup>*</sup></strong>, Minghao Wu, Shuo Jiang, Junhui Li, Lifan Guo, Feng Chen, and Chi Zhang</div><div class="pub-footer-line"><span class="pub-venue-line">Findings of EMNLP 2026, pp. 13213–13232</span><span class="pub-actions"><a class="pub-micro-link" href="https://aclanthology.org/2026.findings-emnlp.629/" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><button type="button" class="pub-micro-link" data-open-bib="dou2026finguard">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-emnlp">EMNLP 2026 Findings</span></div></article><article class="pub-row" id="pub-zhu2026finmcp" role="listitem" data-pub-id="zhu2026finmcp"><div class="pub-main"><div class="pub-title">FinMCP-Bench: Benchmarking LLM Agents for Real-World Financial Tool Use Under the Model Context Protocol</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Yimin Tian, Boyang Li, Kehao Wu, Zhongzhi Liang, Junhui Li, Xianyin Zhang, Lifan Guo, Feng Chen, Yong Liu, and Chi Zhang</div><div class="pub-footer-line"><span class="pub-venue-line">In Proc. of IEEE ICASSP 2026, pp. 19782–19786</span><span class="pub-actions"><a class="pub-micro-link" href="https://doi.org/10.1109/ICASSP55912.2026.11460653" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><button type="button" class="pub-micro-link" data-open-bib="zhu2026finmcp">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-icassp">ICASSP 2026</span></div></article><article class="pub-row" id="pub-zhu2026care" role="listitem" data-pub-id="zhu2026care"><div class="pub-main"><div class="pub-title">CARE: Cognitive-Reasoning Augmented Reinforcement for Emotional Support Conversation</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Yuanchen Zhou, Shuo Jiang, Junhui Li, Lifan Guo, Feng Chen, Chi Zhang, and Fang Kong</div><div class="pub-footer-line"><span class="pub-venue-line">In Proc. of IEEE ICASSP 2026, pp. 17547–17551</span><span class="pub-actions"><a class="pub-micro-link" href="https://doi.org/10.1109/ICASSP55912.2026.11462476" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><button type="button" class="pub-micro-link" data-open-bib="zhu2026care">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-icassp">ICASSP 2026</span></div></article><article class="pub-row" id="pub-bai2026mstar" role="listitem" data-pub-id="bai2026mstar"><div class="pub-main"><div class="pub-title">MSTAR: Cross-Modal Fusion via Multi-Source Reward Mechanism for Spatio-Temporal Aware Reasoning</div><div class="pub-authors">Binyi Bai, Shurong Zhang, <strong class="author-self">Jie Zhu</strong>, Peiyan Zhong, Yongfei Zhang, and Junbo Wang</div><div class="pub-footer-line"><span class="pub-venue-line">In Proc. of IEEE ICASSP 2026, pp. 3851–3855</span><span class="pub-actions"><a class="pub-micro-link" href="https://doi.org/10.1109/ICASSP55912.2026.11464489" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><button type="button" class="pub-micro-link" data-open-bib="bai2026mstar">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-icassp">ICASSP 2026</span></div></article><article class="pub-row" id="pub-zhu2026dianjinr1" role="listitem" data-pub-id="zhu2026dianjinr1"><div class="pub-main"><div class="pub-title">DianJin-R1: Evaluating and Enhancing Financial Reasoning in Large Language Models</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Qian Chen, Huaixia Dou, Junhui Li, Lifan Guo, Feng Chen, and Chi Zhang</div><div class="pub-footer-line"><span class="pub-venue-line">In Proc. of IEEE SMC 2026, pp. 2418–2423</span><span class="pub-actions"><a class="pub-micro-link" href="https://doi.org/10.1109/SMC63593.2026.11788661" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><a class="pub-micro-link" href="https://arxiv.org/abs/2504.15716" target="_blank" rel="noopener noreferrer" data-stop-modal="1">arXiv ↗</a><a class="pub-micro-link" href="https://github.com/aliyun/qwen-dianjin" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Code ↗</a><button type="button" class="pub-micro-link" data-open-bib="zhu2026dianjinr1">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-smc">SMC 2026</span></div></article><article class="pub-row" id="pub-zhu2026cera" role="listitem" data-pub-id="zhu2026cera"><div class="pub-main"><div class="pub-title">CERA: Co-Evolving Role Agents through Multi-Turn RL for Empathetic Dialogue</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Shuo Jiang, Yi Wei, Huaixia Dou, Junhui Li, Lifan Guo, Feng Chen, Chi Zhang, and Fang Kong</div><div class="pub-footer-line"><span class="pub-venue-line">Under Review, 2026</span><span class="pub-actions"><button type="button" class="pub-micro-link" data-open-bib="zhu2026cera">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-preprint">Preprint</span></div></article><article class="pub-row" id="pub-chen2026redagentbench" role="listitem" data-pub-id="chen2026redagentbench"><div class="pub-main"><div class="pub-title">REDAgentBench: Executable Red Teaming and Faithful Measurement of LLM Agent Systems</div><div class="pub-authors">Zixing Chen, Xingyuan Liu, <strong class="author-self">Jie Zhu</strong>, Huaixia Dou, Shuo Jiang, Junhui Li, Lifan Guo, Feng Chen, and Chi Zhang</div><div class="pub-footer-line"><span class="pub-venue-line">arXiv:2608.10669, 2026</span><span class="pub-actions"><a class="pub-micro-link" href="https://arxiv.org/abs/2608.10669" target="_blank" rel="noopener noreferrer" data-stop-modal="1">arXiv ↗</a><button type="button" class="pub-micro-link" data-open-bib="chen2026redagentbench">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-arxiv">arXiv</span></div></article><article class="pub-row" id="pub-zhu2026escskills" role="listitem" data-pub-id="zhu2026escskills"><div class="pub-main"><div class="pub-title">ESC-Skills: Discovering and Self-Evolving Skills for Emotional Support Conversations</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Huaixia Dou, Shuo Jiang, Junhui Li, Lifan Guo, Feng Chen, Chi Zhang, and Fang Kong</div><div class="pub-footer-line"><span class="pub-venue-line">arXiv:2605.27908, 2026</span><span class="pub-actions"><a class="pub-micro-link" href="https://arxiv.org/abs/2605.27908" target="_blank" rel="noopener noreferrer" data-stop-modal="1">arXiv ↗</a><button type="button" class="pub-micro-link" data-open-bib="zhu2026escskills">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-arxiv">arXiv</span></div></article><article class="pub-row" id="pub-zhu2026multistrategy" role="listitem" data-pub-id="zhu2026multistrategy"><div class="pub-main"><div class="pub-title">Modeling Multiple Support Strategies within a Single Turn for Emotional Support Conversations</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Huaixia Dou, Junhui Li, Lifan Guo, Feng Chen, Jinsong Su, Chi Zhang, and Fang Kong</div><div class="pub-footer-line"><span class="pub-venue-line">arXiv:2604.17972, 2026</span><span class="pub-actions"><a class="pub-micro-link" href="https://arxiv.org/abs/2604.17972" target="_blank" rel="noopener noreferrer" data-stop-modal="1">arXiv ↗</a><button type="button" class="pub-micro-link" data-open-bib="zhu2026multistrategy">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-arxiv">arXiv</span></div></article></div></div><div class="pub-year-group" data-year="2025"><div class="pub-year-header"><span class="pub-year-num">2025</span><span class="pub-year-count">2 papers</span></div><div class="pub-list" role="list"><article class="pub-row" id="pub-zhu2025m3finmeeting" role="listitem" data-pub-id="zhu2025m3finmeeting"><div class="pub-main"><div class="pub-title">M³FinMeeting: A Multilingual, Multi-Sector, and Multi-Task Financial Meeting Understanding Evaluation Dataset</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Junhui Li, Yalong Wen, Xiandong Li, Lifan Guo, and Feng Chen</div><div class="pub-footer-line"><span class="pub-venue-line">Findings of ACL 2025, pp. 244–266</span><span class="pub-actions"><a class="pub-micro-link" href="https://aclanthology.org/2025.findings-acl.14/" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><button type="button" class="pub-micro-link" data-open-bib="zhu2025m3finmeeting">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-acl">ACL 2025 Findings</span></div></article><article class="pub-row" id="pub-dou2025speech" role="listitem" data-pub-id="dou2025speech"><div class="pub-main"><div class="pub-title">Speech Translation Refinement using Large Language Models</div><div class="pub-authors">Huaixia Dou, Xinyu Tian, Xinglin Lyu, <strong class="author-self">Jie Zhu</strong>, Junhui Li, and Lifan Guo</div><div class="pub-footer-line"><span class="pub-venue-line">arXiv:2501.15090, 2025</span><span class="pub-actions"><a class="pub-micro-link" href="https://arxiv.org/abs/2501.15090" target="_blank" rel="noopener noreferrer" data-stop-modal="1">arXiv ↗</a><button type="button" class="pub-micro-link" data-open-bib="dou2025speech">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-arxiv">arXiv</span></div></article></div></div><div class="pub-year-group" data-year="2024"><div class="pub-year-header"><span class="pub-year-num">2024</span><span class="pub-year-count">1 paper</span></div><div class="pub-list" role="list"><article class="pub-row" id="pub-zhu2024cflue" role="listitem" data-pub-id="zhu2024cflue"><div class="pub-main"><div class="pub-title">Benchmarking Large Language Models on CFLUE - A Chinese Financial Language Understanding Evaluation Dataset</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Junhui Li, Yalong Wen, and Lifan Guo</div><div class="pub-footer-line"><span class="pub-venue-line">Findings of ACL 2024, pp. 5673–5693</span><span class="pub-actions"><a class="pub-micro-link" href="https://aclanthology.org/2024.findings-acl.337/" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><a class="pub-micro-link" href="https://github.com/aliyun/cflue" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Code ↗</a><button type="button" class="pub-micro-link" data-open-bib="zhu2024cflue">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-acl">ACL 2024 Findings</span></div></article></div></div><div class="pub-year-group" data-year="2023"><div class="pub-year-header"><span class="pub-year-num">2023</span><span class="pub-year-count">1 paper</span></div><div class="pub-list" role="list"><article class="pub-row" id="pub-zhu2023uie" role="listitem" data-pub-id="zhu2023uie"><div class="pub-main"><div class="pub-title">Interpretable Sentiment Analysis Based on UIE</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Suwen Liu, Junhui Li, Lifan Guo, Haifeng Zeng, and Feng Chen</div><div class="pub-footer-line"><span class="pub-venue-line">Journal of Chinese Information Processing, 2023, 37(11): 151–157</span><span class="pub-actions"><button type="button" class="pub-micro-link" data-open-bib="zhu2023uie">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-journal">JCIP 2023</span></div></article></div></div><div class="pub-year-group" data-year="2020"><div class="pub-year-header"><span class="pub-year-num">2020</span><span class="pub-year-count">2 papers</span></div><div class="pub-list" role="list"><article class="pub-row" id="pub-zhu2020ccl" role="listitem" data-pub-id="zhu2020ccl"><div class="pub-main"><div class="pub-title">AMR-to-Text Generation with Target Syntax</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong> and Junhui Li</div><div class="pub-footer-line"><span class="pub-venue-line">In Proc. of CCL 2020, pp. 162–171</span><span class="pub-actions"><a class="pub-micro-link" href="https://aclanthology.org/2020.ccl-1.16/" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><button type="button" class="pub-micro-link" data-open-bib="zhu2020ccl">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-ccl">CCL 2020</span></div></article><article class="pub-row" id="pub-zhu2020jcip" role="listitem" data-pub-id="zhu2020jcip"><div class="pub-main"><div class="pub-title">AMR-to-Text Generation Based on Transformer</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong> and Junhui Li</div><div class="pub-footer-line"><span class="pub-venue-line">Journal of Chinese Information Processing, 2020, 34(10): 10–18</span><span class="pub-actions"><button type="button" class="pub-micro-link" data-open-bib="zhu2020jcip">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-journal">JCIP 2020</span></div></article></div></div><div class="pub-year-group" data-year="2019"><div class="pub-year-header"><span class="pub-year-num">2019</span><span class="pub-year-count">1 paper</span></div><div class="pub-list" role="list"><article class="pub-row" id="pub-zhu2019amr" role="listitem" data-pub-id="zhu2019amr"><div class="pub-main"><div class="pub-title">Modeling Graph Structure in Transformer for Better AMR-to-Text Generation</div><div class="pub-authors"><strong class="author-self">Jie Zhu</strong>, Junhui Li, Muhua Zhu, Longhua Qian, Min Zhang, and Guodong Zhou</div><div class="pub-footer-line"><span class="pub-venue-line">In Proc. of EMNLP-IJCNLP 2019, pp. 5459–5468</span><span class="pub-actions"><a class="pub-micro-link" href="https://aclanthology.org/D19-1548/" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Paper ↗</a><a class="pub-micro-link" href="https://github.com/Amazing-J/structural-transformer" target="_blank" rel="noopener noreferrer" data-stop-modal="1">Code ↗</a><button type="button" class="pub-micro-link" data-open-bib="zhu2019amr">BibTeX</button></span></div></div><div class="pub-meta-right"><span class="venue-badge venue-emnlp">EMNLP-IJCNLP 2019</span></div></article></div></div></div>
     </section>
 
-    <!-- 04: Experience & Honors -->
-    <section id="experience" aria-label="Experience and Honors">
-      <div class="section-head">
-        <div class="section-title-group">
-          <span class="section-index">04</span>
-          <h2 class="section-title">Experience &amp; Honors</h2>
-        </div>
-        <span class="section-sub">Industry leadership &amp; competition milestones</span>
-      </div>
-
-      <div class="bg-grid">
-        <div class="swiss-panel span-7">
-          <h3 class="panel-label">
-            <span>Experience</span>
-            <span class="mono">2019 – Present</span>
-          </h3>
-          <div class="exp-list" id="exp-list"><div class="exp-item"><div class="exp-head"><span class="exp-org">Alibaba Cloud · Qwen DianJin Team</span><span class="exp-period">Jul. 2021 – Present</span></div><div class="exp-role">LLM Algorithm Expert · AutoLab Product Lead · Post-Training &amp; Self-Evolution Team Lead</div><ul class="exp-bullets"><li>Lead a 6–7 person algorithm and engineering team driving LLM post-training, reasoning/reward models, and Agent Recursive Self-Improvement (RSI).</li><li>Architected AutoLab (0-to-1 AI-native self-evolution platform), DianJin Data Flywheel, the DianJin-R1 / Fin-PRM / FinGuard model matrix, and a 6-benchmark financial evaluation suite.</li><li>Delivered large-scale AI transformation and commercial validation across 20+ leading financial institutions.</li></ul></div><div class="exp-item"><div class="exp-head"><span class="exp-org">NetEase Fuxi AI Lab</span><span class="exp-period">Jun. 2020 – Sep. 2020</span></div><div class="exp-role">NLP Research Intern</div><ul class="exp-bullets"><li>Worked on large-scale GPT-2 dialogue pre-training and knowledge-graph enhanced controllable multi-turn generation.</li></ul></div><div class="exp-item"><div class="exp-head"><span class="exp-org">Alibaba DAMO Academy</span><span class="exp-period">Nov. 2019 – Mar. 2020</span></div><div class="exp-role">NLP Algorithm Intern</div><ul class="exp-bullets"><li>Designed code-switch data augmentation and Transformer pointer-copy terminology intervention (+3.6 BLEU deployed across 20+ languages), plus Transformer word alignment.</li></ul></div></div>
-        </div>
-
-        <div class="swiss-panel span-5">
-          <h3 class="panel-label">
-            <span>Honors &amp; Awards</span>
-            <span class="mono" id="honors-count-label">4</span>
-          </h3>
-          <div class="honor-list" id="honor-list"><div class="honor-item"><span class="honor-badge">1st Place</span><div class="honor-text"><span class="honor-year">2023</span>1st Place (Automatic Evaluation), Factuality-Consistent Generation Track — NLGIW 2023</div></div><div class="honor-item"><span class="honor-badge">1st Place</span><div class="honor-text"><span class="honor-year">2022</span>1st Place, Interpretable Sentiment Analysis Track — LIC 2022 (Baidu / CCF)</div></div><div class="honor-item"><span class="honor-badge">2nd Place</span><div class="honor-text"><span class="honor-year">2020</span>2nd Place, Knowledge-Driven Multi-Turn Dialogue Track — SMP 2020</div></div><div class="honor-item"><span class="honor-badge">Associate Senior</span><div class="honor-text"><span class="honor-year">Credential</span>Senior Information System Project Manager (Associate Senior Professional Title)</div></div></div>
-        </div>
-      </div>
+    <!-- Experience -->
+    <section id="experience" class="section-divider" aria-label="Experience">
+      <h2 class="section-title">Experience</h2>
+      <div class="exp-list" id="exp-list"><div class="exp-item"><span class="exp-period">2021 – Present</span><div class="exp-body"><div class="exp-heading"><span class="exp-org">Alibaba Cloud · Qwen DianJin Team</span><span class="exp-dash">—</span><span class="exp-role">LLM Algorithm Expert</span></div><p class="exp-summary">Leading research and platform engineering on domain post-training, reasoning &amp; reward models, evaluation benchmarks, and self-evolving agent systems.</p></div></div><div class="exp-item"><span class="exp-period">2020</span><div class="exp-body"><div class="exp-heading"><span class="exp-org">NetEase Fuxi AI Lab</span><span class="exp-dash">—</span><span class="exp-role">NLP Research Intern</span></div><p class="exp-summary">Worked on large-scale dialogue pre-training and knowledge-grounded controllable multi-turn generation.</p></div></div><div class="exp-item"><span class="exp-period">2019 – 2020</span><div class="exp-body"><div class="exp-heading"><span class="exp-org">Alibaba DAMO Academy</span><span class="exp-dash">—</span><span class="exp-role">NLP Algorithm Intern</span></div><p class="exp-summary">Researched terminology-constrained neural machine translation and cross-lingual word alignment for multilingual production systems.</p></div></div></div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div>
-        <span id="footer-identity">Jie Zhu</span>
-        <span style="margin: 0 8px; opacity: 0.4;">/</span>
-        <span class="mono" id="footer-updated">Last updated: December 2026.</span>
-      </div>
-      <div class="footer-links" id="footer-links"><a href="mailto:zhujie951121@gmail.com">Email</a><a href="https://scholar.google.com.hk/citations?user=i8l6R6AAAAAJ" target="_blank" rel="noopener noreferrer">Scholar</a><a href="https://github.com/Amazing-J" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://x.com/Amazing_Jie95" target="_blank" rel="noopener noreferrer">X</a><a href="https://huggingface.co/DianJin" target="_blank" rel="noopener noreferrer">Hugging Face</a><a href="https://dianjin.fis.aliyuncs.com/autolab/" target="_blank" rel="noopener noreferrer">AutoLab</a></div>
-      <button type="button" class="footer-top-btn" id="back-to-top">↑ Top</button>
+      <span id="footer-updated">Jie Zhu · Last updated December 2026</span>
     </div>
   </footer>
 
-  <!-- Native <dialog> Glassmorphic BibTeX Modal -->
+  <!-- Native <dialog> BibTeX Modal -->
   <dialog class="bib-dialog" id="bib-dialog" aria-labelledby="modal-title">
     <div class="modal-panel">
       <div class="modal-head">
@@ -2716,7 +1558,7 @@
       </div>
 
       <div class="modal-actions">
-        <div class="modal-action-group" id="modal-action-group">
+        <div class="modal-action-group">
           <button type="button" class="btn-primary" id="modal-copy-btn">
             <span id="modal-copy-label">Copy BibTeX</span>
           </button>
@@ -2733,44 +1575,10 @@
       'use strict';
 
       var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-      var backTopBtn = document.getElementById('back-to-top');
-      if (backTopBtn) {
-        backTopBtn.addEventListener('click', function () {
-          window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
-        });
-      }
-
-      /* Fine-pointer rAF-throttled Bento Spotlight */
-      if (!prefersReducedMotion && window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-        var cards = document.querySelectorAll('.bento-card');
-        for (var c = 0; c < cards.length; c++) {
-          (function (card) {
-            var rafId = 0;
-            var lastX = 0;
-            var lastY = 0;
-            card.addEventListener('pointermove', function (e) {
-              var rect = card.getBoundingClientRect();
-              lastX = e.clientX - rect.left;
-              lastY = e.clientY - rect.top;
-              if (!rafId) {
-                rafId = requestAnimationFrame(function () {
-                  card.style.setProperty('--mx', lastX + 'px');
-                  card.style.setProperty('--my', lastY + 'px');
-                  rafId = 0;
-                });
-              }
-            });
-          })(cards[c]);
-        }
-      }
-
-      /* 2. Data-Driven Interactive Hydration */
       var DATA = window.SITE_DATA;
       if (!DATA) return;
 
       var state = {
-        activeEngine: 'env',
         activeCategory: 'all',
         query: '',
         activeModalPub: null,
@@ -2780,12 +1588,8 @@
       var ICONS = {
         email: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>',
         scholar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>',
-        github: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>',
         x: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>',
-        huggingface: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 10h.01M15.5 10h.01"/><path d="M8.5 14.5c1 1.3 2.1 2 3.5 2s2.5-.7 3.5-2"/></svg>',
-        autolab: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/><circle cx="12" cy="12" r="3"/></svg>',
         'dianjin-oss': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>',
-        cflue: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>',
         external: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>'
       };
 
@@ -2809,190 +1613,91 @@
           .replace(/^(\s+)([a-zA-Z]+)(\s*=\s*)/gm, '$1<span class="bib-key">$2</span><span class="bib-punct">$3</span>');
       }
 
-      function renderStageItem(item) {
-        var badgeCls = item.badgeAccent ? 'stage-item-badge is-accent' : 'stage-item-badge';
-        if (item.jumps && item.jumps.length) {
-          var jumpBtns = item.jumps.map(function (j) {
-            return '<button type="button" class="stage-jump-chip" data-jump-pub="' + escapeHtml(j.pubId) + '">' + escapeHtml(j.label) + ' ↓</button>';
-          }).join('');
-          return '<div class="stage-item"><div class="stage-item-top"><span class="stage-item-title">' + escapeHtml(item.title) + '</span><span class="' + badgeCls + '">' + escapeHtml(item.badge) + '</span></div><p class="stage-item-desc">' + escapeHtml(item.desc) + '</p><div class="stage-jump-row">' + jumpBtns + '</div></div>';
-        }
-        if (item.pubId) {
-          return '<button type="button" class="stage-item is-interactive" data-jump-pub="' + escapeHtml(item.pubId) + '"><span class="stage-item-top"><span class="stage-item-title">' + escapeHtml(item.title) + '</span><span class="' + badgeCls + '">' + escapeHtml(item.badge) + '</span></span><span class="stage-item-desc">' + escapeHtml(item.desc) + '</span></button>';
-        }
-        if (item.anchor) {
-          return '<a class="stage-item is-interactive" href="' + escapeHtml(item.anchor) + '"><span class="stage-item-top"><span class="stage-item-title">' + escapeHtml(item.title) + '</span><span class="' + badgeCls + '">' + escapeHtml(item.badge) + '</span></span><span class="stage-item-desc">' + escapeHtml(item.desc) + '</span></a>';
-        }
-        return '<div class="stage-item"><div class="stage-item-top"><span class="stage-item-title">' + escapeHtml(item.title) + '</span><span class="' + badgeCls + '">' + escapeHtml(item.badge) + '</span></div><p class="stage-item-desc">' + escapeHtml(item.desc) + '</p></div>';
-      }
-
       function renderDynamicData() {
         var id = DATA.identity;
         document.title = DATA.meta.pageTitle;
         document.getElementById('brand-name').textContent = id.name;
-        document.getElementById('status-text').textContent = id.statusBadge;
         document.getElementById('hero-name').textContent = id.name;
         document.getElementById('hero-role').textContent = id.role;
-        document.getElementById('hero-bio').textContent = id.bio;
+
+        document.getElementById('hero-bio').innerHTML = id.bioParagraphs.map(function (p) {
+          return '<p>' + escapeHtml(p) + '</p>';
+        }).join('');
 
         var avatar = document.getElementById('hero-avatar');
         avatar.src = DATA.meta.avatar;
         if (DATA.meta.avatarSrcset) avatar.setAttribute('srcset', DATA.meta.avatarSrcset);
         avatar.style.objectPosition = DATA.meta.avatarPosition || '58% center';
 
-        document.getElementById('hero-interests').innerHTML = id.researchInterests.map(function (item) {
-          return '<span class="interest-chip">' + escapeHtml(item) + '</span>';
-        }).join('');
-
         document.getElementById('hero-links').innerHTML = DATA.links.map(function (lnk) {
           var icon = ICONS[lnk.id] || ICONS.external;
-          var cls = lnk.primary ? 'link-pill' : 'link-pill secondary';
           var attrs = lnk.url.indexOf('mailto:') === 0 ? '' : ' target="_blank" rel="noopener noreferrer"';
-          return '<a class="' + cls + '" href="' + escapeHtml(lnk.url) + '"' + attrs + '>' + icon + '<span>' + escapeHtml(lnk.label) + '</span></a>';
+          return '<a class="hero-link" href="' + escapeHtml(lnk.url) + '"' + attrs + '>' + icon + '<span>' + escapeHtml(lnk.label) + '</span></a>';
         }).join('');
 
-        /* 3-Stage Architecture Board */
-        var archData = DATA.architecture;
-        document.getElementById('arch-kicker').textContent = archData.kicker;
-        document.getElementById('arch-title').textContent = archData.title;
-        document.getElementById('arch-sub').textContent = archData.subtitle;
-        document.getElementById('arch-banner-text').textContent = archData.flywheelBanner;
-        document.getElementById('arch-stages-grid').innerHTML = archData.stages.map(function (stage, idx) {
-          var itemsHtml = stage.items.map(renderStageItem).join('');
-          var stageEl = '<div class="arch-stage-col tone-' + escapeHtml(stage.tone) + '"><div class="stage-col-head"><span class="stage-code">' + escapeHtml(stage.code) + '</span><h4 class="stage-col-title">' + escapeHtml(stage.title) + '</h4><p class="stage-col-sub">' + escapeHtml(stage.subtitle) + '</p></div><div class="stage-items">' + itemsHtml + '</div></div>';
-          var arrowEl = idx < archData.stages.length - 1
-            ? '<div class="stage-connector" aria-hidden="true"><span class="conn-h">→</span><span class="conn-v">↓</span></div>'
-            : '';
-          return stageEl + arrowEl;
+        /* Research Section */
+        document.getElementById('research-overview').textContent = DATA.research.overview;
+        document.getElementById('research-grid').innerHTML = DATA.research.themes.map(function (theme) {
+          var refsHtml = theme.refs.map(function (ref, idx) {
+            var sep = idx < theme.refs.length - 1 ? '<span class="ref-sep" aria-hidden="true">·</span>' : '';
+            var linkEl = ref.pubId
+              ? '<button type="button" class="ref-link" data-jump-pub="' + escapeHtml(ref.pubId) + '">' + escapeHtml(ref.label) + '</button>'
+              : '<a class="ref-link" href="' + escapeHtml(ref.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(ref.label) + ' ↗</a>';
+            return '<span class="ref-item">' + linkEl + sep + '</span>';
+          }).join('');
+          return '<div class="research-col">' +
+            '<h3 class="research-col-title">' + escapeHtml(theme.title) + '</h3>' +
+            '<p class="research-col-desc">' + escapeHtml(theme.summary) + '</p>' +
+            '<div class="research-refs">' + refsHtml + '</div>' +
+          '</div>';
         }).join('');
 
-        /* Platforms */
-        var auto = DATA.platforms.autolab;
-        var fw = DATA.platforms.flywheel;
-        document.getElementById('c1-eyebrow').textContent = auto.eyebrow;
-        document.getElementById('c1-title').textContent = auto.title;
-        var c1Link = document.getElementById('c1-link');
-        c1Link.href = auto.link;
-        c1Link.textContent = auto.linkLabel + ' ↗';
-        document.getElementById('c1-lead').textContent = auto.lead;
-        document.getElementById('c1-legend').textContent = auto.loopLegend;
-        document.getElementById('c1-tags').innerHTML = auto.tags.map(function (t) {
-          return '<span class="micro-tag">' + escapeHtml(t) + '</span>';
-        }).join('');
-        setActiveEngine(state.activeEngine);
-
-        document.getElementById('c2-eyebrow').textContent = fw.eyebrow;
-        document.getElementById('c2-title').textContent = fw.title;
-        var c2Link = document.getElementById('c2-link');
-        c2Link.href = fw.link;
-        c2Link.textContent = fw.linkLabel + ' ↗';
-        document.getElementById('c2-lead').textContent = fw.lead;
-        document.getElementById('flywheel-strip').innerHTML = fw.steps.map(function (step, idx) {
-          return '<span>' + escapeHtml(step) + '</span>' + (idx < fw.steps.length - 1 ? '<span class="flywheel-arrow" aria-hidden="true">→</span>' : '');
-        }).join('');
-        document.getElementById('paradigm-grid').innerHTML = fw.synthesisParadigms.map(function (p) {
-          return '<div class="model-tile"><div class="model-tile-top"><span class="model-name">' + escapeHtml(p.name) + '</span><span class="model-tag ' + escapeHtml(p.tone) + '">' + escapeHtml(p.badge) + '</span></div><div class="model-desc">' + escapeHtml(p.desc) + '</div></div>';
-        }).join('');
-        document.getElementById('prod-metrics').innerHTML = fw.productionMetrics.map(function (m) {
-          return '<div class="metric-tile"><div class="metric-val">' + escapeHtml(m.value) + '</div><div class="metric-label">' + escapeHtml(m.label) + '</div><div class="metric-sub">' + escapeHtml(m.sub) + '</div></div>';
-        }).join('');
-        document.getElementById('eco-pillars').innerHTML = fw.ecosystemPillars.map(function (e) {
-          return '<div class="eco-tile"><div class="eco-name">' + escapeHtml(e.name) + '</div><div class="eco-desc">' + escapeHtml(e.desc) + '</div></div>';
-        }).join('');
-        document.getElementById('c2-tags').innerHTML = fw.tags.map(function (t) {
-          return '<span class="micro-tag">' + escapeHtml(t) + '</span>';
-        }).join('');
-
-        /* News */
-        document.getElementById('news-count-label').textContent = DATA.news.length + ' Milestones';
-        document.getElementById('news-list').innerHTML = DATA.news.map(function (item) {
-          var body = item.url
-            ? '<a class="news-link" href="' + escapeHtml(item.url) + '" target="_blank" rel="noopener noreferrer"><span class="news-text">' + item.html + '</span><span class="news-arrow" aria-hidden="true">↗</span></a>'
-            : '<div class="news-link is-static"><span class="news-text">' + item.html + '</span></div>';
-          return '<li class="news-item"><span class="news-date">' + escapeHtml(item.date) + '</span>' + body + '</li>';
-        }).join('');
-
-        /* Experience & Honors (Zero locations) */
+        /* Experience Section */
         document.getElementById('exp-list').innerHTML = DATA.experience.map(function (exp) {
-          var bullets = exp.bullets.map(function (b) { return '<li>' + escapeHtml(b) + '</li>'; }).join('');
-          return '<div class="exp-item"><div class="exp-head"><span class="exp-org">' + escapeHtml(exp.org) + '</span><span class="exp-period">' + escapeHtml(exp.period) + '</span></div><div class="exp-role">' + escapeHtml(exp.role) + '</div><ul class="exp-bullets">' + bullets + '</ul></div>';
-        }).join('');
-        document.getElementById('honors-count-label').textContent = String(DATA.honors.length);
-        document.getElementById('honor-list').innerHTML = DATA.honors.map(function (h) {
-          return '<div class="honor-item"><span class="honor-badge">' + escapeHtml(h.badge) + '</span><div class="honor-text"><span class="honor-year">' + escapeHtml(h.year) + '</span>' + escapeHtml(h.title) + '</div></div>';
+          return '<div class="exp-item">' +
+            '<span class="exp-period">' + escapeHtml(exp.period) + '</span>' +
+            '<div class="exp-body">' +
+              '<div class="exp-heading">' +
+                '<span class="exp-org">' + escapeHtml(exp.org) + '</span>' +
+                '<span class="exp-dash">—</span>' +
+                '<span class="exp-role">' + escapeHtml(exp.role) + '</span>' +
+              '</div>' +
+              '<p class="exp-summary">' + escapeHtml(exp.summary) + '</p>' +
+            '</div>' +
+          '</div>';
         }).join('');
 
         /* Footer */
-        document.getElementById('footer-identity').textContent = id.name;
         document.getElementById('footer-updated').textContent = DATA.meta.lastUpdated;
 
         initFilterButtons();
         renderPublicationList();
       }
 
-      function setActiveEngine(engineKey) {
-        state.activeEngine = engineKey;
-        var engines = DATA.platforms.autolab.engines;
-        var info = engines[engineKey] || engines.env;
-
-        var btns = document.querySelectorAll('.engine-btn');
-        for (var i = 0; i < btns.length; i++) {
-          var isMatch = btns[i].getAttribute('data-engine') === engineKey;
-          btns[i].setAttribute('aria-pressed', String(isMatch));
-        }
-
-        var svgNodes = document.querySelectorAll('.svg-node');
-        for (var j = 0; j < svgNodes.length; j++) {
-          svgNodes[j].classList.toggle('active', svgNodes[j].getAttribute('data-engine') === engineKey);
-        }
-
-        var eEnvModel = document.getElementById('edge-env-model');
-        var eEnvAgent = document.getElementById('edge-env-agent');
-        var eModelAgent = document.getElementById('edge-model-agent');
-        eEnvModel.setAttribute('class', 'svg-edge');
-        eEnvAgent.setAttribute('class', 'svg-edge');
-        eModelAgent.setAttribute('class', 'svg-edge');
-
-        if (engineKey === 'env') {
-          eEnvModel.setAttribute('class', 'svg-edge lit-sky');
-          eEnvAgent.setAttribute('class', 'svg-edge lit-sky');
-        } else if (engineKey === 'model') {
-          eEnvModel.setAttribute('class', 'svg-edge lit-indigo');
-          eModelAgent.setAttribute('class', 'svg-edge lit-indigo');
-        } else if (engineKey === 'agent') {
-          eEnvAgent.setAttribute('class', 'svg-edge lit-emerald');
-          eModelAgent.setAttribute('class', 'svg-edge lit-emerald');
-        }
-
-        document.getElementById('inspector-name').textContent = info.name;
-        document.getElementById('inspector-badge').textContent = info.badge;
-        document.getElementById('inspector-desc').textContent = info.desc;
-      }
-
       /* Stable Filter Buttons (Updated in-place so focus never drops on click/Enter) */
       function initFilterButtons() {
         var filtersEl = document.getElementById('pub-filters');
-        var existing = filtersEl.querySelectorAll('.filter-pill');
+        var existing = filtersEl.querySelectorAll('.filter-tab');
         if (existing.length !== DATA.pubCategories.length) {
           filtersEl.innerHTML = DATA.pubCategories.map(function (cat) {
-            return '<button type="button" class="filter-pill" data-cat="' + escapeHtml(cat.id) + '" aria-pressed="false"><span>' + escapeHtml(cat.label) + '</span><span class="count">0</span></button>';
+            var countMarkup = cat.id === 'all' ? '<span class="count">(' + DATA.publications.length + ')</span>' : '';
+            return '<button type="button" class="filter-tab" data-cat="' + escapeHtml(cat.id) + '" aria-pressed="false"><span>' + escapeHtml(cat.label) + '</span>' + countMarkup + '</button>';
           }).join('');
         }
         syncFilterButtons();
       }
 
       function syncFilterButtons() {
-        var btns = document.querySelectorAll('#pub-filters .filter-pill');
+        var btns = document.querySelectorAll('#pub-filters .filter-tab');
         for (var i = 0; i < btns.length; i++) {
           var catId = btns[i].getAttribute('data-cat');
-          var count = catId === 'all'
-            ? DATA.publications.length
-            : DATA.publications.filter(function (p) { return p.categories.indexOf(catId) !== -1; }).length;
           var active = state.activeCategory === catId;
           btns[i].classList.toggle('active', active);
           btns[i].setAttribute('aria-pressed', String(active));
-          var countEl = btns[i].querySelector('.count');
-          if (countEl) countEl.textContent = String(count);
+          if (catId === 'all') {
+            var countEl = btns[i].querySelector('.count');
+            if (countEl) countEl.textContent = '(' + DATA.publications.length + ')';
+          }
         }
       }
 
@@ -3017,15 +1722,14 @@
       function renderPublicationList() {
         syncFilterButtons();
         var pubs = getFilteredPubs();
-        document.getElementById('pub-count-label').innerHTML =
-          pubs.length + ' / ' + DATA.publications.length + ' papers<span class="no-print"> · Click row for BibTeX</span>';
+        document.getElementById('pub-count-label').textContent = pubs.length + ' / ' + DATA.publications.length;
 
         var container = document.getElementById('pub-container');
         if (pubs.length === 0) {
           container.innerHTML =
             '<div class="empty-state">' +
               '<p>No publications match the current filter or search query.</p>' +
-              '<button type="button" class="filter-pill active" id="empty-reset-btn">Reset &amp; show all ' + DATA.publications.length + ' papers</button>' +
+              '<button type="button" class="empty-reset-btn" id="empty-reset-btn">Show all ' + DATA.publications.length + ' papers</button>' +
             '</div>';
           return;
         }
@@ -3044,10 +1748,9 @@
         container.innerHTML = years.map(function (year) {
           var list = byYear[year];
           var rowsHtml = list.map(function (pub) {
-            var tierClass = pub.tier === 'top' ? 'tier-top' : (pub.tier === 'conf' ? 'tier-conf' : '');
+            var venueClass = pub.venueType ? ' venue-' + escapeHtml(pub.venueType) : '';
             var linkBtns = (pub.links || []).filter(function (l) { return l && l.url; }).map(function (lnk) {
-              var extraCls = lnk.kind === 'code' ? ' code' : '';
-              return '<a class="pub-micro-btn' + extraCls + '" href="' + escapeHtml(lnk.url) + '" target="_blank" rel="noopener noreferrer" data-stop-modal="1">' +
+              return '<a class="pub-micro-link" href="' + escapeHtml(lnk.url) + '" target="_blank" rel="noopener noreferrer" data-stop-modal="1">' +
                 escapeHtml(lnk.label) + ' ↗</a>';
             }).join('');
 
@@ -3055,15 +1758,16 @@
               '<div class="pub-main">' +
                 '<div class="pub-title">' + escapeHtml(pub.title) + '</div>' +
                 '<div class="pub-authors">' + DATA.formatAuthorsHtml(pub.authors, 'author-self') + '</div>' +
-                '<div class="pub-venue-line">' + escapeHtml(pub.venue) + '</div>' +
-                '<div class="pub-actions">' +
-                  linkBtns +
-                  '<button type="button" class="pub-micro-btn bib" data-open-bib="' + escapeHtml(pub.id) + '">BibTeX</button>' +
+                '<div class="pub-footer-line">' +
+                  '<span class="pub-venue-line">' + escapeHtml(pub.venue) + '</span>' +
+                  '<span class="pub-actions">' +
+                    linkBtns +
+                    '<button type="button" class="pub-micro-link" data-open-bib="' + escapeHtml(pub.id) + '">BibTeX</button>' +
+                  '</span>' +
                 '</div>' +
               '</div>' +
               '<div class="pub-meta-right">' +
-                '<span class="venue-badge ' + tierClass + '">' + escapeHtml(pub.badge) + '</span>' +
-                '<span class="pub-year-sub">' + escapeHtml(String(pub.year)) + '</span>' +
+                '<span class="venue-badge' + venueClass + '">' + escapeHtml(pub.badge) + '</span>' +
               '</div>' +
             '</article>';
           }).join('');
@@ -3071,7 +1775,7 @@
           return '<div class="pub-year-group" data-year="' + year + '">' +
             '<div class="pub-year-header">' +
               '<span class="pub-year-num">' + year + '</span>' +
-              '<span>' + list.length + (list.length === 1 ? ' paper' : ' papers') + '</span>' +
+              '<span class="pub-year-count">' + list.length + (list.length === 1 ? ' paper' : ' papers') + '</span>' +
             '</div>' +
             '<div class="pub-list" role="list">' + rowsHtml + '</div>' +
           '</div>';
@@ -3102,7 +1806,7 @@
 
         var badgeEl = document.getElementById('modal-badge');
         badgeEl.textContent = pub.badge;
-        badgeEl.className = 'venue-badge ' + (pub.tier === 'top' ? 'tier-top' : (pub.tier === 'conf' ? 'tier-conf' : ''));
+        badgeEl.className = 'venue-badge' + (pub.venueType ? ' venue-' + pub.venueType : '');
 
         document.getElementById('modal-venue').textContent = pub.venue;
         document.getElementById('modal-title').textContent = pub.title;
@@ -3201,21 +1905,7 @@
         });
       });
 
-      /* AutoLab Engine Buttons & SVG Click (Hover never overwrites explicit selection) */
-      var engineBtns = document.querySelectorAll('.engine-btn');
-      for (var i = 0; i < engineBtns.length; i++) {
-        engineBtns[i].addEventListener('click', function () {
-          setActiveEngine(this.getAttribute('data-engine'));
-        });
-      }
-      var svgNodes = document.querySelectorAll('.svg-node');
-      for (var j = 0; j < svgNodes.length; j++) {
-        svgNodes[j].addEventListener('click', function () {
-          setActiveEngine(this.getAttribute('data-engine'));
-        });
-      }
-
-      /* Jump-to-Publication Handler (3-Stage Architecture Board) */
+      /* Jump-to-Publication Handler (Research Section) */
       var searchInput = document.getElementById('pub-search-input');
       function syncSearchBox() {
         document.getElementById('pub-search-box').classList.toggle('has-value', state.query.trim().length > 0);
@@ -3237,11 +1927,11 @@
           row.classList.remove('flash-highlight');
           void row.offsetWidth;
           row.classList.add('flash-highlight');
-          setTimeout(function () { row.classList.remove('flash-highlight'); }, 2800);
+          setTimeout(function () { row.classList.remove('flash-highlight'); }, 2400);
         }
       }
 
-      document.getElementById('platforms').addEventListener('click', function (e) {
+      document.getElementById('research').addEventListener('click', function (e) {
         var btn = e.target.closest('[data-jump-pub]');
         if (!btn) return;
         jumpToPublication(btn.getAttribute('data-jump-pub'));
@@ -3249,9 +1939,9 @@
 
       /* Publications Category Filter (In-Place Update Preserves Focus) */
       document.getElementById('pub-filters').addEventListener('click', function (e) {
-        var pill = e.target.closest('.filter-pill');
-        if (!pill) return;
-        state.activeCategory = pill.getAttribute('data-cat');
+        var tab = e.target.closest('.filter-tab');
+        if (!tab) return;
+        state.activeCategory = tab.getAttribute('data-cat');
         renderPublicationList();
       });
 
