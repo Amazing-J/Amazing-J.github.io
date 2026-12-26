@@ -8,11 +8,11 @@
 
   const SITE_DATA = {
     meta: {
-      pageTitle: 'Jie Zhu — LLM Post-Training & Autonomous Agents',
-      description: 'Personal academic homepage of Jie Zhu, LLM Algorithm Expert in the Qwen DianJin Team at Alibaba Cloud. Research on language model post-training, evaluation methodology, domain reasoning and safety, and self-evolving autonomous agents.',
+      pageTitle: 'Jie Zhu — LLM Post-Training & Self-Evolving Agents',
+      description: 'Jie Zhu leads research and engineering on LLM post-training and self-evolving agents at Alibaba Cloud, focusing on financial reasoning, strategic dialogue, and agent evaluation and safety.',
       canonicalUrl: 'https://amazing-j.github.io/',
       ogImage: 'https://amazing-j.github.io/avatar.png',
-      ogImageAlt: 'Portrait of Jie Zhu, LLM Algorithm Expert at Alibaba Cloud',
+      ogImageAlt: 'Portrait of Jie Zhu',
       avatar: './assets/avatar-256.jpg',
       avatarSrcset: './assets/avatar-256.jpg 1x, ./assets/avatar-512.jpg 2x',
       avatarPosition: '58% center',
@@ -25,8 +25,8 @@
       role: 'LLM Algorithm Expert, Qwen DianJin Team, Alibaba Cloud',
       email: 'zhujie951121@gmail.com',
       bioParagraphs: [
-        'I am an LLM Algorithm Expert in the Qwen DianJin Team at Alibaba Cloud, leading research and engineering on language model post-training and autonomous agents. Previously, I received my M.S. degree from Soochow University in 2021, and I am currently pursuing a Ph.D. degree.',
-        'My work investigates how language models acquire reliable domain reasoning and continuously self-improve after deployment—bridging evaluation methodology, controllable trajectory synthesis and reinforcement learning, and recursive self-improvement across model parameters and agent harnesses. Our research has been published at ICLR, ACL, EMNLP, AAAI, IJCAI, and ICASSP.'
+        'I lead research and engineering on LLM post-training and self-evolving agents within Alibaba Cloud\'s Qwen DianJin Team. I received my M.S. degree from Soochow University in 2021 and am currently pursuing a Ph.D. degree.',
+        'I study how large language models develop reliable domain reasoning and how language agents learn continually from interaction experience—spanning rigorous evaluation benchmarks, supervised fine-tuning and reinforcement learning, process reward modeling, and agent self-evolution. My work has appeared at venues including ICLR, ACL, EMNLP, AAAI, IJCAI, and ICASSP.'
       ]
     },
 
@@ -54,12 +54,12 @@
     ],
 
     research: {
-      overview: 'My research centers on a closed-loop view of post-deployment intelligence: establishing faithful evaluation rulers, internalizing reasoning and safety into weights, and enabling agents to self-evolve in interactive environments.',
+      overview: 'My research connects three stages of building reliable language models and agents: measuring capability gaps with realistic benchmarks, improving reasoning and safety through post-training, and enabling agents to evolve from interaction feedback.',
       themes: [
         {
           id: 'evaluation',
-          title: 'Evaluation & Capability Rulers',
-          summary: 'Reliable post-training begins with faithful measurement. We design multi-layered benchmarks spanning domain knowledge, multilingual meeting comprehension, strategic multi-turn dialogue, MCP tool execution, and executable agent red-teaming.',
+          title: 'Evaluation & Benchmarking',
+          summary: 'I develop benchmarks to evaluate Chinese financial language understanding, multilingual financial meeting comprehension, and strategy-guided customer support dialogue, alongside agentic tool use under the Model Context Protocol (MCP) and executable red-teaming for agent safety.',
           refs: [
             { label: 'CFLUE', pubId: 'zhu2024cflue' },
             { label: 'M³FinMeeting', pubId: 'zhu2025m3finmeeting' },
@@ -70,8 +70,8 @@
         },
         {
           id: 'post-training',
-          title: 'Reasoning & Safety Post-Training',
-          summary: 'Turning scarce expert supervision into generalizable reasoning and compliance boundaries via controllable trajectory synthesis, step-level process reward modeling, and reinforcement learning (SFT, PRM, GRPO, and persona-driven self-play).',
+          title: 'Reasoning & Post-Training',
+          summary: 'I study supervised fine-tuning, trajectory synthesis, and reinforcement learning (such as GRPO and multi-turn self-play) for financial reasoning and empathetic support dialogue. My work includes process reward models that score both step-level accuracy and trajectory coherence, as well as guardrail models for detecting financial regulatory non-compliance.',
           refs: [
             { label: 'DianJin-R1', pubId: 'zhu2026dianjinr1' },
             { label: 'Fin-PRM', pubId: 'zhu2026finprm' },
@@ -83,7 +83,7 @@
         {
           id: 'self-evolving',
           title: 'Self-Evolving Agents',
-          summary: 'Moving beyond static post-trained models toward recursive self-improvement—co-evolving online RL curricula, structured harness skills, and model parameters through automated trajectory attribution.',
+          summary: 'I investigate how agents improve from simulated and real-world interactions—adapting online RL practice curricula to competence boundaries, discovering and refining reusable agent skills from failure trajectories, and co-evolving multi-role dialogue agents via multi-turn reinforcement learning.',
           refs: [
             { label: 'Experience-Adaptive RL', pubId: 'wei2027learning' },
             { label: 'ESC-Skills', pubId: 'zhu2026escskills' },
@@ -96,7 +96,7 @@
 
     pubCategories: [
       { id: 'all', label: 'All' },
-      { id: 'rsi-agent', label: 'Self-Evolution & Agents' },
+      { id: 'rsi-agent', label: 'Agents & Self-Evolution' },
       { id: 'reasoning-pt', label: 'Reasoning & Post-Training' },
       { id: 'dialogue-speech', label: 'Dialogue & Speech' },
       { id: 'eval-safety', label: 'Evaluation & Safety' },
@@ -550,19 +550,19 @@
         period: '2021 – Present',
         org: 'Alibaba Cloud · Qwen DianJin Team',
         role: 'LLM Algorithm Expert',
-        summary: 'Leading research and platform engineering on domain post-training, reasoning & reward models, evaluation benchmarks, and self-evolving agent systems.'
+        summary: 'I lead research on domain-specific LLM post-training and self-evolving agents, and oversee platform engineering for training and evaluating reasoning models, reward models, and language agents.'
       },
       {
         period: '2020',
         org: 'NetEase Fuxi AI Lab',
         role: 'NLP Research Intern',
-        summary: 'Worked on large-scale dialogue pre-training and knowledge-grounded controllable multi-turn generation.'
+        summary: 'I worked on large-scale pre-training for dialogue models and controllable generation of knowledge-grounded responses in multi-turn conversations.'
       },
       {
         period: '2019 – 2020',
         org: 'Alibaba DAMO Academy',
         role: 'NLP Algorithm Intern',
-        summary: 'Researched terminology-constrained neural machine translation and cross-lingual word alignment for multilingual production systems.'
+        summary: 'I studied terminology-constrained neural machine translation and word alignment for multilingual production systems.'
       }
     ]
   };
