@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#FAFAF8" id="theme-color-meta" />
   <script>
     (function () {
+      document.documentElement.classList.add('js');
       try {
         var saved = localStorage.getItem('jiezhu-theme');
         if (saved === 'dark') {
@@ -664,6 +665,125 @@
     .copy-popover.is-visible {
       opacity: 1;
       transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    /* ========================================================================
+       News Section (Swiss Two-Rail Ledger: Date Left 128px, Update Main 592px)
+       ======================================================================== */
+    .news-list {
+      list-style: none;
+      margin: 16px 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .news-item {
+      align-items: start;
+    }
+
+    .js .news-list:not(.is-expanded) .news-item.is-archived {
+      display: none;
+    }
+
+    .news-date-col {
+      display: flex;
+      justify-content: flex-end;
+      padding-right: 22px;
+      padding-top: 2px;
+    }
+
+    .news-date {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 12px;
+      line-height: 18px;
+      font-weight: 500;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .news-text {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 22.5px;
+      font-weight: 400;
+      color: var(--text-secondary);
+    }
+
+    .news-link {
+      color: var(--text);
+      font-weight: 500;
+      text-decoration: underline;
+      text-decoration-color: var(--border-strong);
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+      transition: color 140ms ease, text-decoration-color 140ms ease;
+    }
+
+    .news-link:hover,
+    .news-link:focus-visible {
+      color: var(--accent);
+      text-decoration-color: var(--accent);
+    }
+
+    .news-link-ext {
+      white-space: nowrap;
+    }
+
+    .news-link .ext-arrow {
+      display: inline-block;
+      margin-left: 2px;
+      font-size: 0.85em;
+      line-height: 1;
+      opacity: 0.55;
+      transition: opacity 150ms ease, transform 150ms ease;
+    }
+
+    .news-link:hover .ext-arrow,
+    .news-link:focus-visible .ext-arrow {
+      opacity: 0.95;
+      transform: translate(1px, -1px);
+    }
+
+    .news-toggle-row {
+      margin-top: 14px;
+    }
+
+    .news-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 28px;
+      padding: 0 10px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: transparent;
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 12px;
+      line-height: 18px;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: color 140ms ease, border-color 140ms ease, background-color 140ms ease;
+    }
+
+    .news-toggle-btn:hover {
+      color: var(--text);
+      border-color: var(--border-strong);
+      background: var(--bg-hover);
+    }
+
+    .news-toggle-chevron {
+      width: 12px;
+      height: 12px;
+      flex-shrink: 0;
+      transition: transform 180ms var(--ease-out);
+    }
+
+    .news-toggle-btn[aria-expanded="true"] .news-toggle-chevron {
+      transform: rotate(180deg);
     }
 
     /* ========================================================================
@@ -1941,12 +2061,14 @@
         left: 88px;
       }
 
+      .news-date-col,
       .research-index-col,
       .pub-year-rail,
       .exp-period-col {
         padding-right: 16px;
       }
 
+      .news-date,
       .exp-period {
         font-size: 11px;
       }
@@ -1998,6 +2120,10 @@
         justify-content: center;
       }
 
+      .dock-cluster {
+        gap: 0;
+      }
+
       .nav-dock {
         height: 38px;
         padding: 0 4px;
@@ -2030,8 +2156,24 @@
       }
 
       .dock-top-btn {
-        width: 34px;
+        width: 0;
         height: 34px;
+        border-width: 0;
+        margin-right: 0;
+        overflow: hidden;
+        transition:
+          width 200ms var(--ease-out),
+          margin-right 200ms var(--ease-out),
+          opacity 180ms var(--ease-out),
+          transform 220ms var(--ease-spring),
+          color 140ms ease,
+          border-color 140ms ease;
+      }
+
+      .dock-top-btn.is-visible {
+        width: 34px;
+        border-width: 1px;
+        margin-right: 6px;
       }
 
       main.page-main {
@@ -2049,6 +2191,7 @@
 
       /* Eliminate justified word rivers on narrow single-column mobile (< 712px net) */
       .hero-bio p,
+      .news-text,
       .research-overview,
       .research-theme-desc,
       .exp-summary {
@@ -2057,6 +2200,30 @@
         hyphens: manual;
         -webkit-hyphens: manual;
         overflow-wrap: break-word;
+      }
+
+      /* News single-rail mobile: compact date stacked cleanly above update text */
+      .news-list {
+        gap: 12px;
+      }
+
+      .news-item.spine-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .news-date-col {
+        justify-content: flex-start;
+        padding: 0;
+      }
+
+      .news-date {
+        font-size: 12px;
+      }
+
+      .news-toggle-row {
+        margin-top: 14px;
       }
 
       /* Hero: 72x72 Avatar + 36px/42px H1 side-by-side at top */
@@ -2195,14 +2362,18 @@
 
     @media (max-width: 399px) {
       .dock-cluster {
-        gap: 5px;
+        gap: 0;
       }
       .nav-dock {
         height: 36px;
         padding: 0 3px;
+        gap: 2px;
+      }
+      .nav-links {
+        gap: 0;
       }
       .nav-link {
-        padding: 0 6px;
+        padding: 0 5.5px;
         font-size: 11.5px;
       }
       .dock-sep {
@@ -2212,9 +2383,16 @@
         padding: 0 5px;
         font-size: 10.5px;
       }
+      .dock-theme-btn {
+        width: 26px;
+        height: 26px;
+      }
       .dock-top-btn {
-        width: 30px;
         height: 30px;
+      }
+      .dock-top-btn.is-visible {
+        width: 30px;
+        margin-right: 5px;
       }
       .filter-tab {
         font-size: 11px;
@@ -2224,10 +2402,10 @@
 
     @media (max-width: 359px) {
       .dock-shell {
-        padding-inline: 8px;
+        padding-inline: 4px;
       }
       .dock-cluster {
-        gap: 4px;
+        gap: 0;
       }
       .nav-dock {
         height: 34px;
@@ -2238,24 +2416,28 @@
         gap: 0;
       }
       .nav-link {
-        padding-inline: 3px;
-        font-size: 11.5px;
+        padding-inline: 3.5px;
+        font-size: 10.5px;
+        letter-spacing: -0.015em;
       }
       .dock-sep {
         margin-inline: 1px;
       }
       .dock-cmd-btn {
         height: 24px;
-        padding: 0 4px;
-        font-size: 10px;
+        padding: 0 3.5px;
+        font-size: 9.5px;
       }
       .dock-theme-btn {
         width: 24px;
         height: 24px;
       }
       .dock-top-btn {
-        width: 28px;
-        height: 28px;
+        height: 26px;
+      }
+      .dock-top-btn.is-visible {
+        width: 26px;
+        margin-right: 3px;
       }
     }
 
@@ -2306,6 +2488,7 @@
       }
 
       .dock-layer,
+      .news-toggle-row,
       .pub-search-box,
       .filter-tabs,
       .pub-actions,
@@ -2340,6 +2523,7 @@
         grid-column: main-start / main-end !important;
       }
 
+      .news-date-col,
       .research-index-col,
       .pub-year-rail,
       .exp-period-col {
@@ -2349,9 +2533,23 @@
         overflow: visible !important;
       }
 
+      .news-date,
       .exp-period {
         font-size: 10px !important;
         white-space: nowrap !important;
+      }
+
+      .news-list {
+        gap: 6px !important;
+      }
+
+      .news-item {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .news-link .ext-arrow {
+        display: none !important;
       }
 
       .exp-logo-tile {
@@ -2418,6 +2616,7 @@
   </style>
   <noscript>
     <style>
+      .news-toggle-row,
       .pub-search-box,
       .filter-tabs,
       .dock-cmd-btn,
@@ -2446,6 +2645,7 @@
         <div class="nav-dock">
           <nav class="nav-links" id="dock-nav" aria-label="Primary Navigation">
             <span class="nav-pill" id="nav-pill" aria-hidden="true"></span>
+            <a class="nav-link" href="#news" data-section="news">News</a>
             <a class="nav-link" href="#research" data-section="research">Research</a>
             <a class="nav-link" href="#publications" data-section="publications">Publications</a>
             <a class="nav-link" href="#experience" data-section="experience">Experience</a>
@@ -2519,6 +2719,61 @@
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
             <span>Qwen-DianJin</span>
           </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- News (Swiss Two-Rail Ledger: Date Left 128px, Update Main 592px) -->
+    <section id="news" class="section-divider" aria-label="News">
+      <div class="spine-grid">
+        <div class="col-main">
+          <h2 class="section-title">News</h2>
+        </div>
+      </div>
+
+      <ul class="news-list" id="news-list">
+        <li class="news-item spine-grid" data-news-id="news-iclr2027">
+          <div class="col-left news-date-col"><span class="news-date">Dec 2026</span></div>
+          <div class="col-main news-text-col"><p class="news-text"><a class="news-link" href="#pub-wei2027learning" data-jump-pub="wei2027learning">Learning What to Practice Next</a> accepted at ICLR 2027.</p></div>
+        </li>
+        <li class="news-item spine-grid" data-news-id="news-emnlp2026">
+          <div class="col-left news-date-col"><span class="news-date">Aug 2026</span></div>
+          <div class="col-main news-text-col"><p class="news-text"><a class="news-link" href="#pub-dou2026finguard" data-jump-pub="dou2026finguard">FinGuard</a> accepted at EMNLP 2026.</p></div>
+        </li>
+        <li class="news-item spine-grid" data-news-id="news-autolab">
+          <div class="col-left news-date-col"><span class="news-date">Jul 2026</span></div>
+          <div class="col-main news-text-col"><p class="news-text">Released <a class="news-link news-link-ext" href="https://dianjin.fis.aliyuncs.com/autolab/" target="_blank" rel="noopener noreferrer">AutoLab<span class="ext-arrow" aria-hidden="true">↗</span></a>, an agent-first platform for post-training and agent self-evolution.</p></div>
+        </li>
+        <li class="news-item spine-grid" data-news-id="news-ijcai2026">
+          <div class="col-left news-date-col"><span class="news-date">Apr 2026</span></div>
+          <div class="col-main news-text-col"><p class="news-text"><a class="news-link" href="#pub-zhu2026finprm" data-jump-pub="zhu2026finprm">Fin-PRM</a> accepted to the IJCAI 2026 Main Track.</p></div>
+        </li>
+        <li class="news-item spine-grid" data-news-id="news-icassp2026">
+          <div class="col-left news-date-col"><span class="news-date">Jan 2026</span></div>
+          <div class="col-main news-text-col"><p class="news-text">Two papers, <a class="news-link" href="#pub-zhu2026finmcp" data-jump-pub="zhu2026finmcp">FinMCP-Bench</a> and <a class="news-link" href="#pub-zhu2026care" data-jump-pub="zhu2026care">CARE</a>, accepted at IEEE ICASSP 2026.</p></div>
+        </li>
+        <li class="news-item spine-grid is-archived" data-news-id="news-aaai2026">
+          <div class="col-left news-date-col"><span class="news-date">Nov 2025</span></div>
+          <div class="col-main news-text-col"><p class="news-text"><a class="news-link" href="#pub-zhu2026csc" data-jump-pub="zhu2026csc">CSC</a> (Evaluating, Synthesizing, and Enhancing for Customer Support Conversation) accepted at AAAI 2026.</p></div>
+        </li>
+        <li class="news-item spine-grid is-archived" data-news-id="news-acl2025">
+          <div class="col-left news-date-col"><span class="news-date">May 2025</span></div>
+          <div class="col-main news-text-col"><p class="news-text"><a class="news-link" href="#pub-zhu2025m3finmeeting" data-jump-pub="zhu2025m3finmeeting">M³FinMeeting</a> accepted at ACL 2025.</p></div>
+        </li>
+        <li class="news-item spine-grid is-archived" data-news-id="news-dianjin-r1">
+          <div class="col-left news-date-col"><span class="news-date">Apr 2025</span></div>
+          <div class="col-main news-text-col"><p class="news-text">Open-sourced <a class="news-link" href="#pub-zhu2026dianjinr1" data-jump-pub="zhu2026dianjinr1">DianJin-R1</a> financial reasoning models &amp; datasets via <a class="news-link news-link-ext" href="https://github.com/aliyun/qwen-dianjin" target="_blank" rel="noopener noreferrer">Qwen-DianJin<span class="ext-arrow" aria-hidden="true">↗</span></a>.</p></div>
+        </li>
+      </ul>
+
+      <div class="spine-grid news-toggle-row" id="news-toggle-row">
+        <div class="col-main">
+          <button type="button" class="news-toggle-btn" id="news-toggle-btn" aria-expanded="false" aria-controls="news-list">
+            <span id="news-toggle-label">Show 3 earlier</span>
+            <svg class="news-toggle-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
         </div>
       </div>
     </section>
@@ -3357,7 +3612,7 @@
       var backToTopBtn = document.getElementById('back-to-top');
       var heroNameEl = document.getElementById('hero-name');
       var navLinks = Array.prototype.slice.call(document.querySelectorAll('#dock-nav .nav-link'));
-      var sectionIds = ['research', 'publications', 'experience'];
+      var sectionIds = ['news', 'research', 'publications', 'experience'];
       var sectionEls = sectionIds.map(function (id) { return document.getElementById(id); });
       var navMetrics = {};
       var activeSection = null;
@@ -3850,30 +4105,81 @@
         }
       }
 
+      /* ======================================================================
+         News Section Expand / Collapse Archive Toggle
+         ====================================================================== */
+      var newsSection = document.getElementById('news');
+      var newsListEl = document.getElementById('news-list');
+      var newsToggleRow = document.getElementById('news-toggle-row');
+      var newsToggleBtn = document.getElementById('news-toggle-btn');
+      var newsToggleLabel = document.getElementById('news-toggle-label');
+      var archivedNewsItems = newsListEl ? Array.prototype.slice.call(newsListEl.querySelectorAll('.news-item.is-archived')) : [];
+      var newsExpanded = false;
+
+      function syncNewsExpanded(expanded, animateReveal) {
+        newsExpanded = !!expanded;
+        if (!newsListEl || !newsToggleBtn) return;
+        newsListEl.classList.toggle('is-expanded', newsExpanded);
+        newsToggleBtn.setAttribute('aria-expanded', String(newsExpanded));
+        if (newsToggleLabel) {
+          newsToggleLabel.textContent = newsExpanded
+            ? 'Show fewer'
+            : ('Show ' + archivedNewsItems.length + ' earlier');
+        }
+        if (newsExpanded && animateReveal && !prefersReducedMotion) {
+          archivedNewsItems.forEach(function (item, i) {
+            if (typeof item.animate !== 'function') return;
+            item.animate(
+              [
+                { opacity: 0, transform: 'translate3d(0, -4px, 0)' },
+                { opacity: 1, transform: 'translate3d(0, 0, 0)' }
+              ],
+              { duration: 160, delay: Math.min(i * 25, 80), easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'both' }
+            );
+          });
+        }
+      }
+
+      if (newsToggleRow && archivedNewsItems.length === 0) {
+        newsToggleRow.hidden = true;
+      } else if (newsToggleBtn) {
+        syncNewsExpanded(false, false);
+        newsToggleBtn.addEventListener('click', function () {
+          syncNewsExpanded(!newsExpanded, true);
+        });
+      }
+
       var researchSection = document.getElementById('research');
       var sidenoteOriginSeq = 0;
       var popRestoreSeq = 0;
 
-      function restoreSidenoteOriginScrollAndFocus(savedY, sourceHref) {
+      function restoreSidenoteOriginScrollAndFocus(savedY, sourceHref, sourceSection, sourceNewsId) {
         try {
           window.scrollTo({ top: savedY, behavior: 'instant' });
         } catch (_) {
           window.scrollTo(0, savedY);
         }
-        if (sourceHref && researchSection) {
-          var anchors = researchSection.querySelectorAll('.research-margin-notes a[href]');
-          for (var i = 0; i < anchors.length; i++) {
-            if (anchors[i].getAttribute('href') === sourceHref) {
-              anchors[i].focus({ preventScroll: true });
-              break;
+        if (sourceHref) {
+          var container = sourceSection === 'news' ? newsSection : researchSection;
+          if (container) {
+            var selector = sourceSection === 'news'
+              ? (sourceNewsId ? '[data-news-id="' + sourceNewsId + '"] a[href]' : '.news-list a[href]')
+              : '.research-margin-notes a[href]';
+            var anchors = container.querySelectorAll(selector);
+            for (var i = 0; i < anchors.length; i++) {
+              if (anchors[i].getAttribute('href') === sourceHref) {
+                anchors[i].focus({ preventScroll: true });
+                break;
+              }
             }
           }
         }
         syncScrollState();
       }
 
-      if (researchSection) {
-        researchSection.addEventListener('click', function (e) {
+      function bindPubJumpOrigin(sectionEl, sectionKey) {
+        if (!sectionEl) return;
+        sectionEl.addEventListener('click', function (e) {
           var link = e.target.closest('[data-jump-pub]');
           if (!link) return;
           if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
@@ -3882,6 +4188,8 @@
           var pubId = link.getAttribute('data-jump-pub');
           var targetId = 'pub-' + pubId;
           var href = link.getAttribute('href') || ('#' + targetId);
+          var newsItemEl = sectionKey === 'news' ? link.closest('[data-news-id]') : null;
+          var sourceNewsId = newsItemEl ? newsItemEl.getAttribute('data-news-id') : '';
           var originSeq = ++sidenoteOriginSeq;
           try {
             var originUrl = window.location.pathname + window.location.search + window.location.hash;
@@ -3891,7 +4199,10 @@
               scrollY: window.scrollY || window.pageYOffset || 0,
               category: state.activeCategory,
               query: state.query,
-              sourceHref: href
+              sourceSection: sectionKey,
+              sourceHref: href,
+              sourceNewsId: sourceNewsId,
+              newsExpanded: newsExpanded
             }, '', originUrl);
             history.pushState({
               kind: 'sidenote-target',
@@ -3903,11 +4214,17 @@
         });
       }
 
+      bindPubJumpOrigin(newsSection, 'news');
+      bindPubJumpOrigin(researchSection, 'research');
+
       window.addEventListener('popstate', function (e) {
         var mySeq = ++popRestoreSeq;
         var st = e.state;
         if (st && st.kind === 'sidenote-origin') {
           clearLaserLine();
+          if (typeof st.newsExpanded === 'boolean' && st.newsExpanded !== newsExpanded) {
+            syncNewsExpanded(st.newsExpanded, false);
+          }
           state.activeCategory = st.category || 'all';
           state.query = st.query || '';
           if (searchInput) searchInput.value = state.query;
@@ -3915,14 +4232,16 @@
           applyPublicationFilter({ animateFlip: false, instantPill: true });
           var savedY = typeof st.scrollY === 'number' ? st.scrollY : 0;
           var sourceHref = st.sourceHref || '';
+          var sourceSection = st.sourceSection || 'research';
+          var sourceNewsId = st.sourceNewsId || '';
           var expectedOriginSeq = st.originSeq;
-          restoreSidenoteOriginScrollAndFocus(savedY, sourceHref);
+          restoreSidenoteOriginScrollAndFocus(savedY, sourceHref, sourceSection, sourceNewsId);
           requestAnimationFrame(function () {
             requestAnimationFrame(function () {
               if (mySeq !== popRestoreSeq) return;
               var cur = history.state;
               if (!cur || cur.kind !== 'sidenote-origin' || cur.originSeq !== expectedOriginSeq) return;
-              restoreSidenoteOriginScrollAndFocus(savedY, sourceHref);
+              restoreSidenoteOriginScrollAndFocus(savedY, sourceHref, sourceSection, sourceNewsId);
             });
           });
           return;
@@ -4120,6 +4439,19 @@
       }
 
       var QUICK_ACTIONS = [
+        {
+          id: 'act-news',
+          kind: 'action',
+          icon: 'jump',
+          title: 'Jump to News',
+          subtitle: 'Recent paper acceptances & releases',
+          hint: '#news',
+          keywords: 'jump news updates announcements milestones acceptances releases autolab',
+          run: function () {
+            var el = document.getElementById('news');
+            if (el) el.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'start' });
+          }
+        },
         {
           id: 'act-research',
           kind: 'action',
@@ -4350,7 +4682,8 @@
         }
 
         if (item.kind === 'action' && item.action && typeof item.action.run === 'function') {
-          cmdSuppressRestore = (item.action.id.indexOf('act-research') === 0 ||
+          cmdSuppressRestore = (item.action.id.indexOf('act-news') === 0 ||
+            item.action.id.indexOf('act-research') === 0 ||
             item.action.id.indexOf('act-publications') === 0 ||
             item.action.id.indexOf('act-experience') === 0);
           if (cmdDialog && cmdDialog.open) cmdDialog.close();

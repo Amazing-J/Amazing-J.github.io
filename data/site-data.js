@@ -53,6 +53,118 @@
       }
     ],
 
+    /**
+     * Chronological News & Milestones (newest first).
+     * Latest `newsConfig.defaultVisible` items are shown by default; older entries expand on demand.
+     *
+     * `parts` elements:
+     *   - string: escaped plain text
+     *   - { label, pubId }: internal link to #pub-<pubId> (triggers venue laser highlight + popstate restore)
+     *   - { label, url }: external link with subtle ↗ micro-arrow
+     *
+     * Example career/role entry:
+     *   {
+     *     id: 'news-2027-role',
+     *     date: 'Jan 2027',
+     *     category: 'career',
+     *     parts: ['Joined Example Lab as Research Scientist.']
+     *   }
+     */
+    newsConfig: {
+      defaultVisible: 5
+    },
+
+    news: [
+      {
+        id: 'news-iclr2027',
+        date: 'Dec 2026',
+        category: 'paper',
+        pubId: 'wei2027learning',
+        parts: [
+          { label: 'Learning What to Practice Next', pubId: 'wei2027learning' },
+          ' accepted at ICLR 2027.'
+        ]
+      },
+      {
+        id: 'news-emnlp2026',
+        date: 'Aug 2026',
+        category: 'paper',
+        pubId: 'dou2026finguard',
+        parts: [
+          { label: 'FinGuard', pubId: 'dou2026finguard' },
+          ' accepted at EMNLP 2026.'
+        ]
+      },
+      {
+        id: 'news-autolab',
+        date: 'Jul 2026',
+        category: 'release',
+        url: 'https://dianjin.fis.aliyuncs.com/autolab/',
+        parts: [
+          'Released ',
+          { label: 'AutoLab', url: 'https://dianjin.fis.aliyuncs.com/autolab/' },
+          ', an agent-first platform for post-training and agent self-evolution.'
+        ]
+      },
+      {
+        id: 'news-ijcai2026',
+        date: 'Apr 2026',
+        category: 'paper',
+        pubId: 'zhu2026finprm',
+        parts: [
+          { label: 'Fin-PRM', pubId: 'zhu2026finprm' },
+          ' accepted to the IJCAI 2026 Main Track.'
+        ]
+      },
+      {
+        id: 'news-icassp2026',
+        date: 'Jan 2026',
+        category: 'paper',
+        pubId: 'zhu2026finmcp',
+        parts: [
+          'Two papers, ',
+          { label: 'FinMCP-Bench', pubId: 'zhu2026finmcp' },
+          ' and ',
+          { label: 'CARE', pubId: 'zhu2026care' },
+          ', accepted at IEEE ICASSP 2026.'
+        ]
+      },
+      {
+        id: 'news-aaai2026',
+        date: 'Nov 2025',
+        category: 'paper',
+        pubId: 'zhu2026csc',
+        parts: [
+          { label: 'CSC', pubId: 'zhu2026csc' },
+          ' (Evaluating, Synthesizing, and Enhancing for Customer Support Conversation) accepted at AAAI 2026.'
+        ]
+      },
+      {
+        id: 'news-acl2025',
+        date: 'May 2025',
+        category: 'paper',
+        pubId: 'zhu2025m3finmeeting',
+        parts: [
+          { label: 'M³FinMeeting', pubId: 'zhu2025m3finmeeting' },
+          ' accepted at ACL 2025.'
+        ]
+      },
+      {
+        id: 'news-dianjin-r1',
+        date: 'Apr 2025',
+        category: 'release',
+        pubId: 'zhu2026dianjinr1',
+        url: 'https://github.com/aliyun/qwen-dianjin',
+        parts: [
+          'Open-sourced ',
+          { label: 'DianJin-R1', pubId: 'zhu2026dianjinr1' },
+          ' financial reasoning models & datasets via ',
+          { label: 'Qwen-DianJin', url: 'https://github.com/aliyun/qwen-dianjin' },
+          '.'
+        ]
+      }
+    ],
+
     research: {
       overview: 'My recent research focuses on three interconnected stages of building reliable language models and agents: measuring capability gaps with realistic benchmarks, improving reasoning and safety through post-training, and enabling agents to evolve from interaction feedback.',
       themes: [
@@ -588,6 +700,26 @@
     return escaped.replace(/Jie Zhu(†)?/g, function (match, corrMark) {
       return '<strong class="' + cls + '">Jie Zhu' + (corrMark ? '<sup>†</sup>' : '') + '</strong>';
     });
+  };
+
+  SITE_DATA.renderNewsPartsHtml = function (parts) {
+    function esc(str) {
+      return String(str == null ? '' : str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+    return (parts || []).map(function (part) {
+      if (typeof part === 'string') return esc(part);
+      if (part && part.pubId) {
+        return '<a class="news-link" href="#pub-' + esc(part.pubId) + '" data-jump-pub="' + esc(part.pubId) + '">' + esc(part.label) + '</a>';
+      }
+      if (part && part.url) {
+        return '<a class="news-link news-link-ext" href="' + esc(part.url) + '" target="_blank" rel="noopener noreferrer">' + esc(part.label) + '<span class="ext-arrow" aria-hidden="true">↗</span></a>';
+      }
+      return '';
+    }).join('');
   };
 
   /**
