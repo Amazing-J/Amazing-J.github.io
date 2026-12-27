@@ -113,7 +113,7 @@
         categories: ['rsi-agent', 'reasoning-pt', 'dialogue-speech'],
         aliases: ['Dual-Loop Self-Evolution', 'Experience-Adaptive Self-Evolution', 'RSI', '2608.10626'],
         title: 'Learning What to Practice Next: Experience-Adaptive Self-Evolution for Multi-Turn Empathetic Dialogue',
-        authors: 'Yi Wei, Shuo Jiang, Huaixia Dou, Jie Zhu*, Junhui Li, Lifan Guo, Feng Chen, and Chi Zhang',
+        authors: 'Yi Wei, Shuo Jiang, Huaixia Dou, Jie Zhu†, Junhui Li, Lifan Guo, Feng Chen, and Chi Zhang',
         venue: 'In Proc. of ICLR 2027',
         links: [
           { label: 'OpenReview', url: 'https://openreview.net/forum?id=ED8cESDEp6', kind: 'paper' },
@@ -188,7 +188,7 @@
         categories: ['reasoning-pt', 'eval-safety'],
         aliases: ['FinGuard', 'FinGuard-Bench', 'Compliance', 'Guardrail'],
         title: 'FinGuard: Detecting Financial Regulatory Non-Compliance in LLM Interactions',
-        authors: 'Huaixia Dou, Jie Zhu*, Minghao Wu, Shuo Jiang, Junhui Li, Lifan Guo, Feng Chen, and Chi Zhang',
+        authors: 'Huaixia Dou, Jie Zhu†, Minghao Wu, Shuo Jiang, Junhui Li, Lifan Guo, Feng Chen, and Chi Zhang',
         venue: 'Findings of EMNLP 2026, pp. 13213–13232',
         links: [
           { label: 'Paper', url: 'https://aclanthology.org/2026.findings-emnlp.629/', kind: 'paper' }
@@ -585,8 +585,8 @@
       .replace(/&/g, '&amp;')
       .replace(/</g, '&lt;')
       .replace(/>/g, '&gt;');
-    return escaped.replace(/Jie Zhu(\*)?/g, function (match, corrMark) {
-      return '<strong class="' + cls + '">Jie Zhu' + (corrMark ? '<sup>*</sup>' : '') + '</strong>';
+    return escaped.replace(/Jie Zhu(†)?/g, function (match, corrMark) {
+      return '<strong class="' + cls + '">Jie Zhu' + (corrMark ? '<sup>†</sup>' : '') + '</strong>';
     });
   };
 
