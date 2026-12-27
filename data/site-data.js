@@ -54,7 +54,7 @@
     ],
 
     research: {
-      overview: 'My research connects three stages of building reliable language models and agents: measuring capability gaps with realistic benchmarks, improving reasoning and safety through post-training, and enabling agents to evolve from interaction feedback.',
+      overview: 'My recent research focuses on three interconnected stages of building reliable language models and agents: measuring capability gaps with realistic benchmarks, improving reasoning and safety through post-training, and enabling agents to evolve from interaction feedback.',
       themes: [
         {
           id: 'evaluation',
@@ -182,7 +182,7 @@
       {
         id: 'dou2026finguard',
         year: 2026,
-        badge: 'EMNLP 2026 Findings',
+        badge: 'EMNLP 2026',
         venueType: 'emnlp',
         tier: 'top',
         categories: ['reasoning-pt', 'eval-safety'],
@@ -386,7 +386,7 @@
       {
         id: 'zhu2025m3finmeeting',
         year: 2025,
-        badge: 'ACL 2025 Findings',
+        badge: 'ACL 2025',
         venueType: 'acl',
         tier: 'top',
         categories: ['eval-safety'],
@@ -431,7 +431,7 @@
       {
         id: 'zhu2024cflue',
         year: 2024,
-        badge: 'ACL 2024 Findings',
+        badge: 'ACL 2024',
         venueType: 'acl',
         tier: 'top',
         categories: ['eval-safety'],
@@ -522,14 +522,14 @@
       {
         id: 'zhu2019amr',
         year: 2019,
-        badge: 'EMNLP-IJCNLP 2019',
+        badge: 'EMNLP 2019',
         venueType: 'emnlp',
         tier: 'top',
         categories: ['foundational-nlp'],
         aliases: ['AMR', 'AMR-to-Text', 'Graph Structure', 'Transformer', 'EMNLP 2019'],
         title: 'Modeling Graph Structure in Transformer for Better AMR-to-Text Generation',
         authors: 'Jie Zhu, Junhui Li, Muhua Zhu, Longhua Qian, Min Zhang, and Guodong Zhou',
-        venue: 'In Proc. of EMNLP-IJCNLP 2019, pp. 5459–5468',
+        venue: 'In Proc. of EMNLP 2019, pp. 5459–5468',
         links: [
           { label: 'Paper', url: 'https://aclanthology.org/D19-1548/', kind: 'paper' },
           { label: 'Code', url: 'https://github.com/Amazing-J/structural-transformer', kind: 'code' }
@@ -537,7 +537,7 @@
         bibtex: `@inproceedings{zhu2019amr,
   title     = {Modeling Graph Structure in {Transformer} for Better {AMR-to-Text} Generation},
   author    = {Zhu, Jie and Li, Junhui and Zhu, Muhua and Qian, Longhua and Zhang, Min and Zhou, Guodong},
-  booktitle = {Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)},
+  booktitle = {Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing (EMNLP)},
   pages     = {5459--5468},
   year      = {2019},
   url       = {https://aclanthology.org/D19-1548/}
@@ -550,18 +550,30 @@
         period: '2021 – Present',
         org: 'Alibaba Cloud · Qwen DianJin Team',
         role: 'LLM Algorithm Expert',
+        url: 'https://tongyi.aliyun.com/dianjin',
+        logo: 'assets/logos/alibaba-cloud.svg',
+        logoAlt: 'Alibaba Cloud',
+        logoFit: 'default',
         summary: 'I lead research on domain-specific LLM post-training and self-evolving agents, and oversee platform engineering for training and evaluating reasoning models, reward models, and language agents.'
       },
       {
         period: '2020',
         org: 'NetEase Fuxi AI Lab',
         role: 'NLP Research Intern',
+        url: 'https://fuxi.163.com/',
+        logo: 'assets/logos/netease-fuxi.png',
+        logoAlt: 'NetEase Fuxi AI Lab',
+        logoFit: 'default',
         summary: 'I worked on large-scale pre-training for dialogue models and controllable generation of knowledge-grounded responses in multi-turn conversations.'
       },
       {
         period: '2019 – 2020',
         org: 'Alibaba DAMO Academy',
         role: 'NLP Algorithm Intern',
+        url: 'https://damo.alibaba.com/',
+        logo: 'assets/logos/alibaba-damo.png',
+        logoAlt: 'Alibaba DAMO Academy',
+        logoFit: 'seal',
         summary: 'I studied terminology-constrained neural machine translation and word alignment for multilingual production systems.'
       }
     ]
