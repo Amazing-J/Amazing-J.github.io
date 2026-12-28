@@ -60,6 +60,7 @@
      * `parts` elements:
      *   - string: escaped plain text
      *   - { label, pubId }: internal link to #pub-<pubId> (triggers venue laser highlight + popstate restore)
+     *   - { label, patentId }: internal link to #patent-<patentId> (triggers target highlight + popstate restore)
      *   - { label, url }: external link with subtle ↗ micro-arrow
      *
      * Example career/role entry:
@@ -83,6 +84,17 @@
         parts: [
           { label: 'Learning What to Practice Next', pubId: 'wei2027learning' },
           ' accepted at ICLR 2027.'
+        ]
+      },
+      {
+        id: 'news-patent-2026-11',
+        date: 'Nov 2026',
+        category: 'patent',
+        patentId: 'cn122693053b',
+        parts: [
+          'Granted a Chinese invention patent on safety protection for financial language models (',
+          { label: 'CN122693053B', patentId: 'cn122693053b' },
+          ').'
         ]
       },
       {
@@ -127,6 +139,17 @@
           ' and ',
           { label: 'CARE', pubId: 'zhu2026care' },
           ', accepted at IEEE ICASSP 2026.'
+        ]
+      },
+      {
+        id: 'news-patent-2026-01',
+        date: 'Jan 2026',
+        category: 'patent',
+        patentId: 'cn116932747b',
+        parts: [
+          'Granted a Chinese invention patent on classification model training and text classification (',
+          { label: 'CN116932747B', patentId: 'cn116932747b' },
+          ').'
         ]
       },
       {
@@ -688,6 +711,54 @@
         logoFit: 'seal',
         summary: 'I studied terminology-constrained neural machine translation and word alignment for multilingual production systems.'
       }
+    ],
+
+    patents: [
+      {
+        id: 'cn122693053b',
+        date: 'Nov 2026',
+        title: 'Safety Protection Method, Device, and Storage Medium for Financial Models',
+        inventors: 'Jie Zhu, Huaixia Dou',
+        patentNo: 'CN122693053B',
+        jurisdiction: 'Chinese Invention Patent',
+        assignee: 'Alibaba Cloud'
+      },
+      {
+        id: 'cn116932747b',
+        date: 'Jan 2026',
+        title: 'Method and Apparatus for Training a Classification Model and Performing Text Classification',
+        inventors: 'Jie Zhu, Lifan Guo, Haifeng Zeng, Feng Chen',
+        patentNo: 'CN116932747B',
+        jurisdiction: 'Chinese Invention Patent',
+        assignee: 'Alibaba Cloud'
+      }
+    ],
+
+    honors: [
+      {
+        id: 'nlgiw2023',
+        date: '2023',
+        rank: '1st Place (Automatic Evaluation)',
+        title: '1st Place (Automatic Evaluation) — Factuality-Consistent Generation',
+        event: '2nd China Conference on Natural Language Generation and Intelligent Writing (NLGIW 2023)',
+        keywords: ['NLGIW', 'NLGIW 2023', 'Factuality-Consistent Generation', '1st Place', 'Automatic Evaluation']
+      },
+      {
+        id: 'lic2022',
+        date: '2022',
+        rank: '1st Place',
+        title: '1st Place — Interpretable Sentiment Analysis',
+        event: '4th Language and Intelligence Challenge (LIC 2022)',
+        keywords: ['LIC', 'LIC 2022', 'Interpretable Sentiment Analysis', '1st Place']
+      },
+      {
+        id: 'smp2020',
+        date: '2020',
+        rank: '2nd Place',
+        title: '2nd Place — Knowledge-Driven Multi-Turn Dialogue',
+        event: '9th Chinese National Conference on Social Media Processing (SMP 2020)',
+        keywords: ['SMP', 'SMP 2020', 'Knowledge-Driven Multi-Turn Dialogue', '2nd Place']
+      }
     ]
   };
 
@@ -714,6 +785,9 @@
       if (typeof part === 'string') return esc(part);
       if (part && part.pubId) {
         return '<a class="news-link" href="#pub-' + esc(part.pubId) + '" data-jump-pub="' + esc(part.pubId) + '">' + esc(part.label) + '</a>';
+      }
+      if (part && part.patentId) {
+        return '<a class="news-link" href="#patent-' + esc(part.patentId) + '" data-jump-patent="' + esc(part.patentId) + '">' + esc(part.label) + '</a>';
       }
       if (part && part.url) {
         return '<a class="news-link news-link-ext" href="' + esc(part.url) + '" target="_blank" rel="noopener noreferrer">' + esc(part.label) + '<span class="ext-arrow" aria-hidden="true">↗</span></a>';

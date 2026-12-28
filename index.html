@@ -214,7 +214,11 @@
     h1:focus:not(:focus-visible),
     article:focus:not(:focus-visible),
     .pub-row:focus,
-    .pub-row:focus-visible {
+    .pub-row:focus-visible,
+    .patent-item:focus,
+    .patent-item:focus-visible,
+    .honor-item:focus,
+    .honor-item:focus-visible {
       outline: none;
     }
 
@@ -1579,6 +1583,161 @@
     }
 
     /* ========================================================================
+       Patents & Honors Section (Swiss Two-Rail Ledger: Date Left 128px, Main 592px)
+       ======================================================================== */
+    .sub-group {
+      margin-top: 22px;
+    }
+
+    .sub-group + .sub-group {
+      margin-top: 28px;
+    }
+
+    .sub-group-title {
+      margin: 0 0 12px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      line-height: 16px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .patent-list,
+    .honor-list {
+      margin-top: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .patent-item,
+    .honor-item {
+      align-items: start;
+      padding-block: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+      scroll-margin-top: 96px;
+    }
+
+    .honor-item {
+      padding-block: 12px;
+    }
+
+    .patent-item:first-child,
+    .honor-item:first-child {
+      padding-top: 0;
+    }
+
+    .patent-item:last-child,
+    .honor-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .patent-date-col,
+    .honor-date-col {
+      display: flex;
+      justify-content: flex-end;
+      padding-right: 22px;
+      padding-top: 3px;
+    }
+
+    .patent-date,
+    .honor-date {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 12px;
+      line-height: 18px;
+      font-weight: 500;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .patent-main,
+    .honor-main {
+      position: relative;
+    }
+
+    .patent-main::before,
+    .honor-main::before {
+      content: '';
+      position: absolute;
+      inset: -8px -10px;
+      border-radius: 9px;
+      background: transparent;
+      pointer-events: none;
+      z-index: -1;
+      transition: background-color 140ms ease;
+    }
+
+    .patent-main::after,
+    .honor-main::after {
+      content: '';
+      position: absolute;
+      left: -12px;
+      top: 2px;
+      bottom: 2px;
+      width: 2px;
+      border-radius: 2px;
+      background: var(--accent);
+      opacity: 0;
+      transform: scaleY(0.3);
+      transform-origin: center top;
+      pointer-events: none;
+      transition: opacity 180ms ease, transform 220ms var(--ease-out);
+    }
+
+    .patent-item.is-targeted .patent-main::after,
+    .honor-item.is-targeted .honor-main::after {
+      opacity: 1;
+      transform: scaleY(1);
+    }
+
+    .patent-item.is-targeted .patent-main::before,
+    .honor-item.is-targeted .honor-main::before {
+      background: var(--bg-hover);
+    }
+
+    .patent-title,
+    .honor-title {
+      margin: 0;
+      font-size: 15.5px;
+      line-height: 22.5px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--text);
+    }
+
+    .patent-inventors {
+      margin-top: 4px;
+      font-size: 14px;
+      line-height: 21px;
+      font-weight: 400;
+      color: var(--text-secondary);
+    }
+
+    .patent-inventors .author-self {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .patent-meta,
+    .honor-meta {
+      margin-top: 4px;
+      font-size: 13.5px;
+      line-height: 20px;
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    .patent-no {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      letter-spacing: -0.01em;
+    }
+
+    /* ========================================================================
        Minimal Footer (Aligned to Main Rail x = 160px)
        ======================================================================== */
     .footer {
@@ -2064,12 +2223,16 @@
       .news-date-col,
       .research-index-col,
       .pub-year-rail,
-      .exp-period-col {
+      .exp-period-col,
+      .patent-date-col,
+      .honor-date-col {
         padding-right: 16px;
       }
 
       .news-date,
-      .exp-period {
+      .exp-period,
+      .patent-date,
+      .honor-date {
         font-size: 11px;
       }
 
@@ -2194,7 +2357,12 @@
       .news-text,
       .research-overview,
       .research-theme-desc,
-      .exp-summary {
+      .exp-summary,
+      .patent-title,
+      .patent-inventors,
+      .patent-meta,
+      .honor-title,
+      .honor-meta {
         text-align: start;
         text-wrap: pretty;
         hyphens: manual;
@@ -2341,6 +2509,28 @@
 
       .exp-period {
         font-size: 12px;
+      }
+
+      /* Patents & Honors single-rail */
+      .patent-date-col,
+      .honor-date-col {
+        justify-content: flex-start;
+        padding: 0 0 4px;
+      }
+
+      .patent-date,
+      .honor-date {
+        font-size: 12px;
+      }
+
+      .patent-main::before,
+      .honor-main::before {
+        inset: -6px -8px;
+      }
+
+      .patent-main::after,
+      .honor-main::after {
+        left: -8px;
       }
 
       .modal-panel {
@@ -2526,7 +2716,9 @@
       .news-date-col,
       .research-index-col,
       .pub-year-rail,
-      .exp-period-col {
+      .exp-period-col,
+      .patent-date-col,
+      .honor-date-col {
         justify-content: flex-start !important;
         padding-right: 6px !important;
         text-align: left !important;
@@ -2534,7 +2726,9 @@
       }
 
       .news-date,
-      .exp-period {
+      .exp-period,
+      .patent-date,
+      .honor-date {
         font-size: 10px !important;
         white-space: nowrap !important;
       }
@@ -2586,12 +2780,31 @@
       }
 
       .pub-row::before,
-      .pub-row::after {
+      .pub-row::after,
+      .patent-main::before,
+      .patent-main::after,
+      .honor-main::before,
+      .honor-main::after {
         display: none !important;
       }
 
+      .sub-group {
+        margin-top: 12px !important;
+      }
+
+      .sub-group + .sub-group {
+        margin-top: 16px !important;
+      }
+
+      .patent-item,
+      .honor-item {
+        padding-block: 8px !important;
+      }
+
       .research-row,
-      .exp-item {
+      .exp-item,
+      .patent-item,
+      .honor-item {
         break-inside: avoid;
         page-break-inside: avoid;
       }
@@ -2736,6 +2949,10 @@
           <div class="col-left news-date-col"><span class="news-date">Dec 2026</span></div>
           <div class="col-main news-text-col"><p class="news-text"><a class="news-link" href="#pub-wei2027learning" data-jump-pub="wei2027learning">Learning What to Practice Next</a> accepted at ICLR 2027.</p></div>
         </li>
+        <li class="news-item spine-grid" data-news-id="news-patent-2026-11">
+          <div class="col-left news-date-col"><span class="news-date">Nov 2026</span></div>
+          <div class="col-main news-text-col"><p class="news-text">Granted a Chinese invention patent on safety protection for financial language models (<a class="news-link" href="#patent-cn122693053b" data-jump-patent="cn122693053b">CN122693053B</a>).</p></div>
+        </li>
         <li class="news-item spine-grid" data-news-id="news-emnlp2026">
           <div class="col-left news-date-col"><span class="news-date">Aug 2026</span></div>
           <div class="col-main news-text-col"><p class="news-text"><a class="news-link" href="#pub-dou2026finguard" data-jump-pub="dou2026finguard">FinGuard</a> accepted at EMNLP 2026.</p></div>
@@ -2748,9 +2965,13 @@
           <div class="col-left news-date-col"><span class="news-date">Apr 2026</span></div>
           <div class="col-main news-text-col"><p class="news-text"><a class="news-link" href="#pub-zhu2026finprm" data-jump-pub="zhu2026finprm">Fin-PRM</a> accepted to the IJCAI 2026 Main Track.</p></div>
         </li>
-        <li class="news-item spine-grid" data-news-id="news-icassp2026">
+        <li class="news-item spine-grid is-archived" data-news-id="news-icassp2026">
           <div class="col-left news-date-col"><span class="news-date">Jan 2026</span></div>
           <div class="col-main news-text-col"><p class="news-text">Two papers, <a class="news-link" href="#pub-zhu2026finmcp" data-jump-pub="zhu2026finmcp">FinMCP-Bench</a> and <a class="news-link" href="#pub-zhu2026care" data-jump-pub="zhu2026care">CARE</a>, accepted at IEEE ICASSP 2026.</p></div>
+        </li>
+        <li class="news-item spine-grid is-archived" data-news-id="news-patent-2026-01">
+          <div class="col-left news-date-col"><span class="news-date">Jan 2026</span></div>
+          <div class="col-main news-text-col"><p class="news-text">Granted a Chinese invention patent on classification model training and text classification (<a class="news-link" href="#patent-cn116932747b" data-jump-patent="cn116932747b">CN116932747B</a>).</p></div>
         </li>
         <li class="news-item spine-grid is-archived" data-news-id="news-aaai2026">
           <div class="col-left news-date-col"><span class="news-date">Nov 2025</span></div>
@@ -2769,7 +2990,7 @@
       <div class="spine-grid news-toggle-row" id="news-toggle-row">
         <div class="col-main">
           <button type="button" class="news-toggle-btn" id="news-toggle-btn" aria-expanded="false" aria-controls="news-list">
-            <span id="news-toggle-label">Show 3 earlier</span>
+            <span id="news-toggle-label">Show 5 earlier</span>
             <svg class="news-toggle-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <polyline points="6 9 12 15 18 9"></polyline>
             </svg>
@@ -3248,6 +3469,77 @@
         </div>
       </div>
     </section>
+
+    <!-- Patents & Honors (Left Rail Monospace Dates, Main Rail 592px Content) -->
+    <section id="patents-honors" class="section-divider" aria-label="Patents &amp; Honors">
+      <div class="spine-grid">
+        <div class="col-main">
+          <h2 class="section-title">Patents &amp; Honors</h2>
+        </div>
+      </div>
+
+      <div class="sub-group">
+        <div class="spine-grid">
+          <div class="col-main">
+            <h3 class="sub-group-title">Patents</h3>
+          </div>
+        </div>
+
+        <div class="patent-list" id="patent-list" role="list">
+          <article class="patent-item spine-grid" id="patent-cn122693053b" role="listitem" data-patent-id="cn122693053b">
+            <div class="col-left patent-date-col"><span class="patent-date">Nov 2026</span></div>
+            <div class="col-main patent-main">
+              <div class="patent-title">Safety Protection Method, Device, and Storage Medium for Financial Models</div>
+              <div class="patent-inventors"><strong class="author-self">Jie Zhu</strong>, Huaixia Dou</div>
+              <div class="patent-meta">Chinese Invention Patent · <span class="patent-no mono">CN122693053B</span> · Alibaba Cloud</div>
+            </div>
+          </article>
+
+          <article class="patent-item spine-grid" id="patent-cn116932747b" role="listitem" data-patent-id="cn116932747b">
+            <div class="col-left patent-date-col"><span class="patent-date">Jan 2026</span></div>
+            <div class="col-main patent-main">
+              <div class="patent-title">Method and Apparatus for Training a Classification Model and Performing Text Classification</div>
+              <div class="patent-inventors"><strong class="author-self">Jie Zhu</strong>, Lifan Guo, Haifeng Zeng, Feng Chen</div>
+              <div class="patent-meta">Chinese Invention Patent · <span class="patent-no mono">CN116932747B</span> · Alibaba Cloud</div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="sub-group">
+        <div class="spine-grid">
+          <div class="col-main">
+            <h3 class="sub-group-title">Honors</h3>
+          </div>
+        </div>
+
+        <div class="honor-list" id="honor-list" role="list">
+          <article class="honor-item spine-grid" id="honor-nlgiw2023" role="listitem" data-honor-id="nlgiw2023">
+            <div class="col-left honor-date-col"><span class="honor-date">2023</span></div>
+            <div class="col-main honor-main">
+              <div class="honor-title">1st Place (Automatic Evaluation) — Factuality-Consistent Generation</div>
+              <div class="honor-meta">2nd China Conference on Natural Language Generation and Intelligent Writing (NLGIW 2023)</div>
+            </div>
+          </article>
+
+          <article class="honor-item spine-grid" id="honor-lic2022" role="listitem" data-honor-id="lic2022">
+            <div class="col-left honor-date-col"><span class="honor-date">2022</span></div>
+            <div class="col-main honor-main">
+              <div class="honor-title">1st Place — Interpretable Sentiment Analysis</div>
+              <div class="honor-meta">4th Language and Intelligence Challenge (LIC 2022)</div>
+            </div>
+          </article>
+
+          <article class="honor-item spine-grid" id="honor-smp2020" role="listitem" data-honor-id="smp2020">
+            <div class="col-left honor-date-col"><span class="honor-date">2020</span></div>
+            <div class="col-main honor-main">
+              <div class="honor-title">2nd Place — Knowledge-Driven Multi-Turn Dialogue</div>
+              <div class="honor-meta">9th Chinese National Conference on Social Media Processing (SMP 2020)</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
@@ -3318,14 +3610,14 @@
           aria-expanded="true"
           aria-controls="cmd-listbox"
           aria-activedescendant=""
-          placeholder="Search papers, authors, DOIs, or jump to section…"
+          placeholder="Search papers, patents, honors, authors, or jump to section…"
           autocomplete="off"
           spellcheck="false"
         />
         <span class="cmd-esc-hint" aria-hidden="true">ESC</span>
       </div>
 
-      <div class="cmd-listbox" id="cmd-listbox" role="listbox" aria-label="Commands and publications"></div>
+      <div class="cmd-listbox" id="cmd-listbox" role="listbox" aria-label="Commands, publications, patents, and honors"></div>
 
       <div class="cmd-footer">
         <span class="cmd-footer-keys">
@@ -3333,7 +3625,7 @@
           <span><kbd>↵</kbd>Open</span>
           <span><kbd>⇧↵</kbd>BibTeX</span>
         </span>
-        <span id="cmd-count-hint">19 papers indexed</span>
+        <span id="cmd-count-hint">19 papers · 2 patents · 3 honors indexed</span>
       </div>
     </div>
   </dialog>
@@ -3390,7 +3682,9 @@
         copy: '<svg class="cmd-option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>',
         theme: '<svg class="cmd-option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/><path d="M12 8l6.5-3.5M12 13l7.5-4M12 18l5.5-3"/></svg>',
         external: '<svg class="cmd-option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>',
-        paper: '<svg class="cmd-option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>'
+        paper: '<svg class="cmd-option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>',
+        patent: '<svg class="cmd-option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M8.5 12.5 7 22l5-3 5 3-1.5-9.5"/></svg>',
+        honor: '<svg class="cmd-option-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>'
       };
 
       /* ======================================================================
@@ -3457,6 +3751,53 @@
         var strippedDoi = q.replace(/^https?:\/\/(?:dx\.)?doi\.org\//, '').replace(/^doi:\s*/, '');
         if (strippedDoi && strippedDoi !== q && hay.indexOf(strippedDoi) !== -1) return true;
         return false;
+      }
+
+      var patentById = {};
+      var patentSearchIndex = {};
+      (DATA.patents || []).forEach(function (pat) {
+        patentById[pat.id] = pat;
+        var parts = [
+          pat.id,
+          pat.title,
+          pat.inventors,
+          pat.patentNo,
+          pat.jurisdiction,
+          pat.assignee,
+          pat.date,
+          'patent patents invention cnipa'
+        ];
+        patentSearchIndex[pat.id] = normText(parts.join(' '));
+      });
+
+      function matchesPatentQuery(pat, rawQuery) {
+        var q = normText(String(rawQuery || '').trim());
+        if (!q) return true;
+        var hay = patentSearchIndex[pat.id] || '';
+        return hay.indexOf(q) !== -1;
+      }
+
+      var honorById = {};
+      var honorSearchIndex = {};
+      (DATA.honors || []).forEach(function (hon) {
+        honorById[hon.id] = hon;
+        var parts = [
+          hon.id,
+          hon.date,
+          hon.rank,
+          hon.title,
+          hon.event,
+          (hon.keywords || []).join(' '),
+          'honor honors award awards competition competitions'
+        ];
+        honorSearchIndex[hon.id] = normText(parts.join(' '));
+      });
+
+      function matchesHonorQuery(hon, rawQuery) {
+        var q = normText(String(rawQuery || '').trim());
+        if (!q) return true;
+        var hay = honorSearchIndex[hon.id] || '';
+        return hay.indexOf(q) !== -1;
       }
 
       /* ======================================================================
@@ -4062,19 +4403,20 @@
         }, 900);
       }
 
-      function jumpToPublication(pubId) {
-        var row = pubRowMap[pubId] || document.getElementById('pub-' + pubId);
+      var patentRowMap = {};
+      Array.prototype.slice.call(document.querySelectorAll('#patent-list .patent-item')).forEach(function (rowEl) {
+        var id = rowEl.getAttribute('data-patent-id');
+        if (id) patentRowMap[id] = rowEl;
+      });
+
+      var honorRowMap = {};
+      Array.prototype.slice.call(document.querySelectorAll('#honor-list .honor-item')).forEach(function (rowEl) {
+        var id = rowEl.getAttribute('data-honor-id');
+        if (id) honorRowMap[id] = rowEl;
+      });
+
+      function scrollAndHighlightRow(row) {
         if (!row) return;
-
-        /* Unlock hidden paper by resetting filter/query if needed */
-        if (row.hidden) {
-          state.activeCategory = 'all';
-          state.query = '';
-          if (searchInput) searchInput.value = '';
-          syncSearchBox();
-          applyPublicationFilter({ animateFlip: false });
-        }
-
         clearLaserLine();
         activeTargetRow = row;
         row.setAttribute('tabindex', '-1');
@@ -4103,6 +4445,34 @@
           activeTargetObserver.observe(row);
           activeTargetFallback = setTimeout(fireOnce, 520);
         }
+      }
+
+      function jumpToPublication(pubId) {
+        var row = pubRowMap[pubId] || document.getElementById('pub-' + pubId);
+        if (!row) return;
+
+        /* Unlock hidden paper by resetting filter/query if needed */
+        if (row.hidden) {
+          state.activeCategory = 'all';
+          state.query = '';
+          if (searchInput) searchInput.value = '';
+          syncSearchBox();
+          applyPublicationFilter({ animateFlip: false });
+        }
+
+        scrollAndHighlightRow(row);
+      }
+
+      function jumpToPatent(patentId) {
+        var row = patentRowMap[patentId] || document.getElementById('patent-' + patentId);
+        if (!row) return;
+        scrollAndHighlightRow(row);
+      }
+
+      function jumpToHonor(honorId) {
+        var row = honorRowMap[honorId] || document.getElementById('honor-' + honorId);
+        if (!row) return;
+        scrollAndHighlightRow(row);
       }
 
       /* ======================================================================
@@ -4177,45 +4547,67 @@
         syncScrollState();
       }
 
-      function bindPubJumpOrigin(sectionEl, sectionKey) {
+      function recordJumpHistory(opts) {
+        ++popRestoreSeq;
+        var originSeq = ++sidenoteOriginSeq;
+        try {
+          var originUrl = window.location.pathname + window.location.search + window.location.hash;
+          history.replaceState({
+            kind: 'sidenote-origin',
+            originSeq: originSeq,
+            scrollY: window.scrollY || window.pageYOffset || 0,
+            category: state.activeCategory,
+            query: state.query,
+            sourceSection: opts.sourceSection || 'research',
+            sourceHref: opts.sourceHref || '',
+            sourceNewsId: opts.sourceNewsId || '',
+            newsExpanded: newsExpanded
+          }, '', originUrl);
+          history.pushState({
+            kind: 'sidenote-target',
+            pubId: opts.pubId || null,
+            patentId: opts.patentId || null,
+            honorId: opts.honorId || null,
+            targetId: opts.targetId
+          }, '', '#' + opts.targetId);
+        } catch (_) {}
+      }
+
+      function bindJumpOrigin(sectionEl, sectionKey) {
         if (!sectionEl) return;
         sectionEl.addEventListener('click', function (e) {
-          var link = e.target.closest('[data-jump-pub]');
+          var link = e.target.closest('[data-jump-pub], [data-jump-patent], [data-jump-honor]');
           if (!link) return;
           if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
           e.preventDefault();
-          ++popRestoreSeq;
           var pubId = link.getAttribute('data-jump-pub');
-          var targetId = 'pub-' + pubId;
+          var patentId = link.getAttribute('data-jump-patent');
+          var honorId = link.getAttribute('data-jump-honor');
+          var targetId = pubId ? ('pub-' + pubId) : (patentId ? ('patent-' + patentId) : ('honor-' + honorId));
           var href = link.getAttribute('href') || ('#' + targetId);
           var newsItemEl = sectionKey === 'news' ? link.closest('[data-news-id]') : null;
           var sourceNewsId = newsItemEl ? newsItemEl.getAttribute('data-news-id') : '';
-          var originSeq = ++sidenoteOriginSeq;
-          try {
-            var originUrl = window.location.pathname + window.location.search + window.location.hash;
-            history.replaceState({
-              kind: 'sidenote-origin',
-              originSeq: originSeq,
-              scrollY: window.scrollY || window.pageYOffset || 0,
-              category: state.activeCategory,
-              query: state.query,
-              sourceSection: sectionKey,
-              sourceHref: href,
-              sourceNewsId: sourceNewsId,
-              newsExpanded: newsExpanded
-            }, '', originUrl);
-            history.pushState({
-              kind: 'sidenote-target',
-              pubId: pubId,
-              targetId: targetId
-            }, '', '#' + targetId);
-          } catch (_) {}
-          jumpToPublication(pubId);
+          recordJumpHistory({
+            pubId: pubId,
+            patentId: patentId,
+            honorId: honorId,
+            targetId: targetId,
+            sourceSection: sectionKey,
+            sourceHref: href,
+            sourceNewsId: sourceNewsId
+          });
+          if (pubId) {
+            jumpToPublication(pubId);
+          } else if (patentId) {
+            jumpToPatent(patentId);
+          } else if (honorId) {
+            jumpToHonor(honorId);
+          }
         });
       }
 
-      bindPubJumpOrigin(newsSection, 'news');
-      bindPubJumpOrigin(researchSection, 'research');
+      bindJumpOrigin(newsSection, 'news');
+      bindJumpOrigin(researchSection, 'research');
 
       window.addEventListener('popstate', function (e) {
         var mySeq = ++popRestoreSeq;
@@ -4246,8 +4638,10 @@
           });
           return;
         }
-        if (st && st.kind === 'sidenote-target' && st.pubId) {
-          jumpToPublication(st.pubId);
+        if (st && st.kind === 'sidenote-target') {
+          if (st.pubId) jumpToPublication(st.pubId);
+          else if (st.patentId) jumpToPatent(st.patentId);
+          else if (st.honorId) jumpToHonor(st.honorId);
         }
       });
 
@@ -4492,6 +4886,19 @@
           }
         },
         {
+          id: 'act-patents-honors',
+          kind: 'action',
+          icon: 'jump',
+          title: 'Jump to Patents & Honors',
+          subtitle: 'Granted invention patents & competition honors',
+          hint: '#patents-honors',
+          keywords: 'jump patents honors awards competitions granted invention cnipa cn122693053b cn116932747b nlgiw lic smp alibaba cloud',
+          run: function () {
+            var el = document.getElementById('patents-honors');
+            if (el) el.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'start' });
+          }
+        },
+        {
           id: 'act-copy-email',
           kind: 'action',
           icon: 'copy',
@@ -4568,6 +4975,12 @@
         var matchedPubs = DATA.publications.filter(function (pub) {
           return matchesPubQuery(pub, rawQuery);
         });
+        var matchedPatents = (DATA.patents || []).filter(function (pat) {
+          return matchesPatentQuery(pat, rawQuery);
+        });
+        var matchedHonors = (DATA.honors || []).filter(function (hon) {
+          return matchesHonorQuery(hon, rawQuery);
+        });
 
         cmdItems = [];
         var html = '';
@@ -4579,6 +4992,24 @@
             var idx = cmdItems.length;
             cmdItems.push({ kind: 'pub', pub: pub, domId: 'cmd-opt-' + idx });
             html += buildCmdPubOptionHtml(pub, idx);
+          });
+        }
+
+        if (matchedPatents.length > 0 && q) {
+          html += '<div class="cmd-group-label" role="presentation">Patents (' + matchedPatents.length + ')</div>';
+          matchedPatents.forEach(function (pat) {
+            var idx = cmdItems.length;
+            cmdItems.push({ kind: 'patent', patent: pat, domId: 'cmd-opt-' + idx });
+            html += buildCmdPatentOptionHtml(pat, idx);
+          });
+        }
+
+        if (matchedHonors.length > 0 && q) {
+          html += '<div class="cmd-group-label" role="presentation">Honors (' + matchedHonors.length + ')</div>';
+          matchedHonors.forEach(function (hon) {
+            var idx = cmdItems.length;
+            cmdItems.push({ kind: 'honor', honor: hon, domId: 'cmd-opt-' + idx });
+            html += buildCmdHonorOptionHtml(hon, idx);
           });
         }
 
@@ -4612,15 +5043,44 @@
           });
         }
 
+        if (matchedPatents.length > 0 && !q) {
+          html += '<div class="cmd-group-label" role="presentation">Patents (' + matchedPatents.length + ')</div>';
+          matchedPatents.forEach(function (pat) {
+            var idx = cmdItems.length;
+            cmdItems.push({ kind: 'patent', patent: pat, domId: 'cmd-opt-' + idx });
+            html += buildCmdPatentOptionHtml(pat, idx);
+          });
+        }
+
+        if (matchedHonors.length > 0 && !q) {
+          html += '<div class="cmd-group-label" role="presentation">Honors (' + matchedHonors.length + ')</div>';
+          matchedHonors.forEach(function (hon) {
+            var idx = cmdItems.length;
+            cmdItems.push({ kind: 'honor', honor: hon, domId: 'cmd-opt-' + idx });
+            html += buildCmdHonorOptionHtml(hon, idx);
+          });
+        }
+
         if (cmdItems.length === 0) {
-          html = '<div class="cmd-empty">No matching commands or papers for &ldquo;' + escapeHtml(rawQuery) + '&rdquo;.</div>';
+          html = '<div class="cmd-empty">No matching commands, papers, patents, or honors for &ldquo;' + escapeHtml(rawQuery) + '&rdquo;.</div>';
         }
 
         cmdListbox.innerHTML = html;
         if (cmdCountHint) {
-          cmdCountHint.textContent = q
-            ? (matchedPubs.length + ' paper' + (matchedPubs.length === 1 ? '' : 's') + ' matched')
-            : (DATA.publications.length + ' papers indexed');
+          var totalPatents = (DATA.patents || []).length;
+          var totalHonors = (DATA.honors || []).length;
+          if (q) {
+            var countParts = [];
+            if (matchedPubs.length > 0) countParts.push(matchedPubs.length + ' paper' + (matchedPubs.length === 1 ? '' : 's'));
+            if (matchedPatents.length > 0) countParts.push(matchedPatents.length + ' patent' + (matchedPatents.length === 1 ? '' : 's'));
+            if (matchedHonors.length > 0) countParts.push(matchedHonors.length + ' honor' + (matchedHonors.length === 1 ? '' : 's'));
+            cmdCountHint.textContent = countParts.length > 0 ? (countParts.join(' · ') + ' matched') : '0 matches';
+          } else {
+            var idxParts = [DATA.publications.length + ' papers'];
+            if (totalPatents > 0) idxParts.push(totalPatents + ' patent' + (totalPatents === 1 ? '' : 's'));
+            if (totalHonors > 0) idxParts.push(totalHonors + ' honor' + (totalHonors === 1 ? '' : 's'));
+            cmdCountHint.textContent = idxParts.join(' · ') + ' indexed';
+          }
         }
         setCmdActiveIndex(cmdItems.length > 0 ? 0 : -1, false);
       }
@@ -4637,6 +5097,36 @@
           '</div>' +
           '<div class="cmd-option-right">' +
             '<span class="venue-badge venue-badge-sm' + venueCls + '">' + escapeHtml(pub.badge) + '</span>' +
+          '</div>' +
+        '</div>';
+      }
+
+      function buildCmdPatentOptionHtml(pat, idx) {
+        return '<div class="cmd-option" role="option" id="cmd-opt-' + idx + '" data-cmd-idx="' + idx + '" aria-selected="false">' +
+          '<div class="cmd-option-left">' +
+            ICONS.patent +
+            '<div class="cmd-option-copy">' +
+              '<div class="cmd-option-title">' + escapeHtml(pat.title) + '</div>' +
+              '<div class="cmd-option-sub">' + escapeHtml(pat.date + ' · ' + pat.jurisdiction + ' · ' + pat.assignee) + '</div>' +
+            '</div>' +
+          '</div>' +
+          '<div class="cmd-option-right">' +
+            '<span class="cmd-kbd-hint">' + escapeHtml(pat.patentNo) + '</span>' +
+          '</div>' +
+        '</div>';
+      }
+
+      function buildCmdHonorOptionHtml(hon, idx) {
+        return '<div class="cmd-option" role="option" id="cmd-opt-' + idx + '" data-cmd-idx="' + idx + '" aria-selected="false">' +
+          '<div class="cmd-option-left">' +
+            ICONS.honor +
+            '<div class="cmd-option-copy">' +
+              '<div class="cmd-option-title">' + escapeHtml(hon.title) + '</div>' +
+              '<div class="cmd-option-sub">' + escapeHtml(hon.event) + '</div>' +
+            '</div>' +
+          '</div>' +
+          '<div class="cmd-option-right">' +
+            '<span class="cmd-kbd-hint">' + escapeHtml(hon.date) + '</span>' +
           '</div>' +
         '</div>';
       }
@@ -4681,11 +5171,36 @@
           return;
         }
 
+        if (item.kind === 'patent') {
+          cmdSuppressRestore = true;
+          if (cmdDialog && cmdDialog.open) cmdDialog.close();
+          recordJumpHistory({
+            patentId: item.patent.id,
+            targetId: 'patent-' + item.patent.id,
+            sourceSection: 'cmd'
+          });
+          jumpToPatent(item.patent.id);
+          return;
+        }
+
+        if (item.kind === 'honor') {
+          cmdSuppressRestore = true;
+          if (cmdDialog && cmdDialog.open) cmdDialog.close();
+          recordJumpHistory({
+            honorId: item.honor.id,
+            targetId: 'honor-' + item.honor.id,
+            sourceSection: 'cmd'
+          });
+          jumpToHonor(item.honor.id);
+          return;
+        }
+
         if (item.kind === 'action' && item.action && typeof item.action.run === 'function') {
           cmdSuppressRestore = (item.action.id.indexOf('act-news') === 0 ||
             item.action.id.indexOf('act-research') === 0 ||
             item.action.id.indexOf('act-publications') === 0 ||
-            item.action.id.indexOf('act-experience') === 0);
+            item.action.id.indexOf('act-experience') === 0 ||
+            item.action.id.indexOf('act-patents-honors') === 0);
           if (cmdDialog && cmdDialog.open) cmdDialog.close();
           item.action.run();
         }
